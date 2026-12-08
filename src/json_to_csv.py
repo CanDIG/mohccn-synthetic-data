@@ -13,11 +13,23 @@ from pathlib import Path
 
 def sort_key(file_name):
     """Sorting key to ensure jsons are processed in the correct order."""
-    sort_key = {'Donor.json': 0, 'PrimaryDiagnosis.json': 1, 'Treatment.json': 2, 'Specimen.json': 3,
-                'SampleRegistration.json': 4, 'Followup.json': 5, 'FollowUp.json': 5, 'SystemicTherapy.json': 6,
-                'Surgery.json': 7, 'Radiation.json': 8, 'Biomarker.json': 9,
-                'Comorbidity.json': 10, 'Exposure.json': 11, 'Program.json': 12}
-    return sort_key[file_name]
+    file_names = [
+        'program.json',
+        'donor.json',
+        'primarydiagnosis.json',
+        'specimen.json',
+        'sampleregistration.json',
+        'treatment.json',
+        'systemictherapy.json',
+        'radiation.json',
+        'surgery.json',
+        'followup.json',
+        'biomarker.json',
+        'comorbidity.json',
+        'exposure.json'
+    ]
+
+    return file_names.index(file_name.lower())
 
 
 def convert_to_csv(size, input_path):
@@ -31,6 +43,7 @@ def convert_to_csv(size, input_path):
     print(f"Processing json files from {synthetic_data_folder}...")
 
     file_list = list(os.listdir(synthetic_data_folder))
+    file_list = filter(lambda x: ".json" in x, file_list)
     file_list = sorted(file_list, key=sort_key)
     for filename in file_list:
         if filename.endswith('.json') and not filename.startswith("Program"):
