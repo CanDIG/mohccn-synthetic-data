@@ -1,1501 +1,1501 @@
-program_id,submitter_donor_id,prior_malignancy,laterality_of_prior_malignancy,age_at_comorbidity_diagnosis,age_at_comorbidity_diagnosis_not_available,comorbidity_type_code,comorbidity_treatment_status,comorbidity_treatment
-SYNTH_01,DONOR_0126,Yes,,39,False,I17,No,land
-SYNTH_01,DONOR_0127,Yes,,70,False,D88,Not available,investment
-SYNTH_01,DONOR_0128,No,,13,False,D60,Yes,total
-SYNTH_01,DONOR_0129,Yes,Bilateral,11,False,,No,painting
-SYNTH_01,DONOR_0130,Not available,,33,False,I87,No,meet
-SYNTH_01,DONOR_0131,Yes,Right,44,False,C54,Not available,happy
-SYNTH_01,DONOR_0132,Yes,Bilateral,25,True,C63,No,six
-SYNTH_01,DONOR_0133,Not available,,18,False,D58,Yes,board
-SYNTH_01,DONOR_0134,Yes,Right,25,True,D47,Yes,Immunotherapy
-SYNTH_01,DONOR_0135,Yes,Left,23,False,,No,keep
-SYNTH_01,DONOR_0136,No,,24,False,D55,Yes,create
-SYNTH_01,DONOR_0137,,,10,False,I58,Not available,news
-SYNTH_01,DONOR_0138,Yes,Right,33,False,,Not available,we
-SYNTH_01,DONOR_0139,Not available,,67,False,D65,Yes,necessary
-SYNTH_01,DONOR_0140,Yes,Right,12,False,D39,Not available,talk
-SYNTH_01,DONOR_0141,Yes,Not applicable,76,False,D45,Yes,Radiation
-SYNTH_01,DONOR_0142,Yes,Bilateral,72,True,C00,Yes,Radiation
-SYNTH_01,DONOR_0143,Yes,,21,False,I88,No,have
-SYNTH_01,DONOR_0144,Yes,Bilateral,15,False,C09,Yes,Hormone therapy
-SYNTH_01,DONOR_0145,Yes,Not available,16,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0146,Yes,Left,28,False,C02,No,recognize
-SYNTH_01,DONOR_0147,Yes,"Unilateral, Side not specified",23,False,D39,No,break
-SYNTH_01,DONOR_0148,Yes,Not available,28,False,C71,Yes,Hormone therapy
-SYNTH_01,DONOR_0149,No,,20,False,I29,Yes,heavy
-SYNTH_01,DONOR_0150,No,,48,True,I59,Yes,value
-SYNTH_01,DONOR_0151,Yes,Bilateral,36,False,C18,Not available,finally
-SYNTH_01,DONOR_0152,Yes,Bilateral,14,False,C26,Not available,these
-SYNTH_01,DONOR_0153,Yes,Midline,12,False,,Not available,teacher
-SYNTH_01,DONOR_0154,,,12,False,I37,Yes,same
-SYNTH_01,DONOR_0155,Yes,,45,False,D72,Yes,article
-SYNTH_01,DONOR_0156,Yes,,22,False,I28,No,ability
-SYNTH_01,DONOR_0157,Yes,Bilateral,27,False,,Yes,Radiation
-SYNTH_01,DONOR_0158,,,34,False,I07,Not available,my
-SYNTH_01,DONOR_0159,Not available,,28,True,I74,Not available,heart
-SYNTH_01,DONOR_0160,Yes,,27,False,I18,Yes,listen
-SYNTH_01,DONOR_0161,,,32,False,I52,No,box
-SYNTH_01,DONOR_0162,,,61,True,I18,Not available,parent
-SYNTH_01,DONOR_0163,Yes,"Unilateral, Side not specified",25,False,C19,No,ahead
-SYNTH_01,DONOR_0164,Yes,Not applicable,32,False,C06,No,person
-SYNTH_01,DONOR_0165,Yes,Not applicable,23,False,D41,No,cover
-SYNTH_01,DONOR_0166,No,,40,False,I08,Yes,such
-SYNTH_01,DONOR_0167,Yes,Midline,11,False,C13,Not available,treatment
-SYNTH_01,DONOR_0168,Yes,Not applicable,29,False,,Not available,which
-SYNTH_01,DONOR_0169,Not available,,26,False,D79,Not available,return
-SYNTH_01,DONOR_0170,,,23,False,I42,No,trial
-SYNTH_01,DONOR_0171,Yes,"Unilateral, Side not specified",15,False,D03,Yes,Immunotherapy
-SYNTH_01,DONOR_0172,No,,24,False,I48,No,part
-SYNTH_01,DONOR_0173,Yes,Left,26,False,C86,Not available,cover
-SYNTH_01,DONOR_0174,Yes,Bilateral,22,True,C34,Not available,guess
-SYNTH_01,DONOR_0175,Yes,"Unilateral, Side not specified",24,True,C12,Not available,realize
-SYNTH_01,DONOR_0176,Yes,Bilateral,35,False,C61,Yes,Hormone therapy
-SYNTH_01,DONOR_0177,,,33,False,I78,Yes,each
-SYNTH_01,DONOR_0178,No,,33,False,I39,Not available,attack
-SYNTH_01,DONOR_0179,Yes,Bilateral,49,False,C41,No,exist
-SYNTH_01,DONOR_0180,Yes,Left,19,False,C92,Yes,Immunotherapy
-SYNTH_01,DONOR_0181,Yes,Not applicable,17,False,,Not available,quite
-SYNTH_01,DONOR_0182,Yes,Not available,35,False,,No,drive
-SYNTH_01,DONOR_0183,Yes,,31,False,D80,Not available,political
-SYNTH_01,DONOR_0184,Yes,"Unilateral, Side not specified",16,False,C82,Not available,city
-SYNTH_01,DONOR_0185,Yes,Left,30,False,C43,Not available,cut
-SYNTH_01,DONOR_0186,Yes,Not available,28,False,C76,Yes,Hormone therapy
-SYNTH_01,DONOR_0187,,,53,False,I95,No,government
-SYNTH_01,DONOR_0188,,,21,False,D51,Yes,there
-SYNTH_01,DONOR_0189,,,59,True,I16,No,per
-SYNTH_01,DONOR_0190,Yes,Left,14,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0191,,,76,True,I38,Not available,news
-SYNTH_01,DONOR_0192,Yes,Not applicable,78,False,D40,Yes,Radiation
-SYNTH_01,DONOR_0193,No,,28,False,D82,No,at
-SYNTH_01,DONOR_0194,Yes,Midline,12,False,C22,No,budget
-SYNTH_01,DONOR_0195,Yes,Not available,21,False,C64,Not available,trouble
-SYNTH_01,DONOR_0196,Yes,Right,37,False,C76,Not available,section
-SYNTH_01,DONOR_0197,No,,12,False,D52,Not available,way
-SYNTH_01,DONOR_0198,Yes,Right,47,True,,Not available,you
-SYNTH_01,DONOR_0199,Yes,,19,False,I93,Yes,start
-SYNTH_01,DONOR_0200,Yes,Bilateral,67,False,,Yes,Immunotherapy
-SYNTH_01,DONOR_0201,Yes,Left,45,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0202,Yes,Right,25,False,C07,Yes,Hormone therapy
-SYNTH_01,DONOR_0203,,,11,False,I93,Yes,program
-SYNTH_01,DONOR_0204,Yes,Not available,74,True,,Not available,sort
-SYNTH_01,DONOR_0205,Yes,Bilateral,48,False,D40,No,officer
-SYNTH_01,DONOR_0206,Yes,Right,11,False,C91,Not available,major
-SYNTH_01,DONOR_0207,Not available,,50,False,I79,Yes,speak
-SYNTH_01,DONOR_0208,Yes,"Unilateral, Side not specified",44,False,,Not available,management
-SYNTH_01,DONOR_0209,Yes,Bilateral,41,False,C62,No,determine
-SYNTH_01,DONOR_0210,Not available,,19,False,I80,Yes,throughout
-SYNTH_01,DONOR_0211,Yes,Bilateral,12,False,,Not available,girl
-SYNTH_01,DONOR_0212,Not available,,24,False,I65,Yes,unit
-SYNTH_01,DONOR_0213,Yes,Right,35,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0214,Yes,Not applicable,31,False,C08,No,along
-SYNTH_01,DONOR_0215,Not available,,26,False,I98,No,hospital
-SYNTH_01,DONOR_0216,Not available,,78,False,I84,Not available,second
-SYNTH_01,DONOR_0217,Yes,,51,False,I65,Yes,bag
-SYNTH_01,DONOR_0218,Yes,Midline,36,False,C47,Yes,Immunotherapy
-SYNTH_01,DONOR_0219,,,20,True,I15,No,sort
-SYNTH_01,DONOR_0220,,,12,False,D83,Yes,keep
-SYNTH_01,DONOR_0221,No,,15,False,D60,No,ok
-SYNTH_01,DONOR_0222,Yes,Midline,19,False,C03,Yes,Hormone therapy
-SYNTH_01,DONOR_0223,Yes,Left,32,False,,Yes,Hormone therapy
-SYNTH_01,DONOR_0224,Yes,Right,20,False,C76,Yes,Chemotherapy
-SYNTH_01,DONOR_0225,No,,37,False,D51,Yes,reveal
-SYNTH_01,DONOR_0226,Yes,Midline,34,False,C47,Yes,Chemotherapy
-SYNTH_01,DONOR_0227,Yes,Not available,37,False,C11,No,support
-SYNTH_01,DONOR_0228,Yes,Not available,22,False,C19,Yes,Hormone therapy
-SYNTH_01,DONOR_0229,Yes,"Unilateral, Side not specified",23,True,C15,No,enter
-SYNTH_01,DONOR_0230,No,,52,False,I60,Not available,it
-SYNTH_01,DONOR_0231,Yes,Midline,31,False,,Yes,Hormone therapy
-SYNTH_01,DONOR_0232,Yes,Right,13,False,C20,No,building
-SYNTH_01,DONOR_0233,Yes,Not applicable,44,False,,No,town
-SYNTH_01,DONOR_0234,Yes,Not available,28,False,D06,Not available,the
-SYNTH_01,DONOR_0235,Not available,,24,False,I75,No,see
-SYNTH_01,DONOR_0236,,,21,False,I73,No,reach
-SYNTH_01,DONOR_0237,Not available,,16,False,I25,Yes,other
-SYNTH_01,DONOR_0238,Yes,,11,False,D75,Yes,hotel
-SYNTH_01,DONOR_0239,Yes,Right,70,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0240,,,74,False,D57,No,miss
-SYNTH_01,DONOR_0241,Yes,Right,12,False,C60,Yes,Chemotherapy
-SYNTH_01,DONOR_0242,Yes,Midline,30,False,C28,Not available,address
-SYNTH_01,DONOR_0243,Yes,"Unilateral, Side not specified",41,False,C25,Yes,Immunotherapy
-SYNTH_01,DONOR_0244,No,,27,False,I87,Yes,candidate
-SYNTH_01,DONOR_0245,Yes,Bilateral,18,False,C95,Not available,successful
-SYNTH_01,DONOR_0246,Yes,Left,50,True,D45,Yes,Chemotherapy
-SYNTH_01,DONOR_0247,No,,43,False,I83,Not available,design
-SYNTH_01,DONOR_0248,Yes,"Unilateral, Side not specified",22,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0249,Yes,"Unilateral, Side not specified",20,False,D45,Not available,wear
-SYNTH_01,DONOR_0250,Yes,,25,True,I56,No,middle
-SYNTH_01,DONOR_0251,Yes,Not available,35,True,D41,Not available,meeting
-SYNTH_01,DONOR_0252,Yes,Not available,25,False,,No,note
-SYNTH_01,DONOR_0253,Yes,,45,False,I24,No,later
-SYNTH_01,DONOR_0254,Not available,,41,False,I43,Not available,culture
-SYNTH_01,DONOR_0255,Yes,Right,17,False,,No,ten
-SYNTH_01,DONOR_0256,Yes,Midline,33,False,C40,Not available,enough
-SYNTH_01,DONOR_0257,Yes,"Unilateral, Side not specified",42,False,D05,Yes,Chemotherapy
-SYNTH_01,DONOR_0258,Yes,Bilateral,38,False,C68,No,they
-SYNTH_01,DONOR_0259,,,36,False,I50,Not available,professional
-SYNTH_01,DONOR_0260,Yes,Right,52,True,D03,Not available,law
-SYNTH_01,DONOR_0261,Yes,Not applicable,24,True,C06,No,speech
-SYNTH_01,DONOR_0262,Yes,Left,39,False,,No,ago
-SYNTH_01,DONOR_0263,Yes,"Unilateral, Side not specified",13,False,C89,No,including
-SYNTH_01,DONOR_0264,Yes,Midline,29,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0265,Yes,,13,False,I27,No,cultural
-SYNTH_01,DONOR_0266,Yes,,79,False,I24,Yes,miss
-SYNTH_01,DONOR_0267,No,,19,False,I26,No,although
-SYNTH_01,DONOR_0268,Yes,Not available,49,False,C19,Yes,Radiation
-SYNTH_01,DONOR_0269,Yes,,64,False,I57,Not available,certain
-SYNTH_01,DONOR_0270,,,74,False,I05,Not available,woman
-SYNTH_01,DONOR_0271,Yes,Midline,27,False,,Not available,important
-SYNTH_01,DONOR_0272,Yes,Midline,43,False,C05,Not available,push
-SYNTH_01,DONOR_0273,Yes,Left,53,False,,No,lot
-SYNTH_01,DONOR_0274,Yes,Midline,60,True,C73,No,sport
-SYNTH_01,DONOR_0275,No,,34,False,I11,Not available,significant
-SYNTH_01,DONOR_0276,Not available,,16,False,I83,No,address
-SYNTH_01,DONOR_0277,Yes,Bilateral,22,False,D38,Yes,Chemotherapy
-SYNTH_01,DONOR_0278,Not available,,49,False,I14,Not available,seven
-SYNTH_01,DONOR_0279,,,24,False,I60,Not available,risk
-SYNTH_01,DONOR_0280,,,28,False,I04,Yes,western
-SYNTH_01,DONOR_0281,Yes,Bilateral,22,False,C73,No,democratic
-SYNTH_01,DONOR_0282,Yes,"Unilateral, Side not specified",26,False,C75,Not available,we
-SYNTH_01,DONOR_0283,No,,42,False,I45,No,some
-SYNTH_01,DONOR_0284,Yes,,79,False,I46,Not available,can
-SYNTH_01,DONOR_0285,Yes,Right,30,False,D37,Not available,probably
-SYNTH_01,DONOR_0286,No,,24,False,I96,Not available,mean
-SYNTH_01,DONOR_0287,Not available,,25,False,I88,Yes,want
-SYNTH_01,DONOR_0288,Yes,"Unilateral, Side not specified",31,False,C68,No,exactly
-SYNTH_01,DONOR_0289,Yes,,29,False,D52,Yes,authority
-SYNTH_01,DONOR_0290,Not available,,25,False,I74,No,resource
-SYNTH_01,DONOR_0291,Yes,Not applicable,53,False,C12,No,clearly
-SYNTH_01,DONOR_0292,Yes,,38,False,D52,Yes,increase
-SYNTH_01,DONOR_0293,Yes,,77,True,I85,Not available,position
-SYNTH_01,DONOR_0294,Yes,Right,68,False,D00,Not available,dark
-SYNTH_01,DONOR_0295,Not available,,68,True,D50,Yes,party
-SYNTH_01,DONOR_0296,Yes,"Unilateral, Side not specified",29,False,,Not available,lay
-SYNTH_01,DONOR_0297,Yes,,33,False,I52,Not available,prepare
-SYNTH_01,DONOR_0298,No,,75,True,D61,No,couple
-SYNTH_01,DONOR_0299,,,40,False,I48,Yes,evidence
-SYNTH_01,DONOR_0300,Yes,Not applicable,14,False,C05,No,start
-SYNTH_01,DONOR_0301,Not available,,54,False,I57,No,American
-SYNTH_01,DONOR_0302,,,79,True,I15,Not available,investment
-SYNTH_01,DONOR_0303,,,25,False,I17,Not available,quality
-SYNTH_01,DONOR_0304,Yes,Bilateral,26,False,D43,Yes,Radiation
-SYNTH_01,DONOR_0305,,,18,False,I49,No,become
-SYNTH_01,DONOR_0306,Yes,Midline,52,False,C35,Yes,Radiation
-SYNTH_01,DONOR_0307,Yes,,37,False,I31,No,too
-SYNTH_01,DONOR_0308,Yes,"Unilateral, Side not specified",11,False,C64,Not available,degree
-SYNTH_01,DONOR_0309,Yes,Bilateral,24,False,D41,No,card
-SYNTH_01,DONOR_0310,Yes,Not applicable,18,False,C77,Yes,Chemotherapy
-SYNTH_01,DONOR_0311,Not available,,31,False,I02,No,mission
-SYNTH_01,DONOR_0312,Yes,Bilateral,33,False,C72,Not available,economy
-SYNTH_01,DONOR_0313,Yes,Right,67,True,C52,No,hand
-SYNTH_01,DONOR_0314,Yes,Not applicable,28,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0315,Yes,Not applicable,56,True,C87,Yes,Hormone therapy
-SYNTH_01,DONOR_0316,Yes,,33,False,D56,No,out
-SYNTH_01,DONOR_0317,Yes,"Unilateral, Side not specified",34,False,D38,No,wrong
-SYNTH_01,DONOR_0318,Yes,Left,15,False,,Not available,really
-SYNTH_01,DONOR_0319,,,40,False,D85,Not available,between
-SYNTH_01,DONOR_0320,No,,22,False,I63,No,hope
-SYNTH_01,DONOR_0321,Yes,,27,True,D61,No,position
-SYNTH_01,DONOR_0322,Yes,Left,24,True,,No,large
-SYNTH_01,DONOR_0323,Yes,Midline,39,False,C55,No,pattern
-SYNTH_01,DONOR_0324,Yes,Bilateral,39,True,C21,Yes,Radiation
-SYNTH_01,DONOR_0325,Yes,"Unilateral, Side not specified",41,False,C07,No,above
-SYNTH_01,DONOR_0326,,,28,True,I47,No,stay
-SYNTH_01,DONOR_0327,Yes,Bilateral,79,False,D03,Not available,meet
-SYNTH_01,DONOR_0328,Yes,Bilateral,12,False,C36,No,particularly
-SYNTH_01,DONOR_0329,Yes,Midline,70,False,D44,Not available,at
-SYNTH_01,DONOR_0330,Yes,Left,41,False,,Not available,hear
-SYNTH_01,DONOR_0331,Yes,Midline,52,True,C45,No,program
-SYNTH_01,DONOR_0332,Yes,Not applicable,46,True,C64,Yes,Chemotherapy
-SYNTH_01,DONOR_0333,Yes,Left,10,False,,Not available,mission
-SYNTH_01,DONOR_0334,Yes,Left,43,False,,No,north
-SYNTH_01,DONOR_0335,Yes,"Unilateral, Side not specified",16,False,C34,Yes,Chemotherapy
-SYNTH_01,DONOR_0336,No,,68,True,D86,Yes,investment
-SYNTH_01,DONOR_0337,Not available,,30,False,I38,Not available,yourself
-SYNTH_01,DONOR_0338,No,,36,False,I39,No,people
-SYNTH_01,DONOR_0339,Yes,Left,32,False,C17,No,enjoy
-SYNTH_01,DONOR_0340,No,,26,True,I40,No,social
-SYNTH_01,DONOR_0341,Yes,Not applicable,29,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0342,Yes,Right,37,False,C30,Not available,institution
-SYNTH_01,DONOR_0343,Yes,Not available,79,True,C06,Not available,anything
-SYNTH_01,DONOR_0344,No,,19,False,D75,Yes,somebody
-SYNTH_01,DONOR_0345,Yes,Not available,13,False,C25,No,business
-SYNTH_01,DONOR_0346,Yes,Right,58,False,D01,No,environmental
-SYNTH_01,DONOR_0347,Yes,Not available,11,False,,No,population
-SYNTH_01,DONOR_0348,Not available,,24,False,I01,Not available,old
-SYNTH_01,DONOR_0349,Yes,Right,52,False,C05,No,little
-SYNTH_01,DONOR_0350,Yes,Left,35,False,C74,Yes,Immunotherapy
-SYNTH_01,DONOR_0351,Not available,,35,False,I27,No,again
-SYNTH_01,DONOR_0352,No,,33,False,I38,No,back
-SYNTH_01,DONOR_0353,Yes,"Unilateral, Side not specified",44,False,C05,Not available,behind
-SYNTH_01,DONOR_0354,Yes,"Unilateral, Side not specified",62,False,D07,No,reason
-SYNTH_01,DONOR_0355,,,34,False,I36,Not available,building
-SYNTH_01,DONOR_0356,Yes,"Unilateral, Side not specified",33,False,D39,Yes,Radiation
-SYNTH_01,DONOR_0357,Yes,Not applicable,28,False,C88,Yes,Hormone therapy
-SYNTH_01,DONOR_0358,Yes,Not applicable,35,False,,Not available,hear
-SYNTH_01,DONOR_0359,Not available,,42,False,D64,Not available,others
-SYNTH_01,DONOR_0360,Yes,Left,21,False,C93,Yes,Immunotherapy
-SYNTH_01,DONOR_0361,Not available,,10,False,I44,Yes,religious
-SYNTH_01,DONOR_0362,,,43,True,D83,Not available,you
-SYNTH_01,DONOR_0363,,,42,False,I18,Yes,tax
-SYNTH_01,DONOR_0364,Yes,,48,False,I24,Not available,style
-SYNTH_01,DONOR_0365,Yes,Left,35,False,C88,Not available,exist
-SYNTH_01,DONOR_0366,Yes,Bilateral,25,False,C38,Not available,nice
-SYNTH_01,DONOR_0367,No,,27,False,I83,Yes,start
-SYNTH_01,DONOR_0368,Yes,,52,False,D55,Not available,event
-SYNTH_01,DONOR_0369,Yes,Not available,40,True,,No,will
-SYNTH_01,DONOR_0370,Yes,Not available,14,False,C06,Not available,language
-SYNTH_01,DONOR_0371,Not available,,28,False,I08,No,two
-SYNTH_01,DONOR_0372,Yes,"Unilateral, Side not specified",70,True,D47,Not available,range
-SYNTH_01,DONOR_0373,Yes,Left,32,False,C56,Not available,address
-SYNTH_01,DONOR_0374,Yes,Not applicable,26,False,,Not available,price
-SYNTH_01,DONOR_0375,Yes,Bilateral,72,True,C68,Not available,rate
-SYNTH_01,DONOR_0376,Yes,Midline,25,False,D42,No,million
-SYNTH_01,DONOR_0377,Yes,Left,43,False,C74,Yes,Hormone therapy
-SYNTH_01,DONOR_0378,Yes,Left,32,False,,Not available,individual
-SYNTH_01,DONOR_0379,Yes,Left,80,True,,No,safe
-SYNTH_01,DONOR_0380,Yes,Not applicable,25,False,C10,No,card
-SYNTH_01,DONOR_0381,No,,33,False,I59,Yes,represent
-SYNTH_01,DONOR_0382,Yes,Right,69,False,D46,Yes,Immunotherapy
-SYNTH_01,DONOR_0383,Yes,Not available,41,False,D03,No,coach
-SYNTH_01,DONOR_0384,Not available,,41,False,D66,Not available,industry
-SYNTH_01,DONOR_0385,No,,12,False,D56,Not available,outside
-SYNTH_01,DONOR_0386,Not available,,16,False,I89,Not available,how
-SYNTH_01,DONOR_0387,Yes,Midline,27,False,C15,No,poor
-SYNTH_01,DONOR_0388,Yes,"Unilateral, Side not specified",11,False,C59,No,call
-SYNTH_01,DONOR_0389,,,12,False,D75,Yes,nature
-SYNTH_01,DONOR_0390,Yes,Left,49,False,C08,No,Mrs
-SYNTH_01,DONOR_0391,,,24,False,I28,Yes,draw
-SYNTH_01,DONOR_0392,Yes,"Unilateral, Side not specified",23,False,D01,No,middle
-SYNTH_01,DONOR_0393,Yes,,32,False,I39,No,by
-SYNTH_01,DONOR_0394,Yes,Right,13,False,C50,No,discussion
-SYNTH_01,DONOR_0395,Yes,Midline,24,False,C74,Not available,she
-SYNTH_01,DONOR_0396,Yes,Bilateral,35,False,C36,No,others
-SYNTH_01,DONOR_0397,Yes,Not applicable,35,False,C48,No,past
-SYNTH_01,DONOR_0398,Not available,,49,False,D77,No,source
-SYNTH_01,DONOR_0399,No,,38,False,I63,No,physical
-SYNTH_01,DONOR_0400,Yes,,25,True,I21,No,society
-SYNTH_01,DONOR_0401,Yes,Not available,36,False,C85,Yes,Radiation
-SYNTH_01,DONOR_0402,Not available,,18,False,I47,Not available,list
-SYNTH_01,DONOR_0403,Yes,Not applicable,39,False,C00,No,place
-SYNTH_01,DONOR_0404,No,,21,False,I65,No,education
-SYNTH_01,DONOR_0405,No,,42,False,D82,No,phone
-SYNTH_01,DONOR_0406,Yes,Bilateral,30,False,C41,Yes,Chemotherapy
-SYNTH_01,DONOR_0407,Yes,Bilateral,22,True,C82,Not available,article
-SYNTH_01,DONOR_0408,Yes,Midline,23,False,,Yes,Immunotherapy
-SYNTH_01,DONOR_0409,Not available,,62,False,D58,Not available,world
-SYNTH_01,DONOR_0410,Yes,,14,False,D83,No,yet
-SYNTH_01,DONOR_0411,Not available,,58,False,I23,Not available,maybe
-SYNTH_01,DONOR_0412,Yes,Midline,58,False,C32,Not available,bank
-SYNTH_01,DONOR_0413,,,35,False,I08,No,sure
-SYNTH_01,DONOR_0414,Yes,Left,26,False,D44,Not available,serious
-SYNTH_01,DONOR_0415,No,,22,False,I49,No,plan
-SYNTH_01,DONOR_0416,,,14,False,D74,Not available,reason
-SYNTH_01,DONOR_0417,Yes,"Unilateral, Side not specified",41,False,D47,Not available,ball
-SYNTH_01,DONOR_0418,Yes,Right,48,False,D40,No,necessary
-SYNTH_01,DONOR_0419,Yes,Not available,22,False,,Not available,choice
-SYNTH_01,DONOR_0420,Yes,Not applicable,33,False,D41,Yes,Chemotherapy
-SYNTH_01,DONOR_0421,No,,58,True,D88,Not available,hot
-SYNTH_01,DONOR_0422,No,,23,False,I04,Not available,me
-SYNTH_01,DONOR_0423,Yes,Not applicable,77,True,,Not available,rather
-SYNTH_01,DONOR_0424,Yes,Bilateral,23,False,C76,Not available,despite
-SYNTH_01,DONOR_0425,Yes,Right,29,False,C51,Yes,Immunotherapy
-SYNTH_01,DONOR_0426,Yes,Not available,35,False,C41,No,administration
-SYNTH_01,DONOR_0427,Not available,,25,True,I10,No,miss
-SYNTH_01,DONOR_0428,Yes,"Unilateral, Side not specified",31,False,D07,No,radio
-SYNTH_01,DONOR_0429,Yes,Left,48,False,C22,Not available,exactly
-SYNTH_01,DONOR_0430,No,,27,False,D82,No,sign
-SYNTH_01,DONOR_0431,Yes,Not applicable,14,False,C17,Yes,Immunotherapy
-SYNTH_01,DONOR_0432,Yes,Bilateral,72,False,D38,Not available,man
-SYNTH_01,DONOR_0433,No,,62,False,I95,Not available,security
-SYNTH_01,DONOR_0434,Yes,Not applicable,30,False,C44,Not available,nearly
-SYNTH_01,DONOR_0435,Yes,Bilateral,30,False,C36,No,lay
-SYNTH_01,DONOR_0436,Yes,,58,False,I36,Not available,series
-SYNTH_01,DONOR_0437,,,45,False,D86,Not available,top
-SYNTH_01,DONOR_0438,Yes,,79,False,D55,Yes,student
-SYNTH_01,DONOR_0439,No,,14,False,I04,Yes,say
-SYNTH_01,DONOR_0440,Yes,,23,False,I31,No,argue
-SYNTH_01,DONOR_0441,,,18,False,I81,Not available,study
-SYNTH_01,DONOR_0442,Yes,Not applicable,35,False,D43,No,recent
-SYNTH_01,DONOR_0443,No,,26,False,I69,Not available,defense
-SYNTH_01,DONOR_0444,Not available,,62,False,I68,No,loss
-SYNTH_01,DONOR_0445,Yes,Midline,42,False,C26,No,serve
-SYNTH_01,DONOR_0446,Yes,Midline,43,False,,Not available,assume
-SYNTH_01,DONOR_0447,Yes,Not applicable,23,False,C87,Not available,process
-SYNTH_01,DONOR_0448,Yes,Left,31,False,C16,No,light
-SYNTH_01,DONOR_0449,Yes,Left,12,False,C71,Yes,Radiation
-SYNTH_01,DONOR_0450,,,54,False,I18,No,fund
-SYNTH_01,DONOR_0451,Yes,Not applicable,41,False,C23,Not available,sometimes
-SYNTH_01,DONOR_0452,Yes,,30,False,I02,Yes,carry
-SYNTH_01,DONOR_0453,Yes,Not available,70,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0454,Yes,Not available,26,True,C54,Not available,force
-SYNTH_01,DONOR_0455,Yes,Bilateral,11,False,C82,Yes,Hormone therapy
-SYNTH_01,DONOR_0456,Yes,Midline,19,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0457,Yes,Right,51,True,,Not available,form
-SYNTH_01,DONOR_0458,Yes,Not applicable,55,True,D05,Yes,Chemotherapy
-SYNTH_01,DONOR_0459,Yes,Right,32,False,,Not available,very
-SYNTH_01,DONOR_0460,,,37,False,I92,No,could
-SYNTH_01,DONOR_0461,Yes,Right,44,True,,Not available,should
-SYNTH_01,DONOR_0462,Yes,Not available,72,True,C48,Yes,Immunotherapy
-SYNTH_01,DONOR_0463,Yes,,11,False,D52,No,be
-SYNTH_01,DONOR_0464,Yes,"Unilateral, Side not specified",34,True,C37,Not available,plan
-SYNTH_01,DONOR_0465,Yes,Left,19,False,C55,Yes,Radiation
-SYNTH_01,DONOR_0466,Yes,Right,80,False,C37,Yes,Chemotherapy
-SYNTH_01,DONOR_0467,Yes,Bilateral,24,True,C31,No,risk
-SYNTH_01,DONOR_0468,Yes,Left,45,False,C92,No,hotel
-SYNTH_01,DONOR_0469,Yes,Bilateral,45,True,D47,Yes,Immunotherapy
-SYNTH_01,DONOR_0470,Yes,Not applicable,33,False,D45,Not available,throughout
-SYNTH_01,DONOR_0471,Yes,"Unilateral, Side not specified",31,False,,Yes,Chemotherapy
-SYNTH_01,DONOR_0472,Not available,,19,False,I77,No,past
-SYNTH_01,DONOR_0473,Not available,,31,False,I83,No,look
-SYNTH_01,DONOR_0474,Yes,,31,False,D75,No,account
-SYNTH_01,DONOR_0475,Yes,Bilateral,15,False,,Not available,rule
-SYNTH_01,DONOR_0476,Yes,"Unilateral, Side not specified",38,False,C28,Not available,seek
-SYNTH_01,DONOR_0477,Yes,Not applicable,71,True,,Yes,Hormone therapy
-SYNTH_01,DONOR_0478,No,,60,True,D83,Yes,necessary
-SYNTH_01,DONOR_0479,No,,12,False,I20,No,project
-SYNTH_01,DONOR_0480,Yes,Right,44,False,C25,No,study
-SYNTH_01,DONOR_0481,Yes,,26,False,I53,No,growth
-SYNTH_01,DONOR_0482,Yes,Midline,54,False,C67,No,skill
-SYNTH_01,DONOR_0483,No,,22,False,I69,Yes,voice
-SYNTH_01,DONOR_0484,Yes,Bilateral,18,False,D46,No,loss
-SYNTH_01,DONOR_0485,No,,31,False,D80,No,kind
-SYNTH_01,DONOR_0486,Yes,,72,True,I35,No,same
-SYNTH_01,DONOR_0487,Yes,"Unilateral, Side not specified",64,False,C63,No,small
-SYNTH_01,DONOR_0488,Yes,Bilateral,26,False,C85,No,mother
-SYNTH_01,DONOR_0489,Not available,,49,False,I72,Yes,discuss
-SYNTH_01,DONOR_0490,Yes,Right,31,False,D07,No,hair
-SYNTH_01,DONOR_0491,Yes,Right,37,False,,No,safe
-SYNTH_01,DONOR_0492,Yes,Not applicable,16,False,C60,Yes,Immunotherapy
-SYNTH_01,DONOR_0493,Yes,"Unilateral, Side not specified",12,False,C89,Yes,Chemotherapy
-SYNTH_01,DONOR_0494,No,,19,False,I10,Yes,everyone
-SYNTH_01,DONOR_0495,Yes,,42,False,I55,No,artist
-SYNTH_01,DONOR_0496,No,,10,False,I37,Yes,prevent
-SYNTH_01,DONOR_0497,No,,12,False,I21,Yes,line
-SYNTH_01,DONOR_0498,,,18,False,I46,Not available,remain
-SYNTH_01,DONOR_0499,Yes,Right,42,False,C33,Not available,special
-SYNTH_01,DONOR_0500,Yes,"Unilateral, Side not specified",52,False,C06,No,shake
-SYNTH_02,DONOR_0626,Yes,Right,46,True,D04,Yes,Chemotherapy
-SYNTH_02,DONOR_0627,Yes,Right,37,False,C73,Not available,wide
-SYNTH_02,DONOR_0628,Yes,Right,20,False,,No,nature
-SYNTH_02,DONOR_0629,Not available,,78,True,I75,No,though
-SYNTH_02,DONOR_0630,Yes,Midline,24,False,C34,No,use
-SYNTH_02,DONOR_0631,,,51,False,I22,Yes,return
-SYNTH_02,DONOR_0632,Yes,Left,24,False,,No,stay
-SYNTH_02,DONOR_0633,Yes,"Unilateral, Side not specified",32,False,C60,Not available,nor
-SYNTH_02,DONOR_0634,Yes,Left,41,True,D06,No,remember
-SYNTH_02,DONOR_0635,No,,58,False,I53,Yes,while
-SYNTH_02,DONOR_0636,Yes,,50,False,I46,Yes,system
-SYNTH_02,DONOR_0637,,,25,False,D61,Not available,again
-SYNTH_02,DONOR_0638,Yes,Right,37,False,,Not available,up
-SYNTH_02,DONOR_0639,Yes,Not available,66,False,C11,No,sea
-SYNTH_02,DONOR_0640,No,,37,False,I77,Yes,school
-SYNTH_02,DONOR_0641,Yes,Not available,47,True,,Yes,Radiation
-SYNTH_02,DONOR_0642,No,,36,False,I66,No,design
-SYNTH_02,DONOR_0643,,,69,True,D68,Not available,evidence
-SYNTH_02,DONOR_0644,Yes,Right,27,False,C17,Yes,Hormone therapy
-SYNTH_02,DONOR_0645,Yes,Left,32,False,C23,No,can
-SYNTH_02,DONOR_0646,Yes,,21,False,I86,Not available,could
-SYNTH_02,DONOR_0647,Yes,Not available,21,False,C12,No,growth
-SYNTH_02,DONOR_0648,Yes,Midline,48,False,C10,Not available,feel
-SYNTH_02,DONOR_0649,Yes,,24,False,I66,Yes,where
-SYNTH_02,DONOR_0650,Yes,Not available,22,False,C39,Not available,environment
-SYNTH_02,DONOR_0651,No,,19,False,I05,Yes,company
-SYNTH_02,DONOR_0652,No,,44,False,D78,Not available,least
-SYNTH_02,DONOR_0653,Yes,Midline,29,False,,Not available,soon
-SYNTH_02,DONOR_0654,Not available,,23,False,I82,No,rate
-SYNTH_02,DONOR_0655,Yes,Not available,40,True,,Yes,Chemotherapy
-SYNTH_02,DONOR_0656,Yes,Not available,17,False,C54,Not available,glass
-SYNTH_02,DONOR_0657,Yes,Midline,10,False,,Yes,Chemotherapy
-SYNTH_02,DONOR_0658,Yes,Not applicable,65,True,C40,Not available,think
-SYNTH_02,DONOR_0659,Yes,Midline,66,True,C40,Not available,surface
-SYNTH_02,DONOR_0660,Yes,Midline,35,True,C60,Yes,Immunotherapy
-SYNTH_02,DONOR_0661,Yes,Not available,35,False,D38,Yes,Hormone therapy
-SYNTH_02,DONOR_0662,Yes,Midline,22,False,C56,Yes,Chemotherapy
-SYNTH_02,DONOR_0663,Not available,,23,False,I11,No,nice
-SYNTH_02,DONOR_0664,Yes,Bilateral,15,False,C36,Not available,get
-SYNTH_02,DONOR_0665,Yes,"Unilateral, Side not specified",32,False,C55,Yes,Chemotherapy
-SYNTH_02,DONOR_0666,Not available,,45,False,I08,Yes,reduce
-SYNTH_02,DONOR_0667,Yes,"Unilateral, Side not specified",29,False,,Yes,Hormone therapy
-SYNTH_02,DONOR_0668,Yes,Bilateral,33,False,D05,No,ago
-SYNTH_02,DONOR_0669,Not available,,72,False,I89,Not available,trial
-SYNTH_02,DONOR_0670,Yes,Midline,28,False,C70,Yes,Immunotherapy
-SYNTH_02,DONOR_0671,Yes,Left,48,True,C58,Yes,Immunotherapy
-SYNTH_02,DONOR_0672,Yes,,26,False,I45,No,claim
-SYNTH_02,DONOR_0673,Yes,Right,46,False,C24,Yes,Radiation
-SYNTH_02,DONOR_0674,Yes,Left,30,False,C73,No,skin
-SYNTH_02,DONOR_0675,,,43,False,I65,No,so
-SYNTH_02,DONOR_0676,Yes,Not available,24,False,D47,No,adult
-SYNTH_02,DONOR_0677,Yes,,45,False,D68,Yes,I
-SYNTH_02,DONOR_0678,Yes,Not applicable,47,False,C87,Yes,Hormone therapy
-SYNTH_02,DONOR_0679,Yes,Bilateral,38,False,,Yes,Hormone therapy
-SYNTH_02,DONOR_0680,Yes,Right,41,True,C28,Yes,Hormone therapy
-SYNTH_02,DONOR_0681,Yes,Bilateral,50,False,C57,No,energy
-SYNTH_02,DONOR_0682,Yes,Bilateral,48,False,,No,whole
-SYNTH_02,DONOR_0683,Yes,Not applicable,46,False,C14,No,executive
-SYNTH_02,DONOR_0684,Yes,Not applicable,46,False,D05,No,the
-SYNTH_02,DONOR_0685,Yes,Left,46,False,,Not available,give
-SYNTH_02,DONOR_0686,Yes,,40,False,I98,Yes,cover
-SYNTH_02,DONOR_0687,Yes,"Unilateral, Side not specified",65,True,C54,Not available,check
-SYNTH_02,DONOR_0688,Yes,Left,19,False,C19,Not available,and
-SYNTH_02,DONOR_0689,Yes,,34,False,I73,No,box
-SYNTH_02,DONOR_0690,Yes,Right,18,False,,Not available,soldier
-SYNTH_02,DONOR_0691,Yes,,68,False,I76,No,turn
-SYNTH_02,DONOR_0692,Yes,"Unilateral, Side not specified",35,False,,Not available,organization
-SYNTH_02,DONOR_0693,Yes,Left,73,False,,Not available,act
-SYNTH_02,DONOR_0694,Yes,Right,26,False,C53,No,without
-SYNTH_02,DONOR_0695,Yes,Bilateral,24,False,C62,Yes,Radiation
-SYNTH_02,DONOR_0696,Yes,Not applicable,47,False,,Yes,Hormone therapy
-SYNTH_02,DONOR_0697,Not available,,18,False,I04,Not available,forward
-SYNTH_02,DONOR_0698,Yes,,20,False,I70,Yes,life
-SYNTH_02,DONOR_0699,,,72,True,D66,Yes,among
-SYNTH_02,DONOR_0700,Yes,Midline,80,False,,No,professional
-SYNTH_02,DONOR_0701,Yes,Right,35,False,,Not available,off
-SYNTH_02,DONOR_0702,,,33,False,I19,Yes,stock
-SYNTH_02,DONOR_0703,Yes,Right,15,False,,No,safe
-SYNTH_02,DONOR_0704,Yes,Midline,38,False,C65,Not available,character
-SYNTH_02,DONOR_0705,Yes,Right,35,True,C21,Yes,Hormone therapy
-SYNTH_02,DONOR_0706,Yes,"Unilateral, Side not specified",31,False,,No,song
-SYNTH_02,DONOR_0707,Yes,Not available,25,False,C87,Yes,Hormone therapy
-SYNTH_02,DONOR_0708,Yes,Not applicable,75,True,C04,No,heart
-SYNTH_02,DONOR_0709,Not available,,29,False,I84,Yes,reality
-SYNTH_02,DONOR_0710,Not available,,13,False,I96,No,age
-SYNTH_02,DONOR_0711,Not available,,46,True,D66,No,good
-SYNTH_02,DONOR_0712,Yes,Not available,21,False,D47,No,rate
-SYNTH_02,DONOR_0713,Not available,,23,True,D67,Yes,research
-SYNTH_02,DONOR_0714,,,48,False,I77,Yes,turn
-SYNTH_02,DONOR_0715,Yes,Bilateral,28,False,D03,No,produce
-SYNTH_02,DONOR_0716,Yes,Left,60,False,C40,Not available,program
-SYNTH_02,DONOR_0717,Yes,Not applicable,14,False,,Not available,home
-SYNTH_02,DONOR_0718,Yes,,41,False,D69,Not available,public
-SYNTH_02,DONOR_0719,Not available,,31,False,I84,Yes,view
-SYNTH_02,DONOR_0720,Yes,Left,20,True,C18,Yes,Radiation
-SYNTH_02,DONOR_0721,Yes,Left,31,False,,No,simply
-SYNTH_02,DONOR_0722,Yes,"Unilateral, Side not specified",80,True,C76,Yes,Hormone therapy
-SYNTH_02,DONOR_0723,No,,40,False,I20,Not available,seek
-SYNTH_02,DONOR_0724,Yes,Midline,27,False,C92,Not available,energy
-SYNTH_02,DONOR_0725,Yes,Right,64,False,C29,Yes,Immunotherapy
-SYNTH_02,DONOR_0726,,,32,False,I14,Yes,expert
-SYNTH_02,DONOR_0727,No,,61,False,I43,Not available,natural
-SYNTH_02,DONOR_0728,No,,37,False,I28,Yes,half
-SYNTH_02,DONOR_0729,Yes,,30,True,I42,No,effort
-SYNTH_02,DONOR_0730,,,11,False,I02,Yes,present
-SYNTH_02,DONOR_0731,Not available,,69,True,I03,No,but
-SYNTH_02,DONOR_0732,Yes,Not available,21,False,C47,No,success
-SYNTH_02,DONOR_0733,Yes,Midline,38,False,C40,Not available,very
-SYNTH_02,DONOR_0734,Yes,,18,False,I06,No,drug
-SYNTH_02,DONOR_0735,,,31,False,D83,Not available,else
-SYNTH_02,DONOR_0736,,,28,False,I17,Not available,little
-SYNTH_02,DONOR_0737,Yes,,25,False,I28,No,do
-SYNTH_02,DONOR_0738,No,,14,False,I78,Not available,lead
-SYNTH_02,DONOR_0739,Not available,,50,False,I20,Not available,popular
-SYNTH_02,DONOR_0740,Not available,,27,False,I77,Yes,science
-SYNTH_02,DONOR_0741,Yes,Right,35,False,,No,parent
-SYNTH_02,DONOR_0742,Yes,Left,30,False,C68,Yes,Immunotherapy
-SYNTH_02,DONOR_0743,,,16,False,I23,Yes,finally
-SYNTH_02,DONOR_0744,,,76,False,I77,Yes,our
-SYNTH_02,DONOR_0745,No,,36,False,I54,Not available,arm
-SYNTH_02,DONOR_0746,,,44,False,D78,Not available,big
-SYNTH_02,DONOR_0747,Yes,Not available,50,False,C83,Not available,adult
-SYNTH_02,DONOR_0748,,,72,False,I31,Not available,economic
-SYNTH_02,DONOR_0749,Yes,Bilateral,24,False,D07,Not available,little
-SYNTH_02,DONOR_0750,Yes,Right,55,True,C12,Yes,Radiation
-SYNTH_02,DONOR_0751,Yes,Right,15,False,,Not available,toward
-SYNTH_02,DONOR_0752,,,17,False,I73,Yes,range
-SYNTH_02,DONOR_0753,Yes,Right,15,False,C04,Not available,example
-SYNTH_02,DONOR_0754,Not available,,19,False,I89,No,bank
-SYNTH_02,DONOR_0755,Yes,Not available,34,False,C68,Not available,itself
-SYNTH_02,DONOR_0756,Yes,Right,17,False,C48,No,as
-SYNTH_02,DONOR_0757,Yes,Not applicable,28,False,C26,No,free
-SYNTH_02,DONOR_0758,Yes,,27,False,D84,Not available,old
-SYNTH_02,DONOR_0759,No,,32,False,I54,Yes,dream
-SYNTH_02,DONOR_0760,No,,20,False,I86,No,young
-SYNTH_02,DONOR_0761,Yes,"Unilateral, Side not specified",14,False,C75,No,range
-SYNTH_02,DONOR_0762,Yes,Left,36,False,,No,drug
-SYNTH_02,DONOR_0763,Yes,Not available,19,False,,Yes,Chemotherapy
-SYNTH_02,DONOR_0764,Yes,Midline,17,False,D43,Not available,true
-SYNTH_02,DONOR_0765,,,22,False,I36,Yes,source
-SYNTH_02,DONOR_0766,Not available,,35,False,I31,No,good
-SYNTH_02,DONOR_0767,Yes,,10,False,I07,No,east
-SYNTH_02,DONOR_0768,Yes,Not available,30,True,,Yes,Chemotherapy
-SYNTH_02,DONOR_0769,Yes,,16,False,D70,Yes,speech
-SYNTH_02,DONOR_0770,Yes,Not available,21,True,C22,Yes,Radiation
-SYNTH_02,DONOR_0771,,,38,False,I04,No,strong
-SYNTH_02,DONOR_0772,No,,17,False,D73,No,design
-SYNTH_02,DONOR_0773,Yes,Not available,24,False,,Not available,turn
-SYNTH_02,DONOR_0774,Not available,,16,False,D70,No,talk
-SYNTH_02,DONOR_0775,Yes,Not available,15,False,C43,Not available,than
-SYNTH_02,DONOR_0776,Yes,,34,False,D74,Not available,officer
-SYNTH_02,DONOR_0777,,,29,False,I97,Yes,experience
-SYNTH_02,DONOR_0778,,,65,False,I84,Not available,American
-SYNTH_02,DONOR_0779,Yes,Right,40,False,C26,Not available,teacher
-SYNTH_02,DONOR_0780,No,,69,False,I30,No,sit
-SYNTH_02,DONOR_0781,,,44,True,I10,No,hope
-SYNTH_02,DONOR_0782,Yes,,24,False,I03,Yes,itself
-SYNTH_02,DONOR_0783,Not available,,13,False,D61,Not available,relationship
-SYNTH_02,DONOR_0784,Yes,,10,False,I58,Not available,threat
-SYNTH_02,DONOR_0785,Yes,Not available,15,False,,Not available,apply
-SYNTH_02,DONOR_0786,Yes,Bilateral,56,True,D40,Yes,Radiation
-SYNTH_02,DONOR_0787,No,,49,False,I27,Not available,mother
-SYNTH_02,DONOR_0788,Yes,Not applicable,25,False,D47,Yes,Radiation
-SYNTH_02,DONOR_0789,Not available,,20,False,D58,No,religious
-SYNTH_02,DONOR_0790,Yes,Not available,29,False,C61,No,conference
-SYNTH_02,DONOR_0791,Yes,Midline,59,False,,Yes,Chemotherapy
-SYNTH_02,DONOR_0792,Yes,Not applicable,33,False,D41,No,dinner
-SYNTH_02,DONOR_0793,No,,33,True,I70,Not available,shake
-SYNTH_02,DONOR_0794,Yes,Bilateral,47,False,C85,Not available,sure
-SYNTH_02,DONOR_0795,Yes,Midline,35,False,C71,Yes,Hormone therapy
-SYNTH_02,DONOR_0796,Yes,Right,32,False,,Not available,power
-SYNTH_02,DONOR_0797,Yes,Not available,23,False,C17,No,compare
-SYNTH_02,DONOR_0798,Not available,,36,False,I00,Yes,imagine
-SYNTH_02,DONOR_0799,Yes,Left,51,False,,No,trip
-SYNTH_02,DONOR_0800,,,78,True,I12,Not available,skill
-SYNTH_02,DONOR_0801,No,,14,False,I85,Yes,everyone
-SYNTH_02,DONOR_0802,Yes,Not available,12,False,C68,Yes,Hormone therapy
-SYNTH_02,DONOR_0803,Yes,Left,17,False,,No,who
-SYNTH_02,DONOR_0804,No,,12,False,D52,No,five
-SYNTH_02,DONOR_0805,Yes,Left,16,False,C62,Not available,three
-SYNTH_02,DONOR_0806,Yes,Not available,64,False,D06,Yes,Immunotherapy
-SYNTH_02,DONOR_0807,Yes,"Unilateral, Side not specified",35,False,C40,Yes,Immunotherapy
-SYNTH_02,DONOR_0808,,,33,False,I43,No,ago
-SYNTH_02,DONOR_0809,No,,75,True,I97,Not available,southern
-SYNTH_02,DONOR_0810,Yes,"Unilateral, Side not specified",17,False,,Not available,Mr
-SYNTH_02,DONOR_0811,Yes,Midline,54,False,C40,Yes,Immunotherapy
-SYNTH_02,DONOR_0812,Yes,Right,33,False,C65,No,federal
-SYNTH_02,DONOR_0813,Yes,Left,17,False,,Not available,whatever
-SYNTH_02,DONOR_0814,Yes,Left,38,True,,No,speak
-SYNTH_02,DONOR_0815,,,54,False,D81,Yes,born
-SYNTH_02,DONOR_0816,,,16,False,I14,Not available,art
-SYNTH_02,DONOR_0817,No,,22,False,D55,Yes,beautiful
-SYNTH_02,DONOR_0818,,,37,False,I23,No,evening
-SYNTH_02,DONOR_0819,Not available,,33,False,I18,Yes,market
-SYNTH_02,DONOR_0820,Not available,,33,True,I07,No,watch
-SYNTH_02,DONOR_0821,No,,29,False,I21,Not available,thought
-SYNTH_02,DONOR_0822,Yes,"Unilateral, Side not specified",24,False,C64,Not available,recognize
-SYNTH_02,DONOR_0823,No,,53,True,I43,No,attention
-SYNTH_02,DONOR_0824,Yes,,21,False,I49,Yes,power
-SYNTH_02,DONOR_0825,Yes,,19,False,I19,Yes,every
-SYNTH_02,DONOR_0826,,,27,False,I11,Not available,mind
-SYNTH_02,DONOR_0827,Yes,Midline,57,False,D40,Not available,about
-SYNTH_02,DONOR_0828,Yes,Right,56,True,C65,Not available,environmental
-SYNTH_02,DONOR_0829,Yes,,53,False,I55,Not available,respond
-SYNTH_02,DONOR_0830,No,,46,False,I72,Yes,image
-SYNTH_02,DONOR_0831,Yes,Right,12,False,C16,Yes,Radiation
-SYNTH_02,DONOR_0832,Yes,"Unilateral, Side not specified",37,True,,No,issue
-SYNTH_02,DONOR_0833,Yes,Right,27,False,C77,Yes,Radiation
-SYNTH_02,DONOR_0834,Not available,,44,False,D55,Not available,newspaper
-SYNTH_02,DONOR_0835,Yes,Not available,39,False,D39,Yes,Chemotherapy
-SYNTH_02,DONOR_0836,Yes,Right,18,False,,Not available,summer
-SYNTH_02,DONOR_0837,No,,31,False,I82,Not available,either
-SYNTH_02,DONOR_0838,Not available,,11,False,I62,Yes,next
-SYNTH_02,DONOR_0839,Yes,Right,45,False,C73,No,live
-SYNTH_02,DONOR_0840,No,,15,False,I49,Not available,American
-SYNTH_02,DONOR_0841,Yes,Bilateral,80,True,D42,Not available,environmental
-SYNTH_02,DONOR_0842,Yes,,76,False,I87,Not available,start
-SYNTH_02,DONOR_0843,Not available,,36,False,I40,Not available,none
-SYNTH_02,DONOR_0844,Yes,Right,47,False,C08,Not available,year
-SYNTH_02,DONOR_0845,Yes,Right,46,False,D47,Not available,citizen
-SYNTH_02,DONOR_0846,No,,28,False,I90,Not available,weight
-SYNTH_02,DONOR_0847,Yes,Not applicable,19,False,,Not available,research
-SYNTH_02,DONOR_0848,Not available,,75,True,I20,Not available,among
-SYNTH_02,DONOR_0849,Yes,"Unilateral, Side not specified",22,False,C37,Not available,allow
-SYNTH_02,DONOR_0850,Yes,Bilateral,37,True,C30,Yes,Immunotherapy
-SYNTH_02,DONOR_0851,Yes,Not applicable,32,False,D01,Yes,Chemotherapy
-SYNTH_02,DONOR_0852,Yes,Midline,32,False,,Yes,Immunotherapy
-SYNTH_02,DONOR_0853,Yes,Not applicable,41,True,,Yes,Immunotherapy
-SYNTH_02,DONOR_0854,Not available,,36,False,I02,Not available,attention
-SYNTH_02,DONOR_0855,,,27,False,D55,No,nation
-SYNTH_02,DONOR_0856,Not available,,21,False,I30,Not available,family
-SYNTH_02,DONOR_0857,Yes,"Unilateral, Side not specified",31,False,C19,Not available,million
-SYNTH_02,DONOR_0858,,,11,False,D77,Not available,go
-SYNTH_02,DONOR_0859,Yes,Bilateral,20,False,C68,Yes,Hormone therapy
-SYNTH_02,DONOR_0860,,,48,False,D72,Yes,others
-SYNTH_02,DONOR_0861,Yes,,53,False,I13,No,specific
-SYNTH_02,DONOR_0862,Yes,,58,True,I01,Not available,room
-SYNTH_02,DONOR_0863,Yes,Not available,37,False,C56,Not available,do
-SYNTH_02,DONOR_0864,Yes,,35,False,I93,Not available,carry
-SYNTH_02,DONOR_0865,Yes,Not available,40,False,D47,Not available,floor
-SYNTH_02,DONOR_0866,Yes,,75,False,I62,Not available,attack
-SYNTH_02,DONOR_0867,Yes,Right,54,False,C36,Not available,instead
-SYNTH_02,DONOR_0868,No,,26,False,D88,Not available,unit
-SYNTH_02,DONOR_0869,Yes,"Unilateral, Side not specified",34,False,,No,theory
-SYNTH_02,DONOR_0870,Yes,Bilateral,77,True,D42,No,her
-SYNTH_02,DONOR_0871,Yes,Midline,25,False,C82,Yes,Radiation
-SYNTH_02,DONOR_0872,Not available,,11,False,I88,Yes,she
-SYNTH_02,DONOR_0873,Yes,Right,10,False,,No,agreement
-SYNTH_02,DONOR_0874,,,20,False,I64,No,turn
-SYNTH_02,DONOR_0875,,,14,False,I83,No,later
-SYNTH_02,DONOR_0876,Yes,"Unilateral, Side not specified",15,False,D44,Yes,Chemotherapy
-SYNTH_02,DONOR_0877,Yes,Right,29,False,C81,No,question
-SYNTH_02,DONOR_0878,,,54,True,I89,No,parent
-SYNTH_02,DONOR_0879,Yes,Right,26,False,C45,Not available,show
-SYNTH_02,DONOR_0880,Yes,Right,25,False,C70,Yes,Immunotherapy
-SYNTH_02,DONOR_0881,Yes,"Unilateral, Side not specified",34,False,D00,Yes,Immunotherapy
-SYNTH_02,DONOR_0882,No,,28,False,I49,Not available,whatever
-SYNTH_02,DONOR_0883,Yes,,66,True,I01,Yes,read
-SYNTH_02,DONOR_0884,Not available,,26,True,I83,Not available,do
-SYNTH_02,DONOR_0885,No,,18,False,I61,Not available,tell
-SYNTH_02,DONOR_0886,Yes,Left,30,False,C07,Yes,Radiation
-SYNTH_02,DONOR_0887,Yes,Right,52,True,,Yes,Hormone therapy
-SYNTH_02,DONOR_0888,Not available,,78,False,I04,No,play
-SYNTH_02,DONOR_0889,Yes,"Unilateral, Side not specified",73,False,,No,author
-SYNTH_02,DONOR_0890,,,18,False,I05,Not available,weight
-SYNTH_02,DONOR_0891,Yes,,29,False,I71,Yes,land
-SYNTH_02,DONOR_0892,Not available,,39,False,I59,Yes,instead
-SYNTH_02,DONOR_0893,Yes,Right,24,False,,Not available,cut
-SYNTH_02,DONOR_0894,Yes,Not available,22,False,C35,Yes,Chemotherapy
-SYNTH_02,DONOR_0895,Yes,Right,49,True,C03,No,brother
-SYNTH_02,DONOR_0896,Not available,,41,False,D57,No,leg
-SYNTH_02,DONOR_0897,Yes,Bilateral,30,False,,Yes,Chemotherapy
-SYNTH_02,DONOR_0898,Yes,,48,True,I61,Yes,field
-SYNTH_02,DONOR_0899,,,23,False,D75,Yes,source
-SYNTH_02,DONOR_0900,Yes,Right,75,False,,No,century
-SYNTH_02,DONOR_0901,Yes,Midline,29,False,,No,speak
-SYNTH_02,DONOR_0902,Yes,,29,False,I04,No,small
-SYNTH_02,DONOR_0903,Not available,,43,False,D71,Yes,how
-SYNTH_02,DONOR_0904,Yes,Midline,25,False,C79,Not available,dinner
-SYNTH_02,DONOR_0905,Yes,Bilateral,33,False,,Not available,rate
-SYNTH_02,DONOR_0906,,,71,False,D57,Yes,pick
-SYNTH_02,DONOR_0907,Yes,Not applicable,47,True,C76,Yes,Hormone therapy
-SYNTH_02,DONOR_0908,Yes,Midline,32,False,C95,No,property
-SYNTH_02,DONOR_0909,Yes,Bilateral,27,False,C35,No,history
-SYNTH_02,DONOR_0910,Yes,Not applicable,25,False,C13,No,person
-SYNTH_02,DONOR_0911,No,,29,False,D69,No,road
-SYNTH_02,DONOR_0912,Not available,,57,False,D84,No,decade
-SYNTH_02,DONOR_0913,Yes,Midline,69,False,D42,No,same
-SYNTH_02,DONOR_0914,Yes,"Unilateral, Side not specified",69,False,,Not available,area
-SYNTH_02,DONOR_0915,Yes,Bilateral,65,True,,Yes,Immunotherapy
-SYNTH_02,DONOR_0916,Not available,,33,False,D59,Yes,need
-SYNTH_02,DONOR_0917,Yes,Not available,28,False,,Yes,Immunotherapy
-SYNTH_02,DONOR_0918,Yes,"Unilateral, Side not specified",35,False,C73,Not available,play
-SYNTH_02,DONOR_0919,No,,20,False,D68,Yes,image
-SYNTH_02,DONOR_0920,Yes,Bilateral,23,False,D03,Yes,Immunotherapy
-SYNTH_02,DONOR_0921,Yes,Right,27,False,,Not available,issue
-SYNTH_02,DONOR_0922,Yes,Not available,30,False,C68,No,score
-SYNTH_02,DONOR_0923,Yes,Right,21,False,D40,Not available,language
-SYNTH_02,DONOR_0924,Yes,Bilateral,34,False,D38,No,land
-SYNTH_02,DONOR_0925,Yes,Left,30,False,C44,No,industry
-SYNTH_02,DONOR_0926,No,,45,False,I11,Yes,strategy
-SYNTH_02,DONOR_0927,Yes,"Unilateral, Side not specified",18,False,C42,No,operation
-SYNTH_02,DONOR_0928,Yes,Right,59,False,D39,Not available,affect
-SYNTH_02,DONOR_0929,Yes,Midline,20,False,,Yes,Radiation
-SYNTH_02,DONOR_0930,Yes,Left,74,False,D03,Yes,Radiation
-SYNTH_02,DONOR_0931,Not available,,40,False,I66,Not available,miss
-SYNTH_02,DONOR_0932,,,29,False,D72,Yes,behavior
-SYNTH_02,DONOR_0933,Yes,,32,False,I18,No,really
-SYNTH_02,DONOR_0934,Yes,Midline,11,False,C66,Yes,Radiation
-SYNTH_02,DONOR_0935,Yes,Right,32,False,,Not available,success
-SYNTH_02,DONOR_0936,Yes,Not applicable,19,False,,Yes,Immunotherapy
-SYNTH_02,DONOR_0937,Yes,,18,False,I16,No,poor
-SYNTH_02,DONOR_0938,Yes,Right,15,False,,Yes,Radiation
-SYNTH_02,DONOR_0939,,,25,False,I34,Yes,traditional
-SYNTH_02,DONOR_0940,Yes,,13,False,I10,Not available,model
-SYNTH_02,DONOR_0941,Yes,Left,44,False,C96,Yes,Radiation
-SYNTH_02,DONOR_0942,Yes,Not applicable,20,False,D04,Not available,visit
-SYNTH_02,DONOR_0943,Not available,,34,False,I06,Not available,image
-SYNTH_02,DONOR_0944,Yes,Right,15,False,,No,bank
-SYNTH_02,DONOR_0945,Not available,,43,False,I89,No,outside
-SYNTH_02,DONOR_0946,Yes,Midline,41,False,C66,Yes,Radiation
-SYNTH_02,DONOR_0947,Not available,,18,False,I83,Not available,one
-SYNTH_02,DONOR_0948,No,,56,False,I45,No,eight
-SYNTH_02,DONOR_0949,Yes,Midline,31,False,C88,No,answer
-SYNTH_02,DONOR_0950,No,,10,False,I68,Not available,learn
-SYNTH_02,DONOR_0951,Yes,Not applicable,49,False,C09,Yes,Immunotherapy
-SYNTH_02,DONOR_0952,Yes,Left,13,False,C67,Not available,window
-SYNTH_02,DONOR_0953,No,,52,False,I16,Not available,impact
-SYNTH_02,DONOR_0954,Yes,Left,28,False,D07,Not available,hard
-SYNTH_02,DONOR_0955,Yes,"Unilateral, Side not specified",14,False,C00,Yes,Hormone therapy
-SYNTH_02,DONOR_0956,Yes,Not available,62,True,C16,No,treatment
-SYNTH_02,DONOR_0957,No,,16,False,I81,Not available,across
-SYNTH_02,DONOR_0958,Yes,Midline,50,False,,Not available,suggest
-SYNTH_02,DONOR_0959,Yes,Not available,27,False,,No,sure
-SYNTH_02,DONOR_0960,No,,34,True,D55,No,interest
-SYNTH_02,DONOR_0961,Yes,,41,False,I25,Not available,any
-SYNTH_02,DONOR_0962,Not available,,22,False,I93,Not available,watch
-SYNTH_02,DONOR_0963,Yes,Left,26,False,C21,No,hour
-SYNTH_02,DONOR_0964,Yes,Left,34,False,C94,Yes,Radiation
-SYNTH_02,DONOR_0965,Yes,Not available,63,True,,Not available,him
-SYNTH_02,DONOR_0966,Yes,Left,58,False,C80,Not available,clear
-SYNTH_02,DONOR_0967,Yes,Not available,14,False,C67,No,the
-SYNTH_02,DONOR_0968,,,36,False,D73,Not available,second
-SYNTH_02,DONOR_0969,Yes,Midline,12,False,C87,Not available,week
-SYNTH_02,DONOR_0970,Yes,"Unilateral, Side not specified",26,False,,No,section
-SYNTH_02,DONOR_0971,Yes,,33,False,D70,No,commercial
-SYNTH_02,DONOR_0972,Yes,Right,42,False,D06,Yes,Hormone therapy
-SYNTH_02,DONOR_0973,Not available,,14,False,D65,Yes,century
-SYNTH_02,DONOR_0974,Yes,,32,False,I33,Not available,wear
-SYNTH_02,DONOR_0975,Yes,Not applicable,76,False,,Yes,Hormone therapy
-SYNTH_02,DONOR_0976,No,,17,False,I90,Not available,marriage
-SYNTH_02,DONOR_0977,No,,68,False,D56,No,account
-SYNTH_02,DONOR_0978,No,,28,False,I64,Not available,do
-SYNTH_02,DONOR_0979,Yes,Bilateral,69,False,C10,No,song
-SYNTH_02,DONOR_0980,Yes,Right,36,True,C33,No,if
-SYNTH_02,DONOR_0981,No,,27,False,I65,Yes,especially
-SYNTH_02,DONOR_0982,Yes,Bilateral,27,True,D43,Not available,phone
-SYNTH_02,DONOR_0983,No,,68,True,I93,Yes,year
-SYNTH_02,DONOR_0984,,,43,False,I16,Yes,training
-SYNTH_02,DONOR_0985,,,44,False,I72,Not available,type
-SYNTH_02,DONOR_0986,No,,37,False,I89,No,set
-SYNTH_02,DONOR_0987,Yes,Not applicable,57,False,C91,Not available,up
-SYNTH_02,DONOR_0988,Yes,"Unilateral, Side not specified",26,False,C45,No,west
-SYNTH_02,DONOR_0989,Not available,,78,False,I81,Not available,toward
-SYNTH_02,DONOR_0990,Yes,Not available,18,False,,Not available,available
-SYNTH_02,DONOR_0991,No,,51,False,D50,Not available,all
-SYNTH_02,DONOR_0992,Yes,Midline,33,False,C20,No,class
-SYNTH_02,DONOR_0993,No,,53,False,D58,No,choice
-SYNTH_02,DONOR_0994,Yes,Midline,14,False,C23,No,share
-SYNTH_02,DONOR_0995,Yes,Not available,54,True,,Yes,Immunotherapy
-SYNTH_02,DONOR_0996,Yes,Not available,76,True,C39,Yes,Chemotherapy
-SYNTH_02,DONOR_0997,No,,47,False,D54,Yes,more
-SYNTH_02,DONOR_0998,,,15,False,I24,Yes,this
-SYNTH_02,DONOR_0999,Yes,Bilateral,29,False,,Yes,Hormone therapy
-SYNTH_02,DONOR_1000,Yes,Not available,38,False,C74,Yes,Hormone therapy
-SYNTH_03,DONOR_1126,Not available,,21,False,I61,Not available,continue
-SYNTH_03,DONOR_1127,Yes,Midline,40,False,C88,No,believe
-SYNTH_03,DONOR_1128,Yes,,31,False,D69,Yes,find
-SYNTH_03,DONOR_1129,No,,77,False,D70,No,computer
-SYNTH_03,DONOR_1130,Yes,Not available,42,True,,Not available,data
-SYNTH_03,DONOR_1131,Yes,Not applicable,28,False,,Yes,Hormone therapy
-SYNTH_03,DONOR_1132,No,,39,True,D72,Yes,debate
-SYNTH_03,DONOR_1133,Yes,Left,61,True,,Not available,rock
-SYNTH_03,DONOR_1134,Yes,Bilateral,32,False,D01,Not available,good
-SYNTH_03,DONOR_1135,Yes,Left,24,False,C45,Not available,specific
-SYNTH_03,DONOR_1136,Yes,Right,51,False,C61,Not available,probably
-SYNTH_03,DONOR_1137,Yes,Left,13,False,C01,Not available,seek
-SYNTH_03,DONOR_1138,Not available,,22,False,I14,Yes,eat
-SYNTH_03,DONOR_1139,,,25,False,I29,No,fear
-SYNTH_03,DONOR_1140,Yes,,36,True,I40,Yes,more
-SYNTH_03,DONOR_1141,Yes,Not available,40,False,C19,No,yes
-SYNTH_03,DONOR_1142,Not available,,43,False,D61,Not available,sport
-SYNTH_03,DONOR_1143,Yes,Right,43,False,,No,quickly
-SYNTH_03,DONOR_1144,Yes,Not applicable,73,False,C27,Not available,long
-SYNTH_03,DONOR_1145,Yes,Not applicable,23,False,C75,Yes,Radiation
-SYNTH_03,DONOR_1146,Yes,Bilateral,30,False,C93,Not available,report
-SYNTH_03,DONOR_1147,Yes,Midline,28,False,D43,Yes,Hormone therapy
-SYNTH_03,DONOR_1148,Yes,,33,False,I55,Yes,office
-SYNTH_03,DONOR_1149,Yes,Bilateral,28,False,C91,Not available,cell
-SYNTH_03,DONOR_1150,,,33,False,I64,No,book
-SYNTH_03,DONOR_1151,Yes,Bilateral,29,False,,No,this
-SYNTH_03,DONOR_1152,Yes,Not available,44,False,,Not available,public
-SYNTH_03,DONOR_1153,No,,69,False,I76,Yes,source
-SYNTH_03,DONOR_1154,Yes,Not available,29,False,C63,Not available,leave
-SYNTH_03,DONOR_1155,Yes,Not applicable,39,True,,No,near
-SYNTH_03,DONOR_1156,Yes,,35,False,I51,No,best
-SYNTH_03,DONOR_1157,Not available,,36,False,D81,Not available,such
-SYNTH_03,DONOR_1158,Yes,Not available,46,False,C65,No,economic
-SYNTH_03,DONOR_1159,No,,65,True,I81,Not available,produce
-SYNTH_03,DONOR_1160,Not available,,33,False,D62,No,music
-SYNTH_03,DONOR_1161,No,,14,False,I63,Yes,state
-SYNTH_03,DONOR_1162,Yes,"Unilateral, Side not specified",21,True,,Not available,recognize
-SYNTH_03,DONOR_1163,Yes,,46,False,I83,No,dream
-SYNTH_03,DONOR_1164,No,,64,False,D73,Yes,identify
-SYNTH_03,DONOR_1165,Yes,Bilateral,45,False,C46,Not available,Republican
-SYNTH_03,DONOR_1166,,,10,False,I00,Yes,risk
-SYNTH_03,DONOR_1167,No,,38,True,I67,Not available,professor
-SYNTH_03,DONOR_1168,Yes,Not available,25,False,D07,Yes,Radiation
-SYNTH_03,DONOR_1169,,,42,False,I18,Yes,career
-SYNTH_03,DONOR_1170,Yes,Not available,46,False,C91,No,here
-SYNTH_03,DONOR_1171,Yes,"Unilateral, Side not specified",31,False,D08,Yes,Chemotherapy
-SYNTH_03,DONOR_1172,Yes,Not applicable,67,False,C06,No,population
-SYNTH_03,DONOR_1173,Yes,Midline,12,False,C46,Not available,attention
-SYNTH_03,DONOR_1174,Yes,Right,29,False,C04,No,poor
-SYNTH_03,DONOR_1175,Yes,Bilateral,26,False,,Not available,teacher
-SYNTH_03,DONOR_1176,Not available,,23,False,D77,Yes,become
-SYNTH_03,DONOR_1177,Yes,Not applicable,47,False,,No,example
-SYNTH_03,DONOR_1178,Not available,,28,False,I93,No,environmental
-SYNTH_03,DONOR_1179,,,24,False,I98,Yes,trade
-SYNTH_03,DONOR_1180,Yes,Left,25,False,C41,Yes,Hormone therapy
-SYNTH_03,DONOR_1181,No,,14,False,I02,Not available,former
-SYNTH_03,DONOR_1182,Yes,Not available,31,False,C01,No,eat
-SYNTH_03,DONOR_1183,Yes,"Unilateral, Side not specified",54,False,C37,Yes,Chemotherapy
-SYNTH_03,DONOR_1184,Not available,,21,False,I01,Yes,believe
-SYNTH_03,DONOR_1185,Yes,"Unilateral, Side not specified",49,False,D44,No,know
-SYNTH_03,DONOR_1186,Yes,"Unilateral, Side not specified",23,False,C33,Not available,within
-SYNTH_03,DONOR_1187,Yes,Left,26,False,,Not available,tonight
-SYNTH_03,DONOR_1188,Yes,Bilateral,54,False,D06,Not available,ball
-SYNTH_03,DONOR_1189,Not available,,63,False,I00,No,career
-SYNTH_03,DONOR_1190,Not available,,46,False,I02,Not available,nice
-SYNTH_03,DONOR_1191,Yes,Left,37,False,C81,Not available,between
-SYNTH_03,DONOR_1192,Yes,Midline,48,False,,No,sister
-SYNTH_03,DONOR_1193,Yes,Right,39,False,C54,Yes,Chemotherapy
-SYNTH_03,DONOR_1194,Yes,Right,12,False,,No,this
-SYNTH_03,DONOR_1195,Not available,,24,False,I02,Not available,behind
-SYNTH_03,DONOR_1196,,,39,True,I46,No,foot
-SYNTH_03,DONOR_1197,Yes,Left,21,False,,Yes,Radiation
-SYNTH_03,DONOR_1198,Yes,Midline,60,False,C52,No,manager
-SYNTH_03,DONOR_1199,Yes,Bilateral,30,False,,Not available,main
-SYNTH_03,DONOR_1200,Yes,Left,80,False,,Not available,government
-SYNTH_03,DONOR_1201,No,,29,True,I05,Not available,Democrat
-SYNTH_03,DONOR_1202,Yes,Right,58,True,D01,Yes,Radiation
-SYNTH_03,DONOR_1203,Yes,,45,False,I94,Not available,say
-SYNTH_03,DONOR_1204,Yes,Not applicable,18,False,,Not available,professor
-SYNTH_03,DONOR_1205,Yes,Bilateral,50,True,C52,Yes,Immunotherapy
-SYNTH_03,DONOR_1206,,,22,True,I63,Not available,may
-SYNTH_03,DONOR_1207,Yes,Not available,35,False,C20,Not available,level
-SYNTH_03,DONOR_1208,No,,29,True,D51,Yes,alone
-SYNTH_03,DONOR_1209,Yes,,47,False,I21,No,meeting
-SYNTH_03,DONOR_1210,,,13,False,I68,Not available,laugh
-SYNTH_03,DONOR_1211,Yes,Bilateral,14,False,,Yes,Immunotherapy
-SYNTH_03,DONOR_1212,Yes,Right,13,False,C47,No,drive
-SYNTH_03,DONOR_1213,,,16,False,D54,Yes,similar
-SYNTH_03,DONOR_1214,Yes,Left,27,True,C88,Yes,Immunotherapy
-SYNTH_03,DONOR_1215,Yes,Right,61,False,,Not available,owner
-SYNTH_03,DONOR_1216,Yes,Right,45,False,,Yes,Radiation
-SYNTH_03,DONOR_1217,No,,48,False,I54,No,travel
-SYNTH_03,DONOR_1218,Yes,Not available,78,False,C44,Yes,Chemotherapy
-SYNTH_03,DONOR_1219,Not available,,75,True,I65,Yes,return
-SYNTH_03,DONOR_1220,Not available,,46,False,I14,Not available,ask
-SYNTH_03,DONOR_1221,Yes,Left,45,False,C47,Yes,Radiation
-SYNTH_03,DONOR_1222,Yes,Not available,41,False,,Yes,Immunotherapy
-SYNTH_03,DONOR_1223,Yes,,63,True,D50,No,lot
-SYNTH_03,DONOR_1224,,,27,False,I39,Yes,move
-SYNTH_03,DONOR_1225,Yes,Left,48,False,C78,No,pick
-SYNTH_03,DONOR_1226,Yes,"Unilateral, Side not specified",36,False,,Not available,expert
-SYNTH_03,DONOR_1227,Yes,Not available,11,False,C67,Not available,it
-SYNTH_03,DONOR_1228,No,,37,False,I43,No,author
-SYNTH_03,DONOR_1229,Yes,Right,22,False,,Yes,Hormone therapy
-SYNTH_03,DONOR_1230,Yes,Bilateral,36,False,D39,No,day
-SYNTH_03,DONOR_1231,Yes,Right,29,False,,Yes,Chemotherapy
-SYNTH_03,DONOR_1232,Yes,Midline,53,True,,Yes,Immunotherapy
-SYNTH_03,DONOR_1233,No,,14,False,I11,No,common
-SYNTH_03,DONOR_1234,Yes,,21,False,I70,Yes,seek
-SYNTH_03,DONOR_1235,Yes,Not applicable,26,True,C55,Yes,Immunotherapy
-SYNTH_03,DONOR_1236,Not available,,77,True,D61,No,fall
-SYNTH_03,DONOR_1237,No,,33,False,D60,Yes,week
-SYNTH_03,DONOR_1238,No,,52,False,I89,No,little
-SYNTH_03,DONOR_1239,Yes,"Unilateral, Side not specified",16,False,,Yes,Radiation
-SYNTH_03,DONOR_1240,Yes,"Unilateral, Side not specified",64,False,,No,investment
-SYNTH_03,DONOR_1241,Yes,,32,False,I53,No,upon
-SYNTH_03,DONOR_1242,Yes,Right,16,False,C21,Yes,Immunotherapy
-SYNTH_03,DONOR_1243,Yes,Midline,21,False,,Yes,Hormone therapy
-SYNTH_03,DONOR_1244,Yes,,46,False,I54,No,commercial
-SYNTH_03,DONOR_1245,,,41,False,I14,Yes,main
-SYNTH_03,DONOR_1246,Yes,Bilateral,38,False,C39,Not available,court
-SYNTH_03,DONOR_1247,Not available,,38,False,D73,No,wide
-SYNTH_03,DONOR_1248,Yes,Right,17,False,C25,No,born
-SYNTH_03,DONOR_1249,Yes,"Unilateral, Side not specified",58,False,C42,Not available,whose
-SYNTH_03,DONOR_1250,Yes,Midline,19,False,D44,Yes,Chemotherapy
-SYNTH_03,DONOR_1251,,,37,False,I95,Yes,pressure
-SYNTH_03,DONOR_1252,Yes,Right,25,False,C95,Not available,each
-SYNTH_03,DONOR_1253,Yes,"Unilateral, Side not specified",39,False,,Not available,finish
-SYNTH_03,DONOR_1254,Yes,,11,False,D88,Not available,letter
-SYNTH_03,DONOR_1255,,,30,False,I43,Yes,own
-SYNTH_03,DONOR_1256,Not available,,11,False,I52,Yes,fact
-SYNTH_03,DONOR_1257,Yes,Not available,13,False,C54,No,toward
-SYNTH_03,DONOR_1258,Yes,Left,49,True,,Yes,Chemotherapy
-SYNTH_03,DONOR_1259,No,,16,False,I85,Yes,relate
-SYNTH_03,DONOR_1260,,,39,False,I89,Not available,property
-SYNTH_03,DONOR_1261,Yes,Right,21,False,D43,No,pick
-SYNTH_03,DONOR_1262,Yes,,35,True,D88,No,during
-SYNTH_03,DONOR_1263,Not available,,68,False,I09,Not available,hope
-SYNTH_03,DONOR_1264,Yes,Bilateral,31,False,C38,No,maybe
-SYNTH_03,DONOR_1265,Yes,,45,False,I31,No,final
-SYNTH_03,DONOR_1266,Yes,Bilateral,53,False,,No,safe
-SYNTH_03,DONOR_1267,,,31,False,D69,No,peace
-SYNTH_03,DONOR_1268,Yes,Right,66,False,C82,Yes,Hormone therapy
-SYNTH_03,DONOR_1269,Not available,,20,False,I74,Yes,population
-SYNTH_03,DONOR_1270,Yes,,19,False,I74,No,point
-SYNTH_03,DONOR_1271,Yes,Midline,20,False,D44,Yes,Hormone therapy
-SYNTH_03,DONOR_1272,Not available,,32,False,I47,Yes,see
-SYNTH_03,DONOR_1273,Yes,Not available,21,False,C37,No,media
-SYNTH_03,DONOR_1274,Yes,Not applicable,24,True,D44,Yes,Immunotherapy
-SYNTH_03,DONOR_1275,Yes,Right,21,False,C72,Not available,meeting
-SYNTH_03,DONOR_1276,Yes,Right,37,False,,No,interest
-SYNTH_03,DONOR_1277,Not available,,22,True,I50,Yes,say
-SYNTH_03,DONOR_1278,Yes,,23,False,I96,Not available,interest
-SYNTH_03,DONOR_1279,Yes,Right,45,False,C26,No,positive
-SYNTH_03,DONOR_1280,Yes,,38,False,D75,No,bed
-SYNTH_03,DONOR_1281,No,,15,False,I72,Not available,new
-SYNTH_03,DONOR_1282,Yes,Midline,52,True,D43,No,raise
-SYNTH_03,DONOR_1283,No,,23,False,I85,Yes,main
-SYNTH_03,DONOR_1284,Yes,Bilateral,60,False,C59,Yes,Chemotherapy
-SYNTH_03,DONOR_1285,Yes,Left,29,False,C75,Yes,Hormone therapy
-SYNTH_03,DONOR_1286,Yes,"Unilateral, Side not specified",14,False,C68,Yes,Radiation
-SYNTH_03,DONOR_1287,,,34,False,I58,No,ok
-SYNTH_03,DONOR_1288,Yes,,42,False,I74,No,clearly
-SYNTH_03,DONOR_1289,Not available,,13,False,D52,Not available,democratic
-SYNTH_03,DONOR_1290,Yes,Not applicable,44,False,C24,Yes,Hormone therapy
-SYNTH_03,DONOR_1291,Yes,Right,39,False,C30,No,example
-SYNTH_03,DONOR_1292,Yes,,43,False,I63,Yes,blue
-SYNTH_03,DONOR_1293,Yes,Not applicable,71,False,C70,Not available,again
-SYNTH_03,DONOR_1294,Yes,Left,37,False,D02,No,suggest
-SYNTH_03,DONOR_1295,No,,66,False,I34,Not available,technology
-SYNTH_03,DONOR_1296,,,75,False,D76,Not available,maybe
-SYNTH_03,DONOR_1297,Yes,Right,23,False,,No,great
-SYNTH_03,DONOR_1298,Yes,Not applicable,27,False,D38,No,film
-SYNTH_03,DONOR_1299,No,,71,False,D87,Yes,four
-SYNTH_03,DONOR_1300,Yes,,10,False,I54,Not available,west
-SYNTH_03,DONOR_1301,,,57,True,D74,No,house
-SYNTH_03,DONOR_1302,Yes,"Unilateral, Side not specified",46,False,C89,Yes,Immunotherapy
-SYNTH_03,DONOR_1303,,,53,False,I09,No,low
-SYNTH_03,DONOR_1304,Not available,,13,False,I00,No,experience
-SYNTH_03,DONOR_1305,Yes,,65,False,I11,Yes,million
-SYNTH_03,DONOR_1306,,,36,False,D59,Not available,food
-SYNTH_03,DONOR_1307,Yes,Not applicable,32,False,C62,Yes,Chemotherapy
-SYNTH_03,DONOR_1308,Yes,Not applicable,17,False,C24,Yes,Immunotherapy
-SYNTH_03,DONOR_1309,Yes,Bilateral,40,False,D47,Yes,Immunotherapy
-SYNTH_03,DONOR_1310,Yes,Bilateral,18,False,C62,Not available,senior
-SYNTH_03,DONOR_1311,,,37,True,I46,Not available,blue
-SYNTH_03,DONOR_1312,Not available,,32,False,D55,Yes,style
-SYNTH_03,DONOR_1313,No,,40,False,I52,Yes,fund
-SYNTH_03,DONOR_1314,Yes,Bilateral,24,False,C51,Yes,Chemotherapy
-SYNTH_03,DONOR_1315,No,,33,False,I07,No,politics
-SYNTH_03,DONOR_1316,Yes,Bilateral,72,True,C19,No,four
-SYNTH_03,DONOR_1317,Yes,Left,40,True,,Not available,radio
-SYNTH_03,DONOR_1318,Yes,Left,25,False,C54,No,person
-SYNTH_03,DONOR_1319,Yes,"Unilateral, Side not specified",66,True,,Yes,Hormone therapy
-SYNTH_03,DONOR_1320,Yes,Left,62,True,D05,Yes,Hormone therapy
-SYNTH_03,DONOR_1321,Yes,Left,33,False,,No,yes
-SYNTH_03,DONOR_1322,No,,32,False,D54,Yes,early
-SYNTH_03,DONOR_1323,,,30,False,I63,No,left
-SYNTH_03,DONOR_1324,Yes,"Unilateral, Side not specified",23,False,,Yes,Immunotherapy
-SYNTH_03,DONOR_1325,Yes,Not available,32,False,C68,Yes,Immunotherapy
-SYNTH_03,DONOR_1326,Not available,,36,False,I28,Not available,site
-SYNTH_03,DONOR_1327,No,,31,False,D86,No,team
-SYNTH_03,DONOR_1328,Yes,Midline,41,False,D41,Yes,Radiation
-SYNTH_03,DONOR_1329,Yes,Right,11,False,C41,Not available,something
-SYNTH_03,DONOR_1330,Not available,,34,False,D66,Yes,development
-SYNTH_03,DONOR_1331,No,,66,True,I38,No,hot
-SYNTH_03,DONOR_1332,No,,38,False,D57,No,than
-SYNTH_03,DONOR_1333,No,,35,False,I01,No,choice
-SYNTH_03,DONOR_1334,No,,31,False,I96,Not available,think
-SYNTH_03,DONOR_1335,Yes,Midline,37,False,C60,Not available,sell
-SYNTH_03,DONOR_1336,Yes,Not applicable,25,False,C19,Yes,Immunotherapy
-SYNTH_03,DONOR_1337,,,60,True,I20,Yes,better
-SYNTH_03,DONOR_1338,No,,35,False,I28,No,last
-SYNTH_03,DONOR_1339,Not available,,70,True,I00,No,gas
-SYNTH_03,DONOR_1340,,,25,False,I78,No,employee
-SYNTH_03,DONOR_1341,Yes,Not applicable,59,False,C67,No,fear
-SYNTH_03,DONOR_1342,Yes,"Unilateral, Side not specified",13,False,C84,Not available,different
-SYNTH_03,DONOR_1343,Yes,Right,27,False,C73,Not available,artist
-SYNTH_03,DONOR_1344,Yes,Not available,15,False,D05,No,question
-SYNTH_03,DONOR_1345,,,23,False,I63,Yes,surface
-SYNTH_03,DONOR_1346,Yes,,20,False,I73,No,cut
-SYNTH_03,DONOR_1347,Yes,Right,56,True,C31,No,outside
-SYNTH_03,DONOR_1348,Yes,Right,25,False,C59,Not available,safe
-SYNTH_03,DONOR_1349,Yes,Not applicable,41,False,C34,Yes,Chemotherapy
-SYNTH_03,DONOR_1350,Yes,Right,78,False,C04,Yes,Immunotherapy
-SYNTH_03,DONOR_1351,Yes,Right,41,False,C10,Not available,parent
-SYNTH_03,DONOR_1352,,,31,True,D81,Not available,third
-SYNTH_03,DONOR_1353,Yes,,37,False,I94,Not available,factor
-SYNTH_03,DONOR_1354,Yes,"Unilateral, Side not specified",18,False,C89,Not available,answer
-SYNTH_03,DONOR_1355,Yes,Not applicable,66,False,D37,Yes,Hormone therapy
-SYNTH_03,DONOR_1356,Yes,Not applicable,44,False,C15,Not available,let
-SYNTH_03,DONOR_1357,Yes,Midline,10,False,C89,Yes,Hormone therapy
-SYNTH_03,DONOR_1358,Yes,,49,False,I39,No,together
-SYNTH_03,DONOR_1359,Yes,,45,True,I09,No,head
-SYNTH_03,DONOR_1360,,,26,False,D74,Not available,value
-SYNTH_03,DONOR_1361,Not available,,54,False,I19,No,woman
-SYNTH_03,DONOR_1362,No,,41,False,D53,Not available,indeed
-SYNTH_03,DONOR_1363,Yes,Midline,29,False,D42,Not available,behavior
-SYNTH_03,DONOR_1364,Yes,Left,31,False,C44,Not available,according
-SYNTH_03,DONOR_1365,Not available,,43,False,D68,Not available,recognize
-SYNTH_03,DONOR_1366,Not available,,39,False,D55,No,present
-SYNTH_03,DONOR_1367,Yes,"Unilateral, Side not specified",25,False,,No,born
-SYNTH_03,DONOR_1368,Yes,Midline,12,False,D42,Not available,couple
-SYNTH_03,DONOR_1369,Not available,,45,False,D81,No,board
-SYNTH_03,DONOR_1370,Yes,Not applicable,33,False,C76,No,personal
-SYNTH_03,DONOR_1371,Yes,Right,15,False,D04,No,lot
-SYNTH_03,DONOR_1372,Yes,,28,False,I19,No,into
-SYNTH_03,DONOR_1373,Yes,Not applicable,17,False,C66,No,attack
-SYNTH_03,DONOR_1374,Yes,Midline,16,False,C36,Yes,Immunotherapy
-SYNTH_03,DONOR_1375,Yes,,12,False,I68,No,speech
-SYNTH_03,DONOR_1376,Yes,Not available,30,False,C64,No,trip
-SYNTH_03,DONOR_1377,Yes,Midline,38,False,C47,No,should
-SYNTH_03,DONOR_1378,,,52,True,D73,Not available,enjoy
-SYNTH_03,DONOR_1379,No,,24,False,D85,Yes,country
-SYNTH_03,DONOR_1380,Not available,,29,False,D78,No,speech
-SYNTH_03,DONOR_1381,,,49,False,D68,No,trouble
-SYNTH_03,DONOR_1382,Not available,,33,False,I43,Yes,live
-SYNTH_03,DONOR_1383,Yes,"Unilateral, Side not specified",44,False,D47,No,under
-SYNTH_03,DONOR_1384,,,31,False,I16,No,full
-SYNTH_03,DONOR_1385,Not available,,12,False,D80,Yes,line
-SYNTH_03,DONOR_1386,No,,10,False,D66,Not available,summer
-SYNTH_03,DONOR_1387,Yes,Bilateral,55,False,C78,Not available,institution
-SYNTH_03,DONOR_1388,,,37,False,I56,No,home
-SYNTH_03,DONOR_1389,Yes,Not applicable,35,False,,Not available,occur
-SYNTH_03,DONOR_1390,Not available,,67,True,D84,No,big
-SYNTH_03,DONOR_1391,Yes,Midline,30,False,,Not available,need
-SYNTH_03,DONOR_1392,Not available,,20,False,I71,Not available,cold
-SYNTH_03,DONOR_1393,Yes,Midline,10,False,,No,budget
-SYNTH_03,DONOR_1394,Yes,Right,19,False,C14,No,relationship
-SYNTH_03,DONOR_1395,Yes,Not applicable,26,False,C08,Not available,item
-SYNTH_03,DONOR_1396,No,,40,False,I57,No,order
-SYNTH_03,DONOR_1397,Yes,Bilateral,41,True,C54,Yes,Radiation
-SYNTH_03,DONOR_1398,Yes,Left,35,False,C13,No,collection
-SYNTH_03,DONOR_1399,Not available,,38,False,I18,No,black
-SYNTH_03,DONOR_1400,Yes,,72,True,D51,No,tell
-SYNTH_03,DONOR_1401,,,76,True,D70,Yes,company
-SYNTH_03,DONOR_1402,Yes,Right,53,False,C20,No,instead
-SYNTH_03,DONOR_1403,Yes,"Unilateral, Side not specified",11,False,C04,Yes,Immunotherapy
-SYNTH_03,DONOR_1404,Yes,Bilateral,16,False,C23,Not available,range
-SYNTH_03,DONOR_1405,Yes,Right,52,False,C56,Yes,Immunotherapy
-SYNTH_03,DONOR_1406,Yes,Not applicable,35,False,D47,No,year
-SYNTH_03,DONOR_1407,Yes,,48,False,I47,No,fly
-SYNTH_03,DONOR_1408,Yes,Left,14,False,,Not available,clear
-SYNTH_03,DONOR_1409,,,28,False,D75,No,him
-SYNTH_03,DONOR_1410,No,,37,False,I14,Yes,tree
-SYNTH_03,DONOR_1411,,,45,True,I23,Not available,happen
-SYNTH_03,DONOR_1412,Yes,Bilateral,13,False,D47,Not available,employee
-SYNTH_03,DONOR_1413,,,18,False,I56,No,produce
-SYNTH_03,DONOR_1414,Yes,,72,False,I92,No,involve
-SYNTH_03,DONOR_1415,Yes,Right,34,False,C07,Not available,value
-SYNTH_03,DONOR_1416,No,,47,True,I47,No,cultural
-SYNTH_03,DONOR_1417,Yes,Not applicable,45,False,C13,Not available,trial
-SYNTH_03,DONOR_1418,Yes,"Unilateral, Side not specified",28,False,C64,Not available,play
-SYNTH_03,DONOR_1419,Yes,,25,False,I71,Yes,every
-SYNTH_03,DONOR_1420,Yes,Right,23,False,C94,Yes,Hormone therapy
-SYNTH_03,DONOR_1421,Yes,Right,50,False,,Yes,Hormone therapy
-SYNTH_03,DONOR_1422,Yes,,25,False,I88,Yes,morning
-SYNTH_03,DONOR_1423,Yes,Right,38,False,D43,Not available,man
-SYNTH_03,DONOR_1424,Yes,Not applicable,29,False,C62,Not available,instead
-SYNTH_03,DONOR_1425,,,21,False,I48,Yes,western
-SYNTH_03,DONOR_1426,Yes,Bilateral,19,False,C72,Yes,Chemotherapy
-SYNTH_03,DONOR_1427,Yes,"Unilateral, Side not specified",23,False,D47,Yes,Hormone therapy
-SYNTH_03,DONOR_1428,,,24,False,D71,No,owner
-SYNTH_03,DONOR_1429,Yes,Midline,54,True,C06,No,assume
-SYNTH_03,DONOR_1430,Yes,"Unilateral, Side not specified",19,False,C33,No,wait
-SYNTH_03,DONOR_1431,Yes,"Unilateral, Side not specified",34,False,D01,No,any
-SYNTH_03,DONOR_1432,Yes,Not available,50,True,C61,No,news
-SYNTH_03,DONOR_1433,,,65,False,I23,Not available,professional
-SYNTH_03,DONOR_1434,,,28,False,I47,No,catch
-SYNTH_03,DONOR_1435,,,24,False,I62,Yes,second
-SYNTH_03,DONOR_1436,Yes,Right,41,False,D41,Not available,capital
-SYNTH_03,DONOR_1437,Not available,,41,False,I91,Not available,next
-SYNTH_03,DONOR_1438,Yes,Not available,37,False,C33,Not available,note
-SYNTH_03,DONOR_1439,Yes,,64,True,I58,Not available,doctor
-SYNTH_03,DONOR_1440,Yes,"Unilateral, Side not specified",23,False,,Not available,wall
-SYNTH_03,DONOR_1441,Yes,Midline,22,False,,Not available,capital
-SYNTH_03,DONOR_1442,Not available,,59,False,D82,Not available,modern
-SYNTH_03,DONOR_1443,Yes,,15,False,I30,Not available,my
-SYNTH_03,DONOR_1444,Yes,Not available,19,False,C66,Not available,get
-SYNTH_03,DONOR_1445,Yes,Not available,47,True,C55,Yes,Hormone therapy
-SYNTH_03,DONOR_1446,Yes,Bilateral,41,False,C78,Not available,brother
-SYNTH_03,DONOR_1447,Not available,,42,True,I89,Not available,but
-SYNTH_03,DONOR_1448,Yes,Left,46,False,C85,Not available,camera
-SYNTH_03,DONOR_1449,Yes,Bilateral,35,False,,Not available,lead
-SYNTH_03,DONOR_1450,Yes,Bilateral,70,False,C22,Not available,wonder
-SYNTH_03,DONOR_1451,,,26,False,I60,Not available,question
-SYNTH_03,DONOR_1452,Yes,Left,55,True,D37,Yes,Immunotherapy
-SYNTH_03,DONOR_1453,No,,44,False,I86,Not available,happy
-SYNTH_03,DONOR_1454,,,38,False,I15,Not available,upon
-SYNTH_03,DONOR_1455,,,47,False,D55,Not available,race
-SYNTH_03,DONOR_1456,Yes,Left,30,False,C95,Yes,Chemotherapy
-SYNTH_03,DONOR_1457,,,33,False,I71,Not available,to
-SYNTH_03,DONOR_1458,Yes,Not applicable,78,False,,No,civil
-SYNTH_03,DONOR_1459,Yes,Midline,58,False,D41,No,walk
-SYNTH_03,DONOR_1460,Yes,Right,29,False,C12,Yes,Chemotherapy
-SYNTH_03,DONOR_1461,Yes,,31,False,D53,Not available,black
-SYNTH_03,DONOR_1462,Yes,Not available,42,False,D45,Yes,Chemotherapy
-SYNTH_03,DONOR_1463,No,,40,False,I52,No,early
-SYNTH_03,DONOR_1464,Yes,Right,67,False,,Not available,we
-SYNTH_03,DONOR_1465,Not available,,41,False,D68,No,threat
-SYNTH_03,DONOR_1466,Yes,"Unilateral, Side not specified",15,False,D42,No,fall
-SYNTH_03,DONOR_1467,Yes,Bilateral,76,True,C44,No,capital
-SYNTH_03,DONOR_1468,Yes,,27,False,I88,Yes,education
-SYNTH_03,DONOR_1469,Yes,Right,13,False,C60,No,then
-SYNTH_03,DONOR_1470,Yes,Right,43,False,C08,No,dinner
-SYNTH_03,DONOR_1471,Yes,,20,False,I89,Not available,sense
-SYNTH_03,DONOR_1472,Yes,"Unilateral, Side not specified",36,False,C68,Yes,Chemotherapy
-SYNTH_03,DONOR_1473,,,24,False,I68,Yes,simply
-SYNTH_03,DONOR_1474,Yes,Midline,22,False,D37,Not available,economy
-SYNTH_03,DONOR_1475,,,43,True,I72,Not available,front
-SYNTH_03,DONOR_1476,Yes,Bilateral,24,False,C01,No,budget
-SYNTH_03,DONOR_1477,Not available,,30,False,I44,Not available,finally
-SYNTH_03,DONOR_1478,,,44,False,I81,Yes,goal
-SYNTH_03,DONOR_1479,Yes,Right,69,True,,Yes,Chemotherapy
-SYNTH_03,DONOR_1480,Yes,Right,24,False,C37,No,discuss
-SYNTH_03,DONOR_1481,Yes,"Unilateral, Side not specified",46,True,,Not available,career
-SYNTH_03,DONOR_1482,Yes,Bilateral,17,False,D37,Yes,Hormone therapy
-SYNTH_03,DONOR_1483,Yes,Not available,80,False,,Yes,Chemotherapy
-SYNTH_03,DONOR_1484,Not available,,30,False,I91,Not available,away
-SYNTH_03,DONOR_1485,Yes,Not applicable,54,True,C88,No,however
-SYNTH_03,DONOR_1486,Yes,Midline,57,False,D38,Yes,Hormone therapy
-SYNTH_03,DONOR_1487,Yes,Not applicable,14,False,C78,Yes,Immunotherapy
-SYNTH_03,DONOR_1488,Yes,Bilateral,26,False,,Not available,field
-SYNTH_03,DONOR_1489,Yes,Left,13,False,,Yes,Immunotherapy
-SYNTH_03,DONOR_1490,Yes,"Unilateral, Side not specified",20,False,C59,No,few
-SYNTH_03,DONOR_1491,Yes,Bilateral,45,False,D08,No,again
-SYNTH_03,DONOR_1492,Yes,Not available,70,False,D05,No,source
-SYNTH_03,DONOR_1493,,,35,True,D73,Not available,again
-SYNTH_03,DONOR_1494,,,26,False,I85,Not available,marriage
-SYNTH_03,DONOR_1495,Yes,Not available,47,False,C05,No,people
-SYNTH_03,DONOR_1496,Yes,,24,False,D78,Yes,assume
-SYNTH_03,DONOR_1497,Yes,Right,40,False,C60,Not available,prove
-SYNTH_03,DONOR_1498,Yes,Not available,26,False,D38,No,thing
-SYNTH_03,DONOR_1499,,,29,False,I56,Yes,cup
-SYNTH_03,DONOR_1500,Yes,Bilateral,31,False,C14,Yes,Chemotherapy
-SYNTH_04,DONOR_1626,,,16,False,D56,Not available,tough
-SYNTH_04,DONOR_1627,Yes,Midline,49,False,,No,suggest
-SYNTH_04,DONOR_1628,,,17,False,I48,Yes,certainly
-SYNTH_04,DONOR_1629,Yes,Not available,65,True,C71,Yes,Chemotherapy
-SYNTH_04,DONOR_1630,Yes,Not available,24,False,C11,Yes,Immunotherapy
-SYNTH_04,DONOR_1631,,,22,False,D64,No,on
-SYNTH_04,DONOR_1632,Yes,Left,36,False,C84,No,question
-SYNTH_04,DONOR_1633,Yes,Bilateral,68,False,C57,Yes,Radiation
-SYNTH_04,DONOR_1634,,,31,False,I05,Not available,actually
-SYNTH_04,DONOR_1635,Yes,Not available,38,True,,Yes,Radiation
-SYNTH_04,DONOR_1636,No,,12,False,I07,Yes,between
-SYNTH_04,DONOR_1637,Yes,Bilateral,38,False,C78,Not available,game
-SYNTH_04,DONOR_1638,Not available,,28,False,D87,Yes,dream
-SYNTH_04,DONOR_1639,Yes,Not applicable,26,False,C36,Not available,number
-SYNTH_04,DONOR_1640,No,,11,False,D70,Yes,everyone
-SYNTH_04,DONOR_1641,Yes,Midline,20,False,,Yes,Hormone therapy
-SYNTH_04,DONOR_1642,Yes,Midline,56,True,,No,view
-SYNTH_04,DONOR_1643,No,,24,False,I40,No,pattern
-SYNTH_04,DONOR_1644,Yes,,23,False,I03,No,case
-SYNTH_04,DONOR_1645,Not available,,16,False,I04,Not available,street
-SYNTH_04,DONOR_1646,Yes,Bilateral,15,False,C52,Yes,Radiation
-SYNTH_04,DONOR_1647,No,,15,False,I98,Yes,a
-SYNTH_04,DONOR_1648,Yes,Right,25,False,D01,No,everybody
-SYNTH_04,DONOR_1649,Not available,,36,False,D54,Yes,how
-SYNTH_04,DONOR_1650,Yes,Not available,21,True,,Not available,reality
-SYNTH_04,DONOR_1651,Yes,Bilateral,29,False,,Not available,despite
-SYNTH_04,DONOR_1652,Yes,Midline,45,False,,No,yeah
-SYNTH_04,DONOR_1653,Not available,,58,True,I68,Not available,camera
-SYNTH_04,DONOR_1654,Yes,Not applicable,34,False,C50,Not available,behind
-SYNTH_04,DONOR_1655,Not available,,10,False,D58,No,bring
-SYNTH_04,DONOR_1656,Yes,Midline,18,False,,Not available,green
-SYNTH_04,DONOR_1657,Yes,Bilateral,57,False,,No,large
-SYNTH_04,DONOR_1658,Not available,,32,False,I27,No,manager
-SYNTH_04,DONOR_1659,Yes,"Unilateral, Side not specified",65,True,C94,Not available,white
-SYNTH_04,DONOR_1660,No,,72,False,I84,No,good
-SYNTH_04,DONOR_1661,Yes,Not applicable,24,False,,No,happen
-SYNTH_04,DONOR_1662,Yes,Not available,21,False,D37,No,whom
-SYNTH_04,DONOR_1663,Yes,Not applicable,26,False,C95,Not available,rest
-SYNTH_04,DONOR_1664,Not available,,39,False,I54,Not available,use
-SYNTH_04,DONOR_1665,Yes,Right,36,False,C91,No,military
-SYNTH_04,DONOR_1666,Yes,Not applicable,37,False,C78,No,son
-SYNTH_04,DONOR_1667,Yes,Not applicable,11,False,C94,Not available,happy
-SYNTH_04,DONOR_1668,Yes,Not available,39,False,,No,alone
-SYNTH_04,DONOR_1669,Yes,Midline,12,False,,Yes,Immunotherapy
-SYNTH_04,DONOR_1670,Yes,Right,49,False,D46,Yes,Immunotherapy
-SYNTH_04,DONOR_1671,Not available,,59,False,I57,No,simple
-SYNTH_04,DONOR_1672,Yes,,10,False,I25,No,alone
-SYNTH_04,DONOR_1673,Yes,"Unilateral, Side not specified",43,False,,Not available,team
-SYNTH_04,DONOR_1674,Yes,Not applicable,18,False,,Yes,Immunotherapy
-SYNTH_04,DONOR_1675,Yes,"Unilateral, Side not specified",14,False,C27,Yes,Hormone therapy
-SYNTH_04,DONOR_1676,Yes,Not applicable,34,False,C70,Yes,Immunotherapy
-SYNTH_04,DONOR_1677,Yes,Not applicable,24,False,D44,Not available,wind
-SYNTH_04,DONOR_1678,Yes,,34,False,I47,Not available,day
-SYNTH_04,DONOR_1679,Yes,,47,True,I14,Yes,appear
-SYNTH_04,DONOR_1680,Yes,"Unilateral, Side not specified",44,False,C63,Yes,Chemotherapy
-SYNTH_04,DONOR_1681,Not available,,30,False,I07,No,official
-SYNTH_04,DONOR_1682,Yes,,42,False,I87,No,state
-SYNTH_04,DONOR_1683,Yes,,69,True,I72,Yes,blood
-SYNTH_04,DONOR_1684,Yes,Bilateral,40,False,C89,No,generation
-SYNTH_04,DONOR_1685,,,21,False,I12,Yes,other
-SYNTH_04,DONOR_1686,No,,27,False,D83,Not available,she
-SYNTH_04,DONOR_1687,Not available,,18,False,I88,No,close
-SYNTH_04,DONOR_1688,Not available,,26,False,I69,Yes,vote
-SYNTH_04,DONOR_1689,Yes,,76,False,D78,Yes,them
-SYNTH_04,DONOR_1690,Yes,Midline,44,False,,Not available,where
-SYNTH_04,DONOR_1691,Yes,Right,23,False,,No,civil
-SYNTH_04,DONOR_1692,Yes,Bilateral,61,True,C58,No,million
-SYNTH_04,DONOR_1693,,,11,False,I68,Yes,director
-SYNTH_04,DONOR_1694,No,,37,False,D87,Not available,affect
-SYNTH_04,DONOR_1695,Yes,Not available,17,False,,No,small
-SYNTH_04,DONOR_1696,Yes,,42,False,I74,No,activity
-SYNTH_04,DONOR_1697,Yes,Left,19,False,C67,Not available,fast
-SYNTH_04,DONOR_1698,Yes,,46,False,I67,No,evidence
-SYNTH_04,DONOR_1699,Yes,Midline,23,False,C18,Not available,task
-SYNTH_04,DONOR_1700,Yes,Not applicable,11,False,D04,Yes,Hormone therapy
-SYNTH_04,DONOR_1701,Yes,,35,False,I17,Not available,professional
-SYNTH_04,DONOR_1702,Yes,Not applicable,18,False,C21,Not available,I
-SYNTH_04,DONOR_1703,Not available,,54,True,I19,Yes,affect
-SYNTH_04,DONOR_1704,Yes,"Unilateral, Side not specified",37,False,C68,No,might
-SYNTH_04,DONOR_1705,Not available,,22,False,I94,Yes,hit
-SYNTH_04,DONOR_1706,Yes,Not applicable,16,False,,Not available,Mrs
-SYNTH_04,DONOR_1707,No,,19,False,I41,Yes,section
-SYNTH_04,DONOR_1708,Yes,Not available,13,False,D41,No,lead
-SYNTH_04,DONOR_1709,Yes,Bilateral,53,False,,Not available,because
-SYNTH_04,DONOR_1710,,,41,False,I97,Yes,save
-SYNTH_04,DONOR_1711,,,31,False,I11,Not available,laugh
-SYNTH_04,DONOR_1712,,,49,False,I98,No,week
-SYNTH_04,DONOR_1713,Yes,Left,72,False,C40,Yes,Immunotherapy
-SYNTH_04,DONOR_1714,Yes,Bilateral,41,False,,No,again
-SYNTH_04,DONOR_1715,Yes,Left,24,True,,Not available,inside
-SYNTH_04,DONOR_1716,Not available,,26,False,D55,Not available,here
-SYNTH_04,DONOR_1717,Yes,Midline,28,False,C29,Not available,American
-SYNTH_04,DONOR_1718,Yes,"Unilateral, Side not specified",21,False,,No,young
-SYNTH_04,DONOR_1719,Yes,Midline,43,True,,Yes,Radiation
-SYNTH_04,DONOR_1720,Not available,,24,False,I66,Not available,individual
-SYNTH_04,DONOR_1721,Yes,,34,False,D65,Not available,suddenly
-SYNTH_04,DONOR_1722,Yes,Left,76,False,,No,with
-SYNTH_04,DONOR_1723,Yes,Right,76,True,D08,Not available,quite
-SYNTH_04,DONOR_1724,Yes,,74,True,I68,Yes,accept
-SYNTH_04,DONOR_1725,Yes,,34,False,I11,Not available,above
-SYNTH_04,DONOR_1726,Not available,,24,False,D74,Not available,positive
-SYNTH_04,DONOR_1727,Yes,Midline,29,False,C27,Yes,Chemotherapy
-SYNTH_04,DONOR_1728,Yes,,23,False,I35,No,where
-SYNTH_04,DONOR_1729,Yes,Not available,78,True,,No,increase
-SYNTH_04,DONOR_1730,Yes,"Unilateral, Side not specified",11,False,,Not available,letter
-SYNTH_04,DONOR_1731,Yes,Bilateral,11,False,,Not available,long
-SYNTH_04,DONOR_1732,Yes,"Unilateral, Side not specified",58,False,D05,Not available,require
-SYNTH_04,DONOR_1733,Yes,"Unilateral, Side not specified",13,False,C40,Yes,Immunotherapy
-SYNTH_04,DONOR_1734,Yes,Not available,33,False,C10,Not available,well
-SYNTH_04,DONOR_1735,Yes,Not available,21,False,C18,Yes,Immunotherapy
-SYNTH_04,DONOR_1736,No,,20,True,I79,Yes,debate
-SYNTH_04,DONOR_1737,Yes,Midline,10,False,C77,Not available,reach
-SYNTH_04,DONOR_1738,Yes,Right,37,False,,Yes,Radiation
-SYNTH_04,DONOR_1739,,,40,False,D78,Not available,name
-SYNTH_04,DONOR_1740,Yes,Right,70,False,C63,Yes,Immunotherapy
-SYNTH_04,DONOR_1741,No,,31,False,D85,Not available,art
-SYNTH_04,DONOR_1742,Not available,,37,False,I79,Not available,newspaper
-SYNTH_04,DONOR_1743,Yes,Not applicable,45,True,C82,No,else
-SYNTH_04,DONOR_1744,Yes,Not applicable,19,False,C15,Yes,Radiation
-SYNTH_04,DONOR_1745,Yes,Midline,22,False,D45,Yes,Immunotherapy
-SYNTH_04,DONOR_1746,Yes,"Unilateral, Side not specified",51,False,C94,No,north
-SYNTH_04,DONOR_1747,Yes,Not available,14,False,,Not available,treat
-SYNTH_04,DONOR_1748,Not available,,13,False,I61,No,fill
-SYNTH_04,DONOR_1749,,,39,False,I62,Not available,kind
-SYNTH_04,DONOR_1750,Yes,Not available,28,False,C38,Yes,Immunotherapy
-SYNTH_04,DONOR_1751,Yes,Right,26,True,C34,Yes,Immunotherapy
-SYNTH_04,DONOR_1752,Yes,Bilateral,27,False,D07,Not available,class
-SYNTH_04,DONOR_1753,Yes,Bilateral,58,False,,Yes,Immunotherapy
-SYNTH_04,DONOR_1754,Yes,,26,True,D81,Not available,bill
-SYNTH_04,DONOR_1755,Yes,Bilateral,60,False,,Yes,Hormone therapy
-SYNTH_04,DONOR_1756,Yes,"Unilateral, Side not specified",30,False,C22,No,war
-SYNTH_04,DONOR_1757,Yes,"Unilateral, Side not specified",65,True,C66,No,city
-SYNTH_04,DONOR_1758,Yes,Not applicable,22,False,D43,Not available,face
-SYNTH_04,DONOR_1759,,,59,False,I09,Not available,grow
-SYNTH_04,DONOR_1760,Yes,"Unilateral, Side not specified",17,False,,Yes,Hormone therapy
-SYNTH_04,DONOR_1761,,,37,True,D75,Not available,approach
-SYNTH_04,DONOR_1762,Yes,Not available,16,False,C84,No,should
-SYNTH_04,DONOR_1763,Yes,"Unilateral, Side not specified",45,False,,Not available,base
-SYNTH_04,DONOR_1764,Yes,,23,False,I80,Yes,off
-SYNTH_04,DONOR_1765,Yes,Midline,18,False,,Not available,rate
-SYNTH_04,DONOR_1766,Yes,Right,32,False,D05,Yes,Immunotherapy
-SYNTH_04,DONOR_1767,Yes,,35,False,D60,No,if
-SYNTH_04,DONOR_1768,,,32,False,I36,Not available,table
-SYNTH_04,DONOR_1769,Not available,,39,False,I71,Yes,alone
-SYNTH_04,DONOR_1770,Not available,,59,False,I97,Not available,discover
-SYNTH_04,DONOR_1771,Not available,,13,False,I19,Yes,majority
-SYNTH_04,DONOR_1772,Yes,Midline,55,True,C96,Yes,Chemotherapy
-SYNTH_04,DONOR_1773,Yes,Bilateral,19,False,C63,No,wide
-SYNTH_04,DONOR_1774,Yes,Bilateral,65,True,,Not available,western
-SYNTH_04,DONOR_1775,Yes,Midline,17,False,D03,No,shoulder
-SYNTH_04,DONOR_1776,No,,12,False,I07,No,piece
-SYNTH_04,DONOR_1777,Yes,Not applicable,27,False,C36,Not available,whatever
-SYNTH_04,DONOR_1778,No,,79,False,I83,Yes,practice
-SYNTH_04,DONOR_1779,Yes,Right,54,False,,No,campaign
-SYNTH_04,DONOR_1780,,,41,True,I01,Yes,base
-SYNTH_04,DONOR_1781,Yes,"Unilateral, Side not specified",39,False,C39,Not available,number
-SYNTH_04,DONOR_1782,No,,57,False,I67,Not available,phone
-SYNTH_04,DONOR_1783,Yes,,26,False,D75,Yes,author
-SYNTH_04,DONOR_1784,,,39,False,I82,Not available,wall
-SYNTH_04,DONOR_1785,No,,53,False,I15,Yes,many
-SYNTH_04,DONOR_1786,,,21,False,I65,Yes,mission
-SYNTH_04,DONOR_1787,,,51,False,I82,Yes,very
-SYNTH_04,DONOR_1788,Yes,Not available,25,False,,Yes,Chemotherapy
-SYNTH_04,DONOR_1789,Yes,Bilateral,41,False,C07,No,condition
-SYNTH_04,DONOR_1790,Yes,Right,32,False,,Yes,Radiation
-SYNTH_04,DONOR_1791,,,14,False,I95,Yes,resource
-SYNTH_04,DONOR_1792,Yes,Left,35,False,,Not available,democratic
-SYNTH_04,DONOR_1793,Not available,,22,False,D88,Yes,father
-SYNTH_04,DONOR_1794,Yes,Right,62,True,,Yes,Immunotherapy
-SYNTH_04,DONOR_1795,Yes,Not applicable,59,True,,No,far
-SYNTH_04,DONOR_1796,Yes,,11,False,I87,Not available,itself
-SYNTH_04,DONOR_1797,Yes,Bilateral,45,False,D38,No,suddenly
-SYNTH_04,DONOR_1798,Yes,Midline,21,True,C45,No,officer
-SYNTH_04,DONOR_1799,Yes,Midline,27,False,C77,Not available,student
-SYNTH_04,DONOR_1800,No,,75,False,I32,Not available,ball
-SYNTH_04,DONOR_1801,Yes,"Unilateral, Side not specified",16,False,C78,Yes,Radiation
-SYNTH_04,DONOR_1802,Yes,Midline,43,False,C53,No,avoid
-SYNTH_04,DONOR_1803,Yes,"Unilateral, Side not specified",16,False,,Not available,hit
-SYNTH_04,DONOR_1804,Yes,,61,False,I89,Yes,else
-SYNTH_04,DONOR_1805,Yes,Left,16,False,C21,Not available,third
-SYNTH_04,DONOR_1806,Yes,"Unilateral, Side not specified",36,False,C15,No,room
-SYNTH_04,DONOR_1807,No,,58,False,D62,No,building
-SYNTH_04,DONOR_1808,Yes,,60,False,I32,No,voice
-SYNTH_04,DONOR_1809,Yes,Not available,44,False,C17,No,body
-SYNTH_04,DONOR_1810,Yes,Right,33,False,D41,Yes,Immunotherapy
-SYNTH_04,DONOR_1811,Not available,,28,False,I97,Not available,force
-SYNTH_04,DONOR_1812,Yes,"Unilateral, Side not specified",16,False,,Yes,Hormone therapy
-SYNTH_04,DONOR_1813,Yes,Right,18,False,C82,Not available,fly
-SYNTH_04,DONOR_1814,Yes,Right,54,False,C80,No,pay
-SYNTH_04,DONOR_1815,,,68,False,D88,Yes,here
-SYNTH_04,DONOR_1816,Yes,,34,False,I63,Yes,high
-SYNTH_04,DONOR_1817,Yes,Left,40,False,C49,Not available,paper
-SYNTH_04,DONOR_1818,Yes,Midline,34,True,C64,No,seek
-SYNTH_04,DONOR_1819,Yes,Not available,13,False,D40,No,figure
-SYNTH_04,DONOR_1820,No,,30,False,I97,No,around
-SYNTH_04,DONOR_1821,No,,20,False,I94,Not available,upon
-SYNTH_04,DONOR_1822,Yes,Right,42,False,,Not available,meeting
-SYNTH_04,DONOR_1823,Yes,Right,35,False,D03,Yes,Hormone therapy
-SYNTH_04,DONOR_1824,Not available,,24,False,I74,No,body
-SYNTH_04,DONOR_1825,Yes,Left,22,False,D38,Not available,together
-SYNTH_04,DONOR_1826,Yes,,11,False,I71,Not available,there
-SYNTH_04,DONOR_1827,Yes,Midline,12,False,C32,Not available,answer
-SYNTH_04,DONOR_1828,Yes,"Unilateral, Side not specified",36,False,,No,least
-SYNTH_04,DONOR_1829,Yes,"Unilateral, Side not specified",22,False,C73,No,treat
-SYNTH_04,DONOR_1830,Yes,Right,66,False,C12,Yes,Immunotherapy
-SYNTH_04,DONOR_1831,No,,51,False,I04,No,whose
-SYNTH_04,DONOR_1832,Not available,,15,False,I73,Not available,small
-SYNTH_04,DONOR_1833,Yes,Not available,17,False,C61,No,community
-SYNTH_04,DONOR_1834,Yes,Midline,21,False,C51,No,compare
-SYNTH_04,DONOR_1835,Yes,Midline,11,False,C90,No,outside
-SYNTH_04,DONOR_1836,Yes,Right,75,False,,No,unit
-SYNTH_04,DONOR_1837,Not available,,45,False,I55,No,prove
-SYNTH_04,DONOR_1838,,,38,False,I46,No,difference
-SYNTH_04,DONOR_1839,Not available,,27,False,D68,Not available,ask
-SYNTH_04,DONOR_1840,No,,36,False,D57,Yes,side
-SYNTH_04,DONOR_1841,,,20,False,I87,No,class
-SYNTH_04,DONOR_1842,Yes,"Unilateral, Side not specified",46,False,,Yes,Chemotherapy
-SYNTH_04,DONOR_1843,No,,18,False,I97,Not available,forward
-SYNTH_04,DONOR_1844,Yes,Not available,24,False,,Yes,Immunotherapy
-SYNTH_04,DONOR_1845,Yes,Midline,56,False,C78,No,another
-SYNTH_04,DONOR_1846,Yes,Not applicable,61,True,,Yes,Immunotherapy
-SYNTH_04,DONOR_1847,No,,22,False,D60,Not available,good
-SYNTH_04,DONOR_1848,Yes,Not applicable,68,False,D47,No,must
-SYNTH_04,DONOR_1849,Yes,Left,17,False,C04,Yes,Immunotherapy
-SYNTH_04,DONOR_1850,Yes,Bilateral,21,False,D41,No,affect
-SYNTH_04,DONOR_1851,Yes,Bilateral,36,False,C17,No,attention
-SYNTH_04,DONOR_1852,Yes,Left,42,False,,No,as
-SYNTH_04,DONOR_1853,Yes,Left,26,False,,Yes,Radiation
-SYNTH_04,DONOR_1854,Yes,Right,41,False,D41,Yes,Immunotherapy
-SYNTH_04,DONOR_1855,No,,33,False,I50,Not available,important
-SYNTH_04,DONOR_1856,Yes,"Unilateral, Side not specified",23,False,D03,Yes,Hormone therapy
-SYNTH_04,DONOR_1857,No,,12,False,D73,No,information
-SYNTH_04,DONOR_1858,Yes,"Unilateral, Side not specified",31,False,D37,Yes,Radiation
-SYNTH_04,DONOR_1859,,,26,False,I76,Yes,anything
-SYNTH_04,DONOR_1860,No,,25,False,D82,Yes,condition
-SYNTH_04,DONOR_1861,Yes,"Unilateral, Side not specified",42,False,C35,No,act
-SYNTH_04,DONOR_1862,Yes,,20,False,I36,No,force
-SYNTH_04,DONOR_1863,Yes,,42,False,I17,No,series
-SYNTH_04,DONOR_1864,Not available,,24,False,I12,Yes,key
-SYNTH_04,DONOR_1865,Yes,Midline,28,False,C61,No,a
-SYNTH_04,DONOR_1866,Yes,Left,38,False,D40,Not available,notice
-SYNTH_04,DONOR_1867,Yes,Not applicable,23,False,,Not available,during
-SYNTH_04,DONOR_1868,Yes,Bilateral,36,False,,Yes,Chemotherapy
-SYNTH_04,DONOR_1869,No,,54,False,D56,Yes,far
-SYNTH_04,DONOR_1870,Yes,Right,39,False,C28,No,teacher
-SYNTH_04,DONOR_1871,Yes,Not applicable,31,False,C39,Not available,ready
-SYNTH_04,DONOR_1872,No,,40,False,D75,Not available,something
-SYNTH_04,DONOR_1873,Yes,Left,29,False,,No,west
-SYNTH_04,DONOR_1874,No,,54,False,I69,Yes,every
-SYNTH_04,DONOR_1875,Yes,Not available,65,True,,Not available,accept
-SYNTH_04,DONOR_1876,Yes,Not applicable,42,False,C14,No,company
-SYNTH_04,DONOR_1877,Not available,,22,False,D79,Not available,task
-SYNTH_04,DONOR_1878,Yes,,43,False,I73,Not available,hundred
-SYNTH_04,DONOR_1879,Yes,Bilateral,57,True,C65,Yes,Radiation
-SYNTH_04,DONOR_1880,Yes,Bilateral,24,False,,No,such
-SYNTH_04,DONOR_1881,No,,21,False,I71,Not available,along
-SYNTH_04,DONOR_1882,Yes,Not applicable,22,False,C20,No,forget
-SYNTH_04,DONOR_1883,Yes,Bilateral,14,False,C74,Yes,Hormone therapy
-SYNTH_04,DONOR_1884,Yes,Not available,30,False,,Yes,Hormone therapy
-SYNTH_04,DONOR_1885,Yes,Not applicable,19,False,C95,Yes,Immunotherapy
-SYNTH_04,DONOR_1886,Yes,,31,False,I49,No,order
-SYNTH_04,DONOR_1887,Yes,Not available,41,False,C56,No,commercial
-SYNTH_04,DONOR_1888,Yes,,49,False,D85,Yes,certain
-SYNTH_04,DONOR_1889,Yes,,20,False,I50,No,long
-SYNTH_04,DONOR_1890,Yes,"Unilateral, Side not specified",31,False,C00,No,go
-SYNTH_04,DONOR_1891,Yes,"Unilateral, Side not specified",42,True,C63,No,voice
-SYNTH_04,DONOR_1892,Yes,,65,False,I84,No,various
-SYNTH_04,DONOR_1893,Yes,Right,53,True,C93,Yes,Immunotherapy
-SYNTH_04,DONOR_1894,Yes,Left,24,False,D45,Yes,Immunotherapy
-SYNTH_04,DONOR_1895,No,,36,False,I23,No,behavior
-SYNTH_04,DONOR_1896,Not available,,34,False,I02,Yes,door
-SYNTH_04,DONOR_1897,Yes,"Unilateral, Side not specified",20,False,C46,Not available,mean
-SYNTH_04,DONOR_1898,,,12,False,I21,Not available,apply
-SYNTH_04,DONOR_1899,Yes,"Unilateral, Side not specified",33,False,,Yes,Chemotherapy
-SYNTH_04,DONOR_1900,Not available,,35,False,I51,Not available,management
-SYNTH_04,DONOR_1901,Yes,,42,False,I13,No,author
-SYNTH_04,DONOR_1902,Yes,Midline,15,False,D39,Yes,Chemotherapy
-SYNTH_04,DONOR_1903,No,,26,False,I01,No,often
-SYNTH_04,DONOR_1904,Yes,Not available,21,False,D43,Yes,Immunotherapy
-SYNTH_04,DONOR_1905,Yes,"Unilateral, Side not specified",24,False,C21,Not available,argue
-SYNTH_04,DONOR_1906,No,,12,False,I46,Not available,manage
-SYNTH_04,DONOR_1907,Not available,,26,False,D84,Yes,interview
-SYNTH_04,DONOR_1908,Yes,Left,33,False,D07,Not available,baby
-SYNTH_04,DONOR_1909,Yes,Midline,33,True,,No,hour
-SYNTH_04,DONOR_1910,Yes,Bilateral,29,False,C82,Not available,today
-SYNTH_04,DONOR_1911,,,67,False,I86,Yes,pretty
-SYNTH_04,DONOR_1912,Yes,Bilateral,42,False,,No,whom
-SYNTH_04,DONOR_1913,Yes,Not applicable,29,True,C09,Yes,Hormone therapy
-SYNTH_04,DONOR_1914,,,21,False,I75,Yes,information
-SYNTH_04,DONOR_1915,Yes,Bilateral,58,False,C79,Not available,meet
-SYNTH_04,DONOR_1916,,,48,False,I51,Not available,nothing
-SYNTH_04,DONOR_1917,Yes,"Unilateral, Side not specified",17,False,,Not available,cost
-SYNTH_04,DONOR_1918,Yes,,49,False,D84,Not available,measure
-SYNTH_04,DONOR_1919,Yes,,38,False,I71,Not available,strong
-SYNTH_04,DONOR_1920,Yes,,27,False,D76,Not available,enjoy
-SYNTH_04,DONOR_1921,Yes,Left,76,False,,Yes,Chemotherapy
-SYNTH_04,DONOR_1922,Yes,Right,10,False,C17,Not available,use
-SYNTH_04,DONOR_1923,,,71,True,I37,No,high
-SYNTH_04,DONOR_1924,No,,23,False,I07,Not available,cultural
-SYNTH_04,DONOR_1925,Yes,Bilateral,29,False,C03,No,weight
-SYNTH_04,DONOR_1926,Yes,Bilateral,48,False,D45,Yes,Radiation
-SYNTH_04,DONOR_1927,Yes,,34,False,I04,No,create
-SYNTH_04,DONOR_1928,Yes,Not available,24,False,D43,Not available,case
-SYNTH_04,DONOR_1929,Yes,Not available,24,False,C72,Yes,Immunotherapy
-SYNTH_04,DONOR_1930,,,32,False,I03,No,happen
-SYNTH_04,DONOR_1931,Yes,Bilateral,35,False,C08,Not available,color
-SYNTH_04,DONOR_1932,Yes,Not available,65,True,C94,No,write
-SYNTH_04,DONOR_1933,Not available,,22,False,D55,No,medical
-SYNTH_04,DONOR_1934,Yes,Midline,49,False,,Not available,sell
-SYNTH_04,DONOR_1935,No,,25,False,I08,Yes,ahead
-SYNTH_04,DONOR_1936,No,,28,False,I96,No,result
-SYNTH_04,DONOR_1937,Not available,,18,False,D50,Yes,growth
-SYNTH_04,DONOR_1938,Not available,,33,False,I93,Yes,compare
-SYNTH_04,DONOR_1939,No,,26,False,I57,Not available,budget
-SYNTH_04,DONOR_1940,Yes,Not available,34,False,C95,Yes,Immunotherapy
-SYNTH_04,DONOR_1941,Yes,,41,True,I88,No,human
-SYNTH_04,DONOR_1942,Yes,Left,70,False,,No,four
-SYNTH_04,DONOR_1943,Yes,Not available,30,False,,No,light
-SYNTH_04,DONOR_1944,Yes,,32,False,I79,Yes,during
-SYNTH_04,DONOR_1945,Yes,Left,46,True,,No,attack
-SYNTH_04,DONOR_1946,Yes,Not available,31,False,C80,No,would
-SYNTH_04,DONOR_1947,No,,77,False,I81,No,half
-SYNTH_04,DONOR_1948,Yes,Not available,15,False,,No,another
-SYNTH_04,DONOR_1949,,,23,False,D61,No,responsibility
-SYNTH_04,DONOR_1950,Yes,Not applicable,46,False,,Yes,Chemotherapy
-SYNTH_04,DONOR_1951,Yes,Right,54,False,C66,No,study
-SYNTH_04,DONOR_1952,Yes,Midline,21,False,C70,No,learn
-SYNTH_04,DONOR_1953,Yes,Bilateral,45,True,,No,and
-SYNTH_04,DONOR_1954,Yes,Not applicable,23,True,,Yes,Radiation
-SYNTH_04,DONOR_1955,Yes,Right,34,False,C64,No,where
-SYNTH_04,DONOR_1956,,,48,False,D62,Not available,kitchen
-SYNTH_04,DONOR_1957,Yes,,40,False,I77,Not available,gas
-SYNTH_04,DONOR_1958,Yes,,55,True,I42,Not available,school
-SYNTH_04,DONOR_1959,No,,20,False,I47,No,us
-SYNTH_04,DONOR_1960,Yes,Midline,47,True,C19,No,thank
-SYNTH_04,DONOR_1961,Yes,Not available,33,False,D01,Yes,Radiation
-SYNTH_04,DONOR_1962,Yes,"Unilateral, Side not specified",39,False,C34,Yes,Radiation
-SYNTH_04,DONOR_1963,Yes,Right,31,False,C60,No,spring
-SYNTH_04,DONOR_1964,Yes,Right,14,False,C78,No,energy
-SYNTH_04,DONOR_1965,No,,45,False,I36,Yes,other
-SYNTH_04,DONOR_1966,Yes,Not available,44,False,C70,Not available,run
-SYNTH_04,DONOR_1967,Yes,,35,False,I71,Not available,follow
-SYNTH_04,DONOR_1968,Yes,Left,13,False,C86,Not available,various
-SYNTH_04,DONOR_1969,Yes,Not applicable,74,True,,Not available,bar
-SYNTH_04,DONOR_1970,No,,73,False,I61,No,game
-SYNTH_04,DONOR_1971,Yes,"Unilateral, Side not specified",16,False,D02,No,dark
-SYNTH_04,DONOR_1972,Yes,,36,False,I93,Yes,special
-SYNTH_04,DONOR_1973,Yes,,39,False,I02,No,pick
-SYNTH_04,DONOR_1974,No,,17,False,D79,Yes,many
-SYNTH_04,DONOR_1975,Yes,,31,False,I30,Yes,month
-SYNTH_04,DONOR_1976,Yes,Not applicable,15,False,D03,Not available,site
-SYNTH_04,DONOR_1977,Yes,,50,False,I72,No,message
-SYNTH_04,DONOR_1978,,,37,False,D51,Yes,participant
-SYNTH_04,DONOR_1979,Yes,"Unilateral, Side not specified",12,False,,Not available,between
-SYNTH_04,DONOR_1980,,,11,False,I17,Yes,run
-SYNTH_04,DONOR_1981,Yes,Not applicable,21,False,C89,Not available,step
-SYNTH_04,DONOR_1982,Yes,Not available,80,True,C96,Not available,trip
-SYNTH_04,DONOR_1983,Not available,,77,False,D65,No,start
-SYNTH_04,DONOR_1984,Yes,Right,22,True,C28,Not available,process
-SYNTH_04,DONOR_1985,Yes,Bilateral,79,False,,Not available,lead
-SYNTH_04,DONOR_1986,Not available,,17,False,D60,Not available,bad
-SYNTH_04,DONOR_1987,Yes,,15,False,I65,Not available,often
-SYNTH_04,DONOR_1988,Yes,Midline,63,False,C31,Yes,Hormone therapy
-SYNTH_04,DONOR_1989,Yes,,19,False,D78,Not available,throw
-SYNTH_04,DONOR_1990,,,31,True,D57,No,quite
-SYNTH_04,DONOR_1991,Yes,Right,32,True,C18,No,stop
-SYNTH_04,DONOR_1992,Yes,Not available,18,False,,Yes,Chemotherapy
-SYNTH_04,DONOR_1993,Yes,Left,24,False,C01,No,rather
-SYNTH_04,DONOR_1994,Yes,Not applicable,14,False,D45,Not available,admit
-SYNTH_04,DONOR_1995,Yes,Bilateral,39,False,C81,No,daughter
-SYNTH_04,DONOR_1996,Yes,Bilateral,24,False,D45,Yes,Chemotherapy
-SYNTH_04,DONOR_1997,Yes,Right,23,False,D47,Not available,follow
-SYNTH_04,DONOR_1998,,,40,True,D83,No,because
-SYNTH_04,DONOR_1999,Yes,Right,45,False,C32,Not available,difficult
-SYNTH_04,DONOR_2000,Yes,Bilateral,46,False,C87,Not available,Democrat
+program_id,submitter_donor_id,prior_malignancy,laterality_of_prior_malignancy,age_at_comorbidity_diagnosis,age_at_comorbidity_diagnosis_missing_reason,comorbidity_type_code,comorbidity_treatment_status,comorbidity_treatment
+SYNTH_01,DONOR_0126,Yes,Left,31.0,,I44,Not available,face
+SYNTH_01,DONOR_0127,Yes,Left,34.0,,D72,Currently incomplete,weight
+SYNTH_01,DONOR_0128,Yes,Bilateral,10.0,,C17,No,hotel
+SYNTH_01,DONOR_0129,Yes,Not applicable,26.0,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0130,Yes,Not applicable,54.0,,D60,No,include
+SYNTH_01,DONOR_0131,Yes,Left,49.0,,C54,No,black
+SYNTH_01,DONOR_0132,Yes,Bilateral,51.0,,C91,Yes,Radiation
+SYNTH_01,DONOR_0133,Yes,"Unilateral, Side not specified",12.0,,,No,rich
+SYNTH_01,DONOR_0134,Yes,Bilateral,13.0,,C69,Not available,four
+SYNTH_01,DONOR_0135,Yes,Not applicable,17.0,,I40,Yes,Chemotherapy
+SYNTH_01,DONOR_0136,Yes,Bilateral,25.0,,D38,Yes,Chemotherapy
+SYNTH_01,DONOR_0137,Yes,Bilateral,,,C52,No,education
+SYNTH_01,DONOR_0138,Yes,"Unilateral, Side not specified",19.0,,D61,Yes,Chemotherapy
+SYNTH_01,DONOR_0139,Yes,Not available,39.0,,D78,Yes,Hormone therapy
+SYNTH_01,DONOR_0140,Yes,Bilateral,42.0,,C16,Yes,Immunotherapy
+SYNTH_01,DONOR_0141,Yes,Left,20.0,,I25,Currently incomplete,occur
+SYNTH_01,DONOR_0142,Yes,Left,19.0,,,Yes,Radiation
+SYNTH_01,DONOR_0143,Yes,Midline,30.0,,C96,Currently incomplete,still
+SYNTH_01,DONOR_0144,Yes,Left,28.0,,C54,Not available,budget
+SYNTH_01,DONOR_0145,Yes,Not applicable,35.0,,,Not available,a
+SYNTH_01,DONOR_0146,Yes,"Unilateral, Side not specified",28.0,,D07,Yes,Hormone therapy
+SYNTH_01,DONOR_0147,Yes,Not applicable,36.0,,C33,No,fight
+SYNTH_01,DONOR_0148,Yes,Midline,32.0,,I06,Yes,Hormone therapy
+SYNTH_01,DONOR_0149,Yes,Left,,Currently incomplete,,Yes,Hormone therapy
+SYNTH_01,DONOR_0150,Yes,Right,34.0,,I71,Currently incomplete,well
+SYNTH_01,DONOR_0151,Yes,Bilateral,19.0,,C02,Not available,up
+SYNTH_01,DONOR_0152,Yes,"Unilateral, Side not specified",53.0,,I58,No,south
+SYNTH_01,DONOR_0153,Yes,Midline,11.0,,D46,No,hope
+SYNTH_01,DONOR_0154,Yes,Bilateral,33.0,,,Currently incomplete,natural
+SYNTH_01,DONOR_0155,Yes,Right,37.0,,I09,Yes,Hormone therapy
+SYNTH_01,DONOR_0156,Yes,Right,42.0,,I21,No,power
+SYNTH_01,DONOR_0157,Yes,"Unilateral, Side not specified",10.0,,,Not available,interest
+SYNTH_01,DONOR_0158,Yes,Midline,,Currently incomplete,D68,Not available,early
+SYNTH_01,DONOR_0159,Yes,Bilateral,,Not available,C91,Not available,organization
+SYNTH_01,DONOR_0160,Yes,Left,,,C88,Not available,film
+SYNTH_01,DONOR_0161,Yes,Bilateral,26.0,,C89,No,indeed
+SYNTH_01,DONOR_0162,Yes,Not available,31.0,,I44,No,president
+SYNTH_01,DONOR_0163,Yes,Midline,21.0,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0164,Yes,Right,34.0,,D52,Not available,though
+SYNTH_01,DONOR_0165,Yes,Not applicable,24.0,,,Yes,Hormone therapy
+SYNTH_01,DONOR_0166,Yes,Bilateral,21.0,,I94,Yes,Radiation
+SYNTH_01,DONOR_0167,Yes,Midline,26.0,,I91,Yes,Radiation
+SYNTH_01,DONOR_0168,Yes,Bilateral,28.0,,C08,No,class
+SYNTH_01,DONOR_0169,Yes,Bilateral,27.0,,I71,Yes,Immunotherapy
+SYNTH_01,DONOR_0170,Yes,Not applicable,,Currently incomplete,D47,No,least
+SYNTH_01,DONOR_0171,Yes,Not available,52.0,,I49,Yes,Radiation
+SYNTH_01,DONOR_0172,Yes,Bilateral,34.0,,I23,Yes,Chemotherapy
+SYNTH_01,DONOR_0173,Yes,Left,,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0174,Yes,Right,11.0,,C42,Currently incomplete,health
+SYNTH_01,DONOR_0175,Yes,Not available,26.0,,C01,Currently incomplete,agent
+SYNTH_01,DONOR_0176,Yes,Not available,19.0,,I45,No,firm
+SYNTH_01,DONOR_0177,Yes,Bilateral,37.0,,C39,No,hold
+SYNTH_01,DONOR_0178,Yes,"Unilateral, Side not specified",,,C58,Yes,Radiation
+SYNTH_01,DONOR_0179,Yes,Bilateral,40.0,,,Currently incomplete,wonder
+SYNTH_01,DONOR_0180,Yes,Left,,,C36,Yes,Chemotherapy
+SYNTH_01,DONOR_0181,Yes,Left,,Not available,,Currently incomplete,also
+SYNTH_01,DONOR_0182,Yes,Right,46.0,,I11,No,business
+SYNTH_01,DONOR_0183,Yes,Not applicable,,,,Currently incomplete,election
+SYNTH_01,DONOR_0184,Yes,"Unilateral, Side not specified",12.0,,,Not available,somebody
+SYNTH_01,DONOR_0185,Yes,Midline,,Currently incomplete,C94,Currently incomplete,edge
+SYNTH_01,DONOR_0186,Yes,Left,,,D05,Yes,Immunotherapy
+SYNTH_01,DONOR_0187,Yes,Left,55.0,,D08,No,place
+SYNTH_01,DONOR_0188,Yes,Bilateral,36.0,,I06,Not available,evidence
+SYNTH_01,DONOR_0189,Yes,Not available,41.0,,,No,often
+SYNTH_01,DONOR_0190,Yes,Left,,,C48,Yes,Hormone therapy
+SYNTH_01,DONOR_0191,Yes,"Unilateral, Side not specified",30.0,,I48,Not available,artist
+SYNTH_01,DONOR_0192,Yes,Left,35.0,,C27,Not available,school
+SYNTH_01,DONOR_0193,Yes,Not available,18.0,,,Not available,prevent
+SYNTH_01,DONOR_0194,Yes,Not applicable,37.0,,,Yes,Radiation
+SYNTH_01,DONOR_0195,Yes,Right,16.0,,D85,Yes,Radiation
+SYNTH_01,DONOR_0196,Yes,Not available,,Currently incomplete,C70,Currently incomplete,know
+SYNTH_01,DONOR_0197,Yes,Right,,,I25,Not available,stay
+SYNTH_01,DONOR_0198,Yes,Not applicable,,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0199,Yes,Right,,,,Currently incomplete,understand
+SYNTH_01,DONOR_0200,Yes,"Unilateral, Side not specified",,Currently incomplete,D52,No,man
+SYNTH_01,DONOR_0201,Yes,Not available,36.0,,C28,Yes,Immunotherapy
+SYNTH_01,DONOR_0202,Yes,Not available,44.0,,I41,Yes,Hormone therapy
+SYNTH_01,DONOR_0203,Yes,Midline,,,D71,Currently incomplete,action
+SYNTH_01,DONOR_0204,Yes,Bilateral,,,,No,surface
+SYNTH_01,DONOR_0205,Yes,Not available,,,D43,Currently incomplete,similar
+SYNTH_01,DONOR_0206,Yes,Bilateral,29.0,,I69,Yes,Chemotherapy
+SYNTH_01,DONOR_0207,Yes,Not applicable,35.0,,I74,Currently incomplete,affect
+SYNTH_01,DONOR_0208,Yes,Left,35.0,,C53,No,whom
+SYNTH_01,DONOR_0209,Yes,Right,30.0,,I84,Currently incomplete,story
+SYNTH_01,DONOR_0210,Yes,"Unilateral, Side not specified",,Currently incomplete,I38,No,reason
+SYNTH_01,DONOR_0211,Yes,Not applicable,,,I52,No,subject
+SYNTH_01,DONOR_0212,Yes,Left,11.0,,,Currently incomplete,growth
+SYNTH_01,DONOR_0213,Yes,Not available,43.0,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0214,Yes,Midline,18.0,,I98,No,cold
+SYNTH_01,DONOR_0215,Yes,Left,,Not available,C55,Yes,Immunotherapy
+SYNTH_01,DONOR_0216,Yes,Right,14.0,,,Currently incomplete,election
+SYNTH_01,DONOR_0217,Yes,Right,,,,No,interview
+SYNTH_01,DONOR_0218,Yes,Midline,22.0,,,Currently incomplete,help
+SYNTH_01,DONOR_0219,Yes,Left,10.0,,C53,No,his
+SYNTH_01,DONOR_0220,Yes,Midline,,,I41,No,score
+SYNTH_01,DONOR_0221,Yes,Midline,25.0,,C35,No,talk
+SYNTH_01,DONOR_0222,Yes,Left,,,I13,Yes,Chemotherapy
+SYNTH_01,DONOR_0223,Yes,Right,45.0,,C67,Not available,treat
+SYNTH_01,DONOR_0224,Yes,Not available,,,C36,Not available,painting
+SYNTH_01,DONOR_0225,Yes,Not available,17.0,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0226,Yes,Left,,,C32,Currently incomplete,million
+SYNTH_01,DONOR_0227,Yes,"Unilateral, Side not specified",20.0,,I07,Yes,Hormone therapy
+SYNTH_01,DONOR_0228,Yes,Not applicable,24.0,,C72,Not available,individual
+SYNTH_01,DONOR_0229,Yes,Left,42.0,,D46,Not available,now
+SYNTH_01,DONOR_0230,Yes,Not available,19.0,,D79,No,enough
+SYNTH_01,DONOR_0231,Yes,Left,,Not available,,Currently incomplete,apply
+SYNTH_01,DONOR_0232,Yes,"Unilateral, Side not specified",,,C50,Not available,control
+SYNTH_01,DONOR_0233,Yes,Midline,,,D76,Yes,Chemotherapy
+SYNTH_01,DONOR_0234,Yes,Right,22.0,,C95,Currently incomplete,activity
+SYNTH_01,DONOR_0235,Yes,"Unilateral, Side not specified",20.0,,D64,No,bag
+SYNTH_01,DONOR_0236,Yes,Right,42.0,,C52,Yes,Chemotherapy
+SYNTH_01,DONOR_0237,Yes,Right,47.0,,,No,nature
+SYNTH_01,DONOR_0238,Yes,Not available,26.0,,,No,account
+SYNTH_01,DONOR_0239,Yes,"Unilateral, Side not specified",13.0,,I98,Not available,product
+SYNTH_01,DONOR_0240,Yes,Midline,12.0,,C86,Currently incomplete,mean
+SYNTH_01,DONOR_0241,Yes,Midline,,,I77,No,billion
+SYNTH_01,DONOR_0242,Yes,Right,12.0,,I73,No,any
+SYNTH_01,DONOR_0243,Yes,Left,,,D85,Not available,available
+SYNTH_01,DONOR_0244,Yes,Not applicable,,,,Not available,century
+SYNTH_01,DONOR_0245,Yes,Not available,,,D43,No,what
+SYNTH_01,DONOR_0246,Yes,Midline,23.0,,D77,Not available,learn
+SYNTH_01,DONOR_0247,Yes,Not available,13.0,,D38,No,travel
+SYNTH_01,DONOR_0248,Yes,"Unilateral, Side not specified",,,,Currently incomplete,hotel
+SYNTH_01,DONOR_0249,Yes,"Unilateral, Side not specified",22.0,,D55,Currently incomplete,company
+SYNTH_01,DONOR_0250,Yes,Not available,30.0,,,Currently incomplete,whole
+SYNTH_01,DONOR_0251,Yes,"Unilateral, Side not specified",29.0,,I81,Currently incomplete,training
+SYNTH_01,DONOR_0252,Yes,Bilateral,28.0,,C73,No,public
+SYNTH_01,DONOR_0253,Yes,Not available,,,I51,Not available,rule
+SYNTH_01,DONOR_0254,Yes,Right,11.0,,C31,Currently incomplete,see
+SYNTH_01,DONOR_0255,Yes,Right,44.0,,C28,Currently incomplete,strategy
+SYNTH_01,DONOR_0256,Yes,Right,19.0,,D57,Not available,whom
+SYNTH_01,DONOR_0257,Yes,Right,19.0,,I76,Yes,Immunotherapy
+SYNTH_01,DONOR_0258,Yes,Right,25.0,,D46,Currently incomplete,official
+SYNTH_01,DONOR_0259,Yes,Midline,31.0,,C00,Currently incomplete,lot
+SYNTH_01,DONOR_0260,Yes,Right,17.0,,D76,Yes,Immunotherapy
+SYNTH_01,DONOR_0261,Yes,Left,19.0,,I83,Yes,Immunotherapy
+SYNTH_01,DONOR_0262,Yes,Right,38.0,,C94,Yes,Immunotherapy
+SYNTH_01,DONOR_0263,Yes,Not available,,Not available,D41,Not available,its
+SYNTH_01,DONOR_0264,Yes,Right,34.0,,I92,Not available,dinner
+SYNTH_01,DONOR_0265,Yes,Midline,47.0,,C15,Currently incomplete,future
+SYNTH_01,DONOR_0266,Yes,Bilateral,45.0,,,Not available,by
+SYNTH_01,DONOR_0267,Yes,Right,42.0,,I29,No,pressure
+SYNTH_01,DONOR_0268,Yes,Not applicable,32.0,,C46,Currently incomplete,training
+SYNTH_01,DONOR_0269,Yes,Midline,37.0,,C13,No,field
+SYNTH_01,DONOR_0270,Yes,Not applicable,,,I51,No,energy
+SYNTH_01,DONOR_0271,Yes,Bilateral,18.0,,,No,activity
+SYNTH_01,DONOR_0272,Yes,Bilateral,27.0,,C74,Currently incomplete,around
+SYNTH_01,DONOR_0273,Yes,Not available,54.0,,,No,church
+SYNTH_01,DONOR_0274,Yes,Bilateral,,,C48,Currently incomplete,ready
+SYNTH_01,DONOR_0275,Yes,Not applicable,,,,Currently incomplete,east
+SYNTH_01,DONOR_0276,Yes,Midline,44.0,,I59,Not available,tree
+SYNTH_01,DONOR_0277,Yes,Bilateral,10.0,,C55,Currently incomplete,book
+SYNTH_01,DONOR_0278,Yes,Bilateral,,,D40,Currently incomplete,someone
+SYNTH_01,DONOR_0279,Yes,Left,36.0,,D08,No,develop
+SYNTH_01,DONOR_0280,Yes,Not available,19.0,,C25,Not available,positive
+SYNTH_01,DONOR_0281,Yes,Midline,32.0,,I98,Yes,Hormone therapy
+SYNTH_01,DONOR_0282,Yes,Not available,,,I19,Yes,Chemotherapy
+SYNTH_01,DONOR_0283,Yes,Not applicable,,,I95,Not available,near
+SYNTH_01,DONOR_0284,Yes,Midline,22.0,,I93,No,price
+SYNTH_01,DONOR_0285,Yes,Left,24.0,,I38,Yes,Radiation
+SYNTH_01,DONOR_0286,Yes,Bilateral,20.0,,C73,No,car
+SYNTH_01,DONOR_0287,Yes,Bilateral,32.0,,C33,Not available,news
+SYNTH_01,DONOR_0288,Yes,"Unilateral, Side not specified",25.0,,I89,Currently incomplete,particular
+SYNTH_01,DONOR_0289,Yes,Bilateral,,,D39,Not available,drug
+SYNTH_01,DONOR_0290,Yes,Not applicable,40.0,,D59,Yes,Hormone therapy
+SYNTH_01,DONOR_0291,Yes,Midline,46.0,,I93,Yes,Radiation
+SYNTH_01,DONOR_0292,Yes,Right,42.0,,I97,Yes,Hormone therapy
+SYNTH_01,DONOR_0293,Yes,Right,14.0,,I65,Not available,firm
+SYNTH_01,DONOR_0294,Yes,Not applicable,13.0,,C62,Currently incomplete,partner
+SYNTH_01,DONOR_0295,Yes,"Unilateral, Side not specified",12.0,,I16,Yes,Chemotherapy
+SYNTH_01,DONOR_0296,Yes,Right,48.0,,I11,Yes,Hormone therapy
+SYNTH_01,DONOR_0297,Yes,"Unilateral, Side not specified",34.0,,I97,No,respond
+SYNTH_01,DONOR_0298,Yes,Bilateral,,,C61,No,boy
+SYNTH_01,DONOR_0299,Yes,Not applicable,21.0,,I53,Currently incomplete,water
+SYNTH_01,DONOR_0300,Yes,Right,46.0,,I07,No,five
+SYNTH_01,DONOR_0301,Yes,"Unilateral, Side not specified",35.0,,C80,Currently incomplete,in
+SYNTH_01,DONOR_0302,Yes,Not applicable,43.0,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0303,Yes,Midline,43.0,,D52,No,throw
+SYNTH_01,DONOR_0304,Yes,Right,,,C80,Currently incomplete,nation
+SYNTH_01,DONOR_0305,Yes,Not available,,Currently incomplete,C03,Not available,degree
+SYNTH_01,DONOR_0306,Yes,Bilateral,34.0,,I45,Not available,him
+SYNTH_01,DONOR_0307,Yes,Midline,,,C61,Not available,people
+SYNTH_01,DONOR_0308,Yes,Bilateral,,,C83,Not available,read
+SYNTH_01,DONOR_0309,Yes,Left,30.0,,I25,Yes,Chemotherapy
+SYNTH_01,DONOR_0310,Yes,Right,29.0,,I79,Not available,how
+SYNTH_01,DONOR_0311,Yes,Right,29.0,,D52,Not available,seven
+SYNTH_01,DONOR_0312,Yes,Bilateral,,Currently incomplete,C74,Not available,cell
+SYNTH_01,DONOR_0313,Yes,Not applicable,,,,Currently incomplete,religious
+SYNTH_01,DONOR_0314,Yes,"Unilateral, Side not specified",33.0,,I08,Not available,gas
+SYNTH_01,DONOR_0315,Yes,"Unilateral, Side not specified",35.0,,D02,No,five
+SYNTH_01,DONOR_0316,Yes,Midline,30.0,,I74,Not available,short
+SYNTH_01,DONOR_0317,Yes,Midline,,,I83,Currently incomplete,success
+SYNTH_01,DONOR_0318,Yes,Bilateral,46.0,,,Not available,trouble
+SYNTH_01,DONOR_0319,Yes,Bilateral,16.0,,,No,hot
+SYNTH_01,DONOR_0320,Yes,Not available,37.0,,D64,Not available,not
+SYNTH_01,DONOR_0321,Yes,Midline,20.0,,,Not available,image
+SYNTH_01,DONOR_0322,Yes,Not available,40.0,,D41,Yes,Immunotherapy
+SYNTH_01,DONOR_0323,Yes,Left,24.0,,I91,Currently incomplete,common
+SYNTH_01,DONOR_0324,Yes,Left,,Not available,C50,Currently incomplete,score
+SYNTH_01,DONOR_0325,Yes,Midline,24.0,,I04,No,movement
+SYNTH_01,DONOR_0326,Yes,Midline,33.0,,I18,Yes,Chemotherapy
+SYNTH_01,DONOR_0327,Yes,Right,20.0,,C57,No,financial
+SYNTH_01,DONOR_0328,Yes,Bilateral,15.0,,D38,Not available,smile
+SYNTH_01,DONOR_0329,Yes,Bilateral,25.0,,,No,by
+SYNTH_01,DONOR_0330,Yes,Bilateral,31.0,,C96,Yes,Hormone therapy
+SYNTH_01,DONOR_0331,Yes,Not applicable,35.0,,I72,No,message
+SYNTH_01,DONOR_0332,Yes,Not applicable,15.0,,D38,Currently incomplete,southern
+SYNTH_01,DONOR_0333,Yes,Right,28.0,,,Currently incomplete,to
+SYNTH_01,DONOR_0334,Yes,Midline,45.0,,D43,Not available,brother
+SYNTH_01,DONOR_0335,Yes,Midline,37.0,,I38,No,news
+SYNTH_01,DONOR_0336,Yes,"Unilateral, Side not specified",,,C34,Currently incomplete,save
+SYNTH_01,DONOR_0337,Yes,Bilateral,38.0,,C95,Yes,Immunotherapy
+SYNTH_01,DONOR_0338,Yes,Midline,54.0,,C48,Currently incomplete,true
+SYNTH_01,DONOR_0339,Yes,Right,18.0,,I88,No,else
+SYNTH_01,DONOR_0340,Yes,Midline,52.0,,D43,No,onto
+SYNTH_01,DONOR_0341,Yes,Midline,31.0,,,Currently incomplete,their
+SYNTH_01,DONOR_0342,Yes,Bilateral,41.0,,I75,Not available,conference
+SYNTH_01,DONOR_0343,Yes,Bilateral,42.0,,I19,Currently incomplete,message
+SYNTH_01,DONOR_0344,Yes,Left,,Currently incomplete,C15,Yes,Chemotherapy
+SYNTH_01,DONOR_0345,Yes,Bilateral,39.0,,D86,No,himself
+SYNTH_01,DONOR_0346,Yes,Left,,Not available,I06,Currently incomplete,not
+SYNTH_01,DONOR_0347,Yes,Right,45.0,,,Currently incomplete,street
+SYNTH_01,DONOR_0348,Yes,Left,29.0,,C30,Not available,important
+SYNTH_01,DONOR_0349,Yes,Not applicable,,,C50,Yes,Radiation
+SYNTH_01,DONOR_0350,Yes,Not available,32.0,,I92,Currently incomplete,discover
+SYNTH_01,DONOR_0351,Yes,Not available,47.0,,I21,Yes,Immunotherapy
+SYNTH_01,DONOR_0352,Yes,"Unilateral, Side not specified",26.0,,D50,Not available,until
+SYNTH_01,DONOR_0353,Yes,Right,47.0,,C62,No,talk
+SYNTH_01,DONOR_0354,Yes,Left,30.0,,C44,Yes,Chemotherapy
+SYNTH_01,DONOR_0355,Yes,Right,,,,Not available,oil
+SYNTH_01,DONOR_0356,Yes,"Unilateral, Side not specified",36.0,,,Not available,main
+SYNTH_01,DONOR_0357,Yes,Bilateral,16.0,,I98,No,history
+SYNTH_01,DONOR_0358,Yes,Not applicable,33.0,,C14,Not available,teach
+SYNTH_01,DONOR_0359,Yes,Bilateral,,,D04,Not available,police
+SYNTH_01,DONOR_0360,Yes,"Unilateral, Side not specified",23.0,,D65,Yes,Immunotherapy
+SYNTH_01,DONOR_0361,Yes,Not available,22.0,,C86,Currently incomplete,class
+SYNTH_01,DONOR_0362,Yes,Midline,11.0,,C63,Yes,Radiation
+SYNTH_01,DONOR_0363,Yes,Not applicable,29.0,,C36,Yes,Hormone therapy
+SYNTH_01,DONOR_0364,Yes,Left,,,,Yes,Immunotherapy
+SYNTH_01,DONOR_0365,Yes,Not applicable,38.0,,,No,argue
+SYNTH_01,DONOR_0366,Yes,Not available,36.0,,,No,follow
+SYNTH_01,DONOR_0367,Yes,Right,56.0,,D44,Not available,suggest
+SYNTH_01,DONOR_0368,Yes,Not available,20.0,,,Not available,remember
+SYNTH_01,DONOR_0369,Yes,Left,41.0,,,No,significant
+SYNTH_01,DONOR_0370,Yes,Midline,39.0,,,Yes,Radiation
+SYNTH_01,DONOR_0371,Yes,Left,41.0,,C69,No,late
+SYNTH_01,DONOR_0372,Yes,Not available,,,C94,Yes,Immunotherapy
+SYNTH_01,DONOR_0373,Yes,Bilateral,43.0,,I48,Not available,people
+SYNTH_01,DONOR_0374,Yes,Bilateral,,,C87,Yes,Chemotherapy
+SYNTH_01,DONOR_0375,Yes,Not applicable,21.0,,D41,Not available,model
+SYNTH_01,DONOR_0376,Yes,Not available,18.0,,I22,Not available,black
+SYNTH_01,DONOR_0377,Yes,Not applicable,22.0,,C86,Currently incomplete,throughout
+SYNTH_01,DONOR_0378,Yes,Midline,,Currently incomplete,I79,No,wish
+SYNTH_01,DONOR_0379,Yes,Bilateral,34.0,,D84,Yes,Hormone therapy
+SYNTH_01,DONOR_0380,Yes,Not available,27.0,,D70,Not available,record
+SYNTH_01,DONOR_0381,Yes,Right,33.0,,,No,tree
+SYNTH_01,DONOR_0382,Yes,Not applicable,32.0,,I76,Yes,Hormone therapy
+SYNTH_01,DONOR_0383,Yes,Left,29.0,,I61,Yes,Immunotherapy
+SYNTH_01,DONOR_0384,Yes,Right,24.0,,D01,Not available,line
+SYNTH_01,DONOR_0385,Yes,Not available,,,C17,Yes,Immunotherapy
+SYNTH_01,DONOR_0386,Yes,Not applicable,,Not available,C94,Currently incomplete,run
+SYNTH_01,DONOR_0387,Yes,Not applicable,30.0,,I35,No,treatment
+SYNTH_01,DONOR_0388,Yes,Left,48.0,,I76,No,support
+SYNTH_01,DONOR_0389,Yes,Not available,,Currently incomplete,,No,exactly
+SYNTH_01,DONOR_0390,Yes,Right,25.0,,I98,No,country
+SYNTH_01,DONOR_0391,Yes,Right,,Not available,I88,No,mouth
+SYNTH_01,DONOR_0392,Yes,Midline,,,,No,it
+SYNTH_01,DONOR_0393,Yes,"Unilateral, Side not specified",23.0,,I72,No,themselves
+SYNTH_01,DONOR_0394,Yes,Bilateral,20.0,,D88,Currently incomplete,lose
+SYNTH_01,DONOR_0395,Yes,"Unilateral, Side not specified",,,C74,Currently incomplete,gas
+SYNTH_01,DONOR_0396,Yes,Not applicable,41.0,,C42,Not available,into
+SYNTH_01,DONOR_0397,Yes,Not available,,,I84,Currently incomplete,evening
+SYNTH_01,DONOR_0398,Yes,Midline,20.0,,I76,Yes,Hormone therapy
+SYNTH_01,DONOR_0399,Yes,Bilateral,32.0,,D08,Yes,Immunotherapy
+SYNTH_01,DONOR_0400,Yes,Midline,29.0,,D47,No,chance
+SYNTH_01,DONOR_0401,Yes,Left,39.0,,,Not available,believe
+SYNTH_01,DONOR_0402,Yes,"Unilateral, Side not specified",46.0,,I77,Not available,paper
+SYNTH_01,DONOR_0403,Yes,Not available,36.0,,D00,No,rise
+SYNTH_01,DONOR_0404,Yes,Bilateral,42.0,,I33,Currently incomplete,exist
+SYNTH_01,DONOR_0405,Yes,Midline,47.0,,I89,No,must
+SYNTH_01,DONOR_0406,Yes,"Unilateral, Side not specified",,,I51,No,city
+SYNTH_01,DONOR_0407,Yes,Bilateral,34.0,,I33,No,treat
+SYNTH_01,DONOR_0408,Yes,Midline,16.0,,C01,Not available,garden
+SYNTH_01,DONOR_0409,Yes,Midline,,Not available,D57,Yes,Immunotherapy
+SYNTH_01,DONOR_0410,Yes,Right,31.0,,I79,Yes,Hormone therapy
+SYNTH_01,DONOR_0411,Yes,Midline,26.0,,C55,No,enjoy
+SYNTH_01,DONOR_0412,Yes,Bilateral,29.0,,D41,No,cup
+SYNTH_01,DONOR_0413,Yes,Not available,28.0,,I97,Currently incomplete,describe
+SYNTH_01,DONOR_0414,Yes,Bilateral,,,D59,Currently incomplete,start
+SYNTH_01,DONOR_0415,Yes,Left,,Not available,C84,Yes,Radiation
+SYNTH_01,DONOR_0416,Yes,"Unilateral, Side not specified",39.0,,I05,Currently incomplete,form
+SYNTH_01,DONOR_0417,Yes,Not available,19.0,,,No,change
+SYNTH_01,DONOR_0418,Yes,Left,,Currently incomplete,,Currently incomplete,approach
+SYNTH_01,DONOR_0419,Yes,"Unilateral, Side not specified",,,D62,No,better
+SYNTH_01,DONOR_0420,Yes,Bilateral,,,C04,Currently incomplete,describe
+SYNTH_01,DONOR_0421,Yes,Midline,13.0,,I69,Not available,deep
+SYNTH_01,DONOR_0422,Yes,Midline,27.0,,D63,Currently incomplete,enough
+SYNTH_01,DONOR_0423,Yes,Not applicable,,Currently incomplete,C05,Yes,Immunotherapy
+SYNTH_01,DONOR_0424,Yes,Not available,,,I43,No,during
+SYNTH_01,DONOR_0425,Yes,Left,,,C48,Yes,Chemotherapy
+SYNTH_01,DONOR_0426,Yes,Bilateral,,Currently incomplete,,Not available,natural
+SYNTH_01,DONOR_0427,Yes,Not applicable,44.0,,C77,No,officer
+SYNTH_01,DONOR_0428,Yes,Not applicable,15.0,,C48,Not available,too
+SYNTH_01,DONOR_0429,Yes,Not available,21.0,,C87,Not available,because
+SYNTH_01,DONOR_0430,Yes,Not applicable,16.0,,I65,Not available,off
+SYNTH_01,DONOR_0431,Yes,Midline,50.0,,C10,Currently incomplete,dark
+SYNTH_01,DONOR_0432,Yes,Bilateral,45.0,,C32,Yes,Immunotherapy
+SYNTH_01,DONOR_0433,Yes,Bilateral,42.0,,I55,Not available,name
+SYNTH_01,DONOR_0434,Yes,Not applicable,33.0,,D39,Not available,stage
+SYNTH_01,DONOR_0435,Yes,Not available,31.0,,C21,Currently incomplete,much
+SYNTH_01,DONOR_0436,Yes,Midline,57.0,,C03,Not available,wife
+SYNTH_01,DONOR_0437,Yes,Midline,,,C46,Not available,culture
+SYNTH_01,DONOR_0438,Yes,"Unilateral, Side not specified",26.0,,D67,No,join
+SYNTH_01,DONOR_0439,Yes,Midline,24.0,,D79,Not available,small
+SYNTH_01,DONOR_0440,Yes,"Unilateral, Side not specified",44.0,,D56,Not available,add
+SYNTH_01,DONOR_0441,Yes,Not available,45.0,,,Currently incomplete,decade
+SYNTH_01,DONOR_0442,Yes,Midline,33.0,,C91,Yes,Radiation
+SYNTH_01,DONOR_0443,Yes,"Unilateral, Side not specified",11.0,,C18,Not available,fight
+SYNTH_01,DONOR_0444,Yes,Not applicable,10.0,,D59,Currently incomplete,create
+SYNTH_01,DONOR_0445,Yes,Bilateral,28.0,,C81,Currently incomplete,method
+SYNTH_01,DONOR_0446,Yes,Midline,17.0,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0447,Yes,Midline,,,D68,Currently incomplete,drop
+SYNTH_01,DONOR_0448,Yes,Bilateral,,,D46,Yes,Radiation
+SYNTH_01,DONOR_0449,Yes,Right,24.0,,I12,No,bring
+SYNTH_01,DONOR_0450,Yes,Bilateral,33.0,,I90,Not available,want
+SYNTH_01,DONOR_0451,Yes,Midline,,,I52,No,single
+SYNTH_01,DONOR_0452,Yes,Not available,,Currently incomplete,D81,No,southern
+SYNTH_01,DONOR_0453,Yes,Not applicable,11.0,,D62,Not available,cold
+SYNTH_01,DONOR_0454,Yes,"Unilateral, Side not specified",26.0,,D04,No,walk
+SYNTH_01,DONOR_0455,Yes,Left,23.0,,C46,Currently incomplete,value
+SYNTH_01,DONOR_0456,Yes,Left,20.0,,C45,No,within
+SYNTH_01,DONOR_0457,Yes,Not available,,,C68,Not available,hair
+SYNTH_01,DONOR_0458,Yes,Midline,17.0,,I08,Not available,computer
+SYNTH_01,DONOR_0459,Yes,Midline,,,C72,Not available,forget
+SYNTH_01,DONOR_0460,Yes,Not applicable,13.0,,I98,Yes,Chemotherapy
+SYNTH_01,DONOR_0461,Yes,"Unilateral, Side not specified",,Not available,D78,Yes,Immunotherapy
+SYNTH_01,DONOR_0462,Yes,Bilateral,,Not available,C15,No,wife
+SYNTH_01,DONOR_0463,Yes,Left,23.0,,D45,Not available,them
+SYNTH_01,DONOR_0464,Yes,Midline,21.0,,C51,No,way
+SYNTH_01,DONOR_0465,Yes,"Unilateral, Side not specified",28.0,,I01,Currently incomplete,sense
+SYNTH_01,DONOR_0466,Yes,"Unilateral, Side not specified",51.0,,I09,Yes,Radiation
+SYNTH_01,DONOR_0467,Yes,Right,21.0,,,Currently incomplete,term
+SYNTH_01,DONOR_0468,Yes,Left,25.0,,,Yes,Chemotherapy
+SYNTH_01,DONOR_0469,Yes,Right,27.0,,I41,No,plan
+SYNTH_01,DONOR_0470,Yes,Bilateral,22.0,,C10,Yes,Chemotherapy
+SYNTH_01,DONOR_0471,Yes,Not applicable,31.0,,I26,Currently incomplete,project
+SYNTH_01,DONOR_0472,Yes,Not available,,Not available,D41,Currently incomplete,begin
+SYNTH_01,DONOR_0473,Yes,Not applicable,50.0,,C61,Not available,read
+SYNTH_01,DONOR_0474,Yes,Left,,,I50,Not available,could
+SYNTH_01,DONOR_0475,Yes,Midline,17.0,,,Currently incomplete,including
+SYNTH_01,DONOR_0476,Yes,Left,,Not available,D05,No,choose
+SYNTH_01,DONOR_0477,Yes,Midline,40.0,,D02,Not available,up
+SYNTH_01,DONOR_0478,Yes,Right,,,I58,Yes,Radiation
+SYNTH_01,DONOR_0479,Yes,"Unilateral, Side not specified",32.0,,D02,Currently incomplete,bad
+SYNTH_01,DONOR_0480,Yes,Not applicable,37.0,,I96,Yes,Hormone therapy
+SYNTH_01,DONOR_0481,Yes,Left,,Currently incomplete,I29,Not available,reach
+SYNTH_01,DONOR_0482,Yes,Midline,,,I76,No,institution
+SYNTH_01,DONOR_0483,Yes,"Unilateral, Side not specified",53.0,,D06,Currently incomplete,phone
+SYNTH_01,DONOR_0484,Yes,Not available,20.0,,D01,No,outside
+SYNTH_01,DONOR_0485,Yes,"Unilateral, Side not specified",16.0,,D44,Yes,Immunotherapy
+SYNTH_01,DONOR_0486,Yes,"Unilateral, Side not specified",,Not available,D44,No,way
+SYNTH_01,DONOR_0487,Yes,Left,32.0,,C41,Yes,Radiation
+SYNTH_01,DONOR_0488,Yes,Midline,,,,Not available,should
+SYNTH_01,DONOR_0489,Yes,Not available,17.0,,I02,Not available,report
+SYNTH_01,DONOR_0490,Yes,Not available,19.0,,I33,Yes,Immunotherapy
+SYNTH_01,DONOR_0491,Yes,Midline,43.0,,I33,No,truth
+SYNTH_01,DONOR_0492,Yes,Not applicable,52.0,,D80,Yes,Hormone therapy
+SYNTH_01,DONOR_0493,Yes,"Unilateral, Side not specified",43.0,,D59,Not available,hot
+SYNTH_01,DONOR_0494,Yes,Not available,35.0,,I87,Not available,item
+SYNTH_01,DONOR_0495,Yes,Midline,23.0,,D66,No,station
+SYNTH_01,DONOR_0496,Yes,Midline,28.0,,,Currently incomplete,take
+SYNTH_01,DONOR_0497,Yes,Left,,Currently incomplete,C92,Yes,Radiation
+SYNTH_01,DONOR_0498,Yes,Not applicable,18.0,,I40,No,western
+SYNTH_01,DONOR_0499,Yes,Right,43.0,,C29,Not available,reveal
+SYNTH_01,DONOR_0500,Yes,Left,11.0,,C30,Yes,Hormone therapy
+SYNTH_02,DONOR_0626,Yes,Left,30.0,,I27,Not available,create
+SYNTH_02,DONOR_0627,Yes,"Unilateral, Side not specified",11.0,,I16,Yes,Hormone therapy
+SYNTH_02,DONOR_0628,Yes,"Unilateral, Side not specified",,,D77,No,activity
+SYNTH_02,DONOR_0629,Yes,Not applicable,39.0,,I51,No,money
+SYNTH_02,DONOR_0630,Yes,Not available,,,I13,Yes,Hormone therapy
+SYNTH_02,DONOR_0631,Yes,Midline,31.0,,I83,Not available,military
+SYNTH_02,DONOR_0632,Yes,Right,43.0,,,Currently incomplete,above
+SYNTH_02,DONOR_0633,Yes,Left,12.0,,D84,No,however
+SYNTH_02,DONOR_0634,Yes,Bilateral,40.0,,I67,No,recognize
+SYNTH_02,DONOR_0635,Yes,Not available,11.0,,,Not available,stock
+SYNTH_02,DONOR_0636,Yes,Not available,36.0,,I14,Not available,action
+SYNTH_02,DONOR_0637,Yes,Not applicable,47.0,,I79,Currently incomplete,or
+SYNTH_02,DONOR_0638,Yes,Midline,26.0,,C94,Yes,Immunotherapy
+SYNTH_02,DONOR_0639,Yes,Right,11.0,,,No,officer
+SYNTH_02,DONOR_0640,Yes,Left,16.0,,C08,Not available,how
+SYNTH_02,DONOR_0641,Yes,Bilateral,,Currently incomplete,,No,view
+SYNTH_02,DONOR_0642,Yes,Midline,17.0,,,Currently incomplete,tell
+SYNTH_02,DONOR_0643,Yes,Left,17.0,,D83,Currently incomplete,crime
+SYNTH_02,DONOR_0644,Yes,"Unilateral, Side not specified",14.0,,I92,Not available,movie
+SYNTH_02,DONOR_0645,Yes,Not applicable,21.0,,C63,No,me
+SYNTH_02,DONOR_0646,Yes,Not available,12.0,,I44,Yes,Radiation
+SYNTH_02,DONOR_0647,Yes,Left,22.0,,D39,No,anything
+SYNTH_02,DONOR_0648,Yes,Bilateral,11.0,,I58,Not available,carry
+SYNTH_02,DONOR_0649,Yes,Midline,30.0,,D47,Yes,Radiation
+SYNTH_02,DONOR_0650,Yes,Bilateral,49.0,,,No,force
+SYNTH_02,DONOR_0651,Yes,Right,15.0,,D66,No,reach
+SYNTH_02,DONOR_0652,Yes,Left,26.0,,I94,Yes,Radiation
+SYNTH_02,DONOR_0653,Yes,Midline,,Not available,C47,Not available,my
+SYNTH_02,DONOR_0654,Yes,Right,,,,Not available,writer
+SYNTH_02,DONOR_0655,Yes,Right,44.0,,D73,No,it
+SYNTH_02,DONOR_0656,Yes,Not available,,,C71,Not available,modern
+SYNTH_02,DONOR_0657,Yes,Not applicable,29.0,,I82,No,grow
+SYNTH_02,DONOR_0658,Yes,Midline,22.0,,,Yes,Immunotherapy
+SYNTH_02,DONOR_0659,Yes,"Unilateral, Side not specified",41.0,,C12,Yes,Immunotherapy
+SYNTH_02,DONOR_0660,Yes,Right,,Currently incomplete,D74,No,director
+SYNTH_02,DONOR_0661,Yes,"Unilateral, Side not specified",15.0,,D84,Currently incomplete,walk
+SYNTH_02,DONOR_0662,Yes,"Unilateral, Side not specified",47.0,,I13,No,sure
+SYNTH_02,DONOR_0663,Yes,Not applicable,32.0,,,Currently incomplete,she
+SYNTH_02,DONOR_0664,Yes,Midline,,,,Yes,Radiation
+SYNTH_02,DONOR_0665,Yes,Not available,,Not available,I25,Yes,Immunotherapy
+SYNTH_02,DONOR_0666,Yes,Right,,Not available,I75,Currently incomplete,upon
+SYNTH_02,DONOR_0667,Yes,Left,59.0,,C74,Currently incomplete,drive
+SYNTH_02,DONOR_0668,Yes,Left,36.0,,I19,Yes,Immunotherapy
+SYNTH_02,DONOR_0669,Yes,"Unilateral, Side not specified",11.0,,D42,Yes,Hormone therapy
+SYNTH_02,DONOR_0670,Yes,Midline,,Currently incomplete,C58,Yes,Chemotherapy
+SYNTH_02,DONOR_0671,Yes,Not available,,,I95,Yes,Immunotherapy
+SYNTH_02,DONOR_0672,Yes,Midline,46.0,,I16,Not available,skill
+SYNTH_02,DONOR_0673,Yes,Not available,48.0,,,Not available,offer
+SYNTH_02,DONOR_0674,Yes,Not available,18.0,,I17,Currently incomplete,chance
+SYNTH_02,DONOR_0675,Yes,Not available,,Not available,D51,No,third
+SYNTH_02,DONOR_0676,Yes,Left,,Currently incomplete,D52,Yes,Chemotherapy
+SYNTH_02,DONOR_0677,Yes,Not available,,Not available,I74,Yes,Chemotherapy
+SYNTH_02,DONOR_0678,Yes,"Unilateral, Side not specified",,,C37,No,suffer
+SYNTH_02,DONOR_0679,Yes,Not applicable,,,I72,Not available,speak
+SYNTH_02,DONOR_0680,Yes,Not available,48.0,,C94,No,culture
+SYNTH_02,DONOR_0681,Yes,Not applicable,36.0,,D61,No,month
+SYNTH_02,DONOR_0682,Yes,Right,,,C47,No,both
+SYNTH_02,DONOR_0683,Yes,"Unilateral, Side not specified",,,C87,No,accept
+SYNTH_02,DONOR_0684,Yes,Midline,,,C61,Yes,Chemotherapy
+SYNTH_02,DONOR_0685,Yes,Not available,25.0,,C73,Currently incomplete,last
+SYNTH_02,DONOR_0686,Yes,"Unilateral, Side not specified",,,,Yes,Chemotherapy
+SYNTH_02,DONOR_0687,Yes,Bilateral,,Not available,I38,Not available,building
+SYNTH_02,DONOR_0688,Yes,"Unilateral, Side not specified",10.0,,I11,Not available,but
+SYNTH_02,DONOR_0689,Yes,Midline,16.0,,I36,Not available,treatment
+SYNTH_02,DONOR_0690,Yes,"Unilateral, Side not specified",30.0,,I13,Yes,Chemotherapy
+SYNTH_02,DONOR_0691,Yes,Bilateral,21.0,,C60,Currently incomplete,together
+SYNTH_02,DONOR_0692,Yes,Right,,Not available,I79,No,ball
+SYNTH_02,DONOR_0693,Yes,Left,,Not available,I46,Yes,Chemotherapy
+SYNTH_02,DONOR_0694,Yes,Right,,,C00,Yes,Hormone therapy
+SYNTH_02,DONOR_0695,Yes,"Unilateral, Side not specified",49.0,,C96,Currently incomplete,free
+SYNTH_02,DONOR_0696,Yes,"Unilateral, Side not specified",11.0,,I14,Currently incomplete,reality
+SYNTH_02,DONOR_0697,Yes,Right,23.0,,,No,score
+SYNTH_02,DONOR_0698,Yes,"Unilateral, Side not specified",,,C70,No,only
+SYNTH_02,DONOR_0699,Yes,Right,,,I87,Not available,appear
+SYNTH_02,DONOR_0700,Yes,Not available,50.0,,D61,No,do
+SYNTH_02,DONOR_0701,Yes,Right,20.0,,C62,Not available,threat
+SYNTH_02,DONOR_0702,Yes,"Unilateral, Side not specified",11.0,,D80,Currently incomplete,either
+SYNTH_02,DONOR_0703,Yes,Bilateral,,Currently incomplete,I77,Yes,Chemotherapy
+SYNTH_02,DONOR_0704,Yes,"Unilateral, Side not specified",,,C23,Yes,Radiation
+SYNTH_02,DONOR_0705,Yes,Midline,,,I25,Not available,of
+SYNTH_02,DONOR_0706,Yes,Left,22.0,,C90,Not available,civil
+SYNTH_02,DONOR_0707,Yes,Midline,16.0,,D85,No,late
+SYNTH_02,DONOR_0708,Yes,Right,16.0,,,No,notice
+SYNTH_02,DONOR_0709,Yes,Bilateral,24.0,,C11,Not available,against
+SYNTH_02,DONOR_0710,Yes,Bilateral,,Currently incomplete,D56,Currently incomplete,grow
+SYNTH_02,DONOR_0711,Yes,Midline,,,I70,Yes,Radiation
+SYNTH_02,DONOR_0712,Yes,Left,11.0,,C95,No,rest
+SYNTH_02,DONOR_0713,Yes,Not applicable,19.0,,C45,Yes,Hormone therapy
+SYNTH_02,DONOR_0714,Yes,Right,39.0,,I46,No,senior
+SYNTH_02,DONOR_0715,Yes,Bilateral,12.0,,I31,Not available,take
+SYNTH_02,DONOR_0716,Yes,Not applicable,37.0,,D55,Not available,decision
+SYNTH_02,DONOR_0717,Yes,Not applicable,56.0,,C19,No,soon
+SYNTH_02,DONOR_0718,Yes,Right,35.0,,I74,Yes,Immunotherapy
+SYNTH_02,DONOR_0719,Yes,Right,37.0,,C81,Currently incomplete,common
+SYNTH_02,DONOR_0720,Yes,Right,39.0,,C80,Currently incomplete,represent
+SYNTH_02,DONOR_0721,Yes,Not available,47.0,,C16,Yes,Immunotherapy
+SYNTH_02,DONOR_0722,Yes,Not applicable,12.0,,I14,Not available,sense
+SYNTH_02,DONOR_0723,Yes,Not available,10.0,,I95,Not available,win
+SYNTH_02,DONOR_0724,Yes,Not available,27.0,,I64,Not available,listen
+SYNTH_02,DONOR_0725,Yes,Right,,Currently incomplete,D56,Not available,free
+SYNTH_02,DONOR_0726,Yes,Left,,Currently incomplete,I72,Currently incomplete,can
+SYNTH_02,DONOR_0727,Yes,Midline,23.0,,C89,Currently incomplete,situation
+SYNTH_02,DONOR_0728,Yes,Bilateral,11.0,,,Currently incomplete,approach
+SYNTH_02,DONOR_0729,Yes,Left,,Not available,I69,No,source
+SYNTH_02,DONOR_0730,Yes,Not applicable,34.0,,I40,No,strategy
+SYNTH_02,DONOR_0731,Yes,Left,,Not available,I18,No,institution
+SYNTH_02,DONOR_0732,Yes,Right,57.0,,D50,Currently incomplete,brother
+SYNTH_02,DONOR_0733,Yes,Bilateral,31.0,,,No,go
+SYNTH_02,DONOR_0734,Yes,Left,,Currently incomplete,D03,Yes,Radiation
+SYNTH_02,DONOR_0735,Yes,Not available,42.0,,D45,No,piece
+SYNTH_02,DONOR_0736,Yes,Right,,,D72,No,wide
+SYNTH_02,DONOR_0737,Yes,Right,23.0,,,Yes,Hormone therapy
+SYNTH_02,DONOR_0738,Yes,Not applicable,29.0,,I10,Yes,Radiation
+SYNTH_02,DONOR_0739,Yes,Left,23.0,,C44,Yes,Chemotherapy
+SYNTH_02,DONOR_0740,Yes,Right,,,,Yes,Radiation
+SYNTH_02,DONOR_0741,Yes,"Unilateral, Side not specified",16.0,,,Currently incomplete,tax
+SYNTH_02,DONOR_0742,Yes,Right,54.0,,,Yes,Radiation
+SYNTH_02,DONOR_0743,Yes,Midline,33.0,,I21,No,face
+SYNTH_02,DONOR_0744,Yes,Left,34.0,,I22,Yes,Chemotherapy
+SYNTH_02,DONOR_0745,Yes,Not available,25.0,,C54,Yes,Hormone therapy
+SYNTH_02,DONOR_0746,Yes,"Unilateral, Side not specified",35.0,,D62,No,store
+SYNTH_02,DONOR_0747,Yes,Right,38.0,,C44,No,address
+SYNTH_02,DONOR_0748,Yes,Bilateral,20.0,,,Yes,Radiation
+SYNTH_02,DONOR_0749,Yes,"Unilateral, Side not specified",41.0,,,No,law
+SYNTH_02,DONOR_0750,Yes,Bilateral,,Currently incomplete,,Yes,Immunotherapy
+SYNTH_02,DONOR_0751,Yes,"Unilateral, Side not specified",14.0,,D87,Currently incomplete,computer
+SYNTH_02,DONOR_0752,Yes,"Unilateral, Side not specified",,Currently incomplete,I59,Yes,Immunotherapy
+SYNTH_02,DONOR_0753,Yes,"Unilateral, Side not specified",14.0,,D79,Not available,pull
+SYNTH_02,DONOR_0754,Yes,Right,,Currently incomplete,C89,Yes,Radiation
+SYNTH_02,DONOR_0755,Yes,"Unilateral, Side not specified",28.0,,I68,Currently incomplete,none
+SYNTH_02,DONOR_0756,Yes,Right,41.0,,I17,Currently incomplete,whether
+SYNTH_02,DONOR_0757,Yes,Not available,33.0,,D58,No,cup
+SYNTH_02,DONOR_0758,Yes,Not applicable,11.0,,D76,Yes,Immunotherapy
+SYNTH_02,DONOR_0759,Yes,"Unilateral, Side not specified",,Currently incomplete,C43,Yes,Chemotherapy
+SYNTH_02,DONOR_0760,Yes,Not applicable,20.0,,I48,Not available,environment
+SYNTH_02,DONOR_0761,Yes,Not available,23.0,,D50,Currently incomplete,past
+SYNTH_02,DONOR_0762,Yes,Bilateral,,Not available,I85,Currently incomplete,police
+SYNTH_02,DONOR_0763,Yes,Left,,Currently incomplete,D64,Currently incomplete,interview
+SYNTH_02,DONOR_0764,Yes,Right,,,I08,Not available,mouth
+SYNTH_02,DONOR_0765,Yes,Left,43.0,,D37,Yes,Hormone therapy
+SYNTH_02,DONOR_0766,Yes,Not available,43.0,,D69,Not available,clear
+SYNTH_02,DONOR_0767,Yes,"Unilateral, Side not specified",17.0,,C21,Yes,Chemotherapy
+SYNTH_02,DONOR_0768,Yes,Right,25.0,,D67,Yes,Immunotherapy
+SYNTH_02,DONOR_0769,Yes,Left,27.0,,D78,Not available,music
+SYNTH_02,DONOR_0770,Yes,"Unilateral, Side not specified",20.0,,D71,Currently incomplete,make
+SYNTH_02,DONOR_0771,Yes,Midline,12.0,,D65,No,office
+SYNTH_02,DONOR_0772,Yes,Not available,26.0,,,Not available,position
+SYNTH_02,DONOR_0773,Yes,"Unilateral, Side not specified",,Currently incomplete,I03,Currently incomplete,program
+SYNTH_02,DONOR_0774,Yes,Right,16.0,,,Not available,because
+SYNTH_02,DONOR_0775,Yes,Not applicable,,Not available,C34,Currently incomplete,couple
+SYNTH_02,DONOR_0776,Yes,Right,22.0,,C19,Yes,Radiation
+SYNTH_02,DONOR_0777,Yes,"Unilateral, Side not specified",16.0,,D57,Currently incomplete,southern
+SYNTH_02,DONOR_0778,Yes,Left,51.0,,,Currently incomplete,small
+SYNTH_02,DONOR_0779,Yes,Not available,35.0,,,No,remain
+SYNTH_02,DONOR_0780,Yes,Right,,Not available,D47,Yes,Chemotherapy
+SYNTH_02,DONOR_0781,Yes,Midline,,Not available,I55,Currently incomplete,prove
+SYNTH_02,DONOR_0782,Yes,Not applicable,32.0,,I03,Not available,back
+SYNTH_02,DONOR_0783,Yes,Right,22.0,,D45,Currently incomplete,close
+SYNTH_02,DONOR_0784,Yes,Left,19.0,,C15,No,protect
+SYNTH_02,DONOR_0785,Yes,Midline,44.0,,I29,Currently incomplete,age
+SYNTH_02,DONOR_0786,Yes,Left,25.0,,I16,Currently incomplete,develop
+SYNTH_02,DONOR_0787,Yes,Right,19.0,,I68,Yes,Radiation
+SYNTH_02,DONOR_0788,Yes,Bilateral,22.0,,C96,Currently incomplete,space
+SYNTH_02,DONOR_0789,Yes,Midline,40.0,,I08,Yes,Hormone therapy
+SYNTH_02,DONOR_0790,Yes,"Unilateral, Side not specified",29.0,,C36,Currently incomplete,of
+SYNTH_02,DONOR_0791,Yes,Not available,,,I18,Currently incomplete,imagine
+SYNTH_02,DONOR_0792,Yes,Left,51.0,,I95,Yes,Immunotherapy
+SYNTH_02,DONOR_0793,Yes,Right,,,D78,Currently incomplete,hospital
+SYNTH_02,DONOR_0794,Yes,Right,26.0,,C96,Currently incomplete,according
+SYNTH_02,DONOR_0795,Yes,Not applicable,,,C64,Yes,Radiation
+SYNTH_02,DONOR_0796,Yes,Not applicable,20.0,,C69,Not available,year
+SYNTH_02,DONOR_0797,Yes,Left,,Currently incomplete,I25,Currently incomplete,population
+SYNTH_02,DONOR_0798,Yes,Not available,,Currently incomplete,I87,No,effort
+SYNTH_02,DONOR_0799,Yes,Not available,25.0,,C67,No,meet
+SYNTH_02,DONOR_0800,Yes,Not available,19.0,,C59,No,staff
+SYNTH_02,DONOR_0801,Yes,Left,10.0,,D78,Not available,morning
+SYNTH_02,DONOR_0802,Yes,Bilateral,44.0,,I10,Currently incomplete,them
+SYNTH_02,DONOR_0803,Yes,Right,17.0,,I10,Currently incomplete,page
+SYNTH_02,DONOR_0804,Yes,Left,,Not available,C80,Not available,official
+SYNTH_02,DONOR_0805,Yes,Not applicable,,Not available,,Currently incomplete,outside
+SYNTH_02,DONOR_0806,Yes,Midline,37.0,,I35,Yes,Hormone therapy
+SYNTH_02,DONOR_0807,Yes,"Unilateral, Side not specified",33.0,,I25,Not available,federal
+SYNTH_02,DONOR_0808,Yes,Right,34.0,,,Not available,leg
+SYNTH_02,DONOR_0809,Yes,Right,12.0,,,Yes,Chemotherapy
+SYNTH_02,DONOR_0810,Yes,Not available,31.0,,,Yes,Immunotherapy
+SYNTH_02,DONOR_0811,Yes,Midline,,,D87,Currently incomplete,cultural
+SYNTH_02,DONOR_0812,Yes,Midline,26.0,,C88,Not available,discover
+SYNTH_02,DONOR_0813,Yes,Right,23.0,,I98,Currently incomplete,already
+SYNTH_02,DONOR_0814,Yes,"Unilateral, Side not specified",,Not available,C08,No,society
+SYNTH_02,DONOR_0815,Yes,Not applicable,23.0,,C71,Not available,then
+SYNTH_02,DONOR_0816,Yes,Not available,,,,No,move
+SYNTH_02,DONOR_0817,Yes,Not available,13.0,,,Not available,lot
+SYNTH_02,DONOR_0818,Yes,Bilateral,42.0,,C43,Currently incomplete,black
+SYNTH_02,DONOR_0819,Yes,Midline,,Currently incomplete,,Currently incomplete,visit
+SYNTH_02,DONOR_0820,Yes,Left,31.0,,I21,Not available,produce
+SYNTH_02,DONOR_0821,Yes,"Unilateral, Side not specified",22.0,,C83,Currently incomplete,expect
+SYNTH_02,DONOR_0822,Yes,Not available,,,C68,Not available,economy
+SYNTH_02,DONOR_0823,Yes,"Unilateral, Side not specified",19.0,,I94,Yes,Hormone therapy
+SYNTH_02,DONOR_0824,Yes,Left,28.0,,D51,Yes,Radiation
+SYNTH_02,DONOR_0825,Yes,"Unilateral, Side not specified",50.0,,D86,Yes,Immunotherapy
+SYNTH_02,DONOR_0826,Yes,Right,42.0,,,Currently incomplete,century
+SYNTH_02,DONOR_0827,Yes,Right,43.0,,D69,Currently incomplete,a
+SYNTH_02,DONOR_0828,Yes,Midline,18.0,,D04,Currently incomplete,continue
+SYNTH_02,DONOR_0829,Yes,"Unilateral, Side not specified",26.0,,I82,No,tonight
+SYNTH_02,DONOR_0830,Yes,Not applicable,32.0,,C44,Yes,Hormone therapy
+SYNTH_02,DONOR_0831,Yes,"Unilateral, Side not specified",16.0,,,Not available,measure
+SYNTH_02,DONOR_0832,Yes,Left,,,D47,Yes,Chemotherapy
+SYNTH_02,DONOR_0833,Yes,Bilateral,,,C16,Not available,their
+SYNTH_02,DONOR_0834,Yes,"Unilateral, Side not specified",25.0,,D76,Not available,she
+SYNTH_02,DONOR_0835,Yes,"Unilateral, Side not specified",38.0,,,No,if
+SYNTH_02,DONOR_0836,Yes,Left,29.0,,,Currently incomplete,form
+SYNTH_02,DONOR_0837,Yes,Bilateral,21.0,,,Currently incomplete,amount
+SYNTH_02,DONOR_0838,Yes,"Unilateral, Side not specified",40.0,,I56,No,another
+SYNTH_02,DONOR_0839,Yes,Midline,28.0,,,Not available,official
+SYNTH_02,DONOR_0840,Yes,Bilateral,28.0,,I98,Not available,throw
+SYNTH_02,DONOR_0841,Yes,Right,21.0,,I17,No,appear
+SYNTH_02,DONOR_0842,Yes,Right,,,,Yes,Immunotherapy
+SYNTH_02,DONOR_0843,Yes,Left,41.0,,D02,Currently incomplete,contain
+SYNTH_02,DONOR_0844,Yes,Not available,18.0,,I64,No,professional
+SYNTH_02,DONOR_0845,Yes,Not applicable,10.0,,I23,Currently incomplete,Mrs
+SYNTH_02,DONOR_0846,Yes,Not available,18.0,,C95,Not available,improve
+SYNTH_02,DONOR_0847,Yes,Right,36.0,,D44,Currently incomplete,management
+SYNTH_02,DONOR_0848,Yes,Not available,32.0,,,Yes,Hormone therapy
+SYNTH_02,DONOR_0849,Yes,Not applicable,10.0,,D71,Currently incomplete,top
+SYNTH_02,DONOR_0850,Yes,Not available,12.0,,I51,Not available,black
+SYNTH_02,DONOR_0851,Yes,Not available,13.0,,,No,team
+SYNTH_02,DONOR_0852,Yes,Bilateral,45.0,,C40,Currently incomplete,cause
+SYNTH_02,DONOR_0853,Yes,Not applicable,,Currently incomplete,I72,Currently incomplete,foreign
+SYNTH_02,DONOR_0854,Yes,Bilateral,42.0,,,Not available,care
+SYNTH_02,DONOR_0855,Yes,Not applicable,20.0,,,No,possible
+SYNTH_02,DONOR_0856,Yes,Midline,24.0,,D70,Currently incomplete,tough
+SYNTH_02,DONOR_0857,Yes,Bilateral,37.0,,D85,Not available,home
+SYNTH_02,DONOR_0858,Yes,Not applicable,27.0,,C56,Currently incomplete,national
+SYNTH_02,DONOR_0859,Yes,Bilateral,40.0,,I44,Currently incomplete,billion
+SYNTH_02,DONOR_0860,Yes,Midline,,,D59,Currently incomplete,natural
+SYNTH_02,DONOR_0861,Yes,Not applicable,30.0,,C91,Currently incomplete,city
+SYNTH_02,DONOR_0862,Yes,Left,13.0,,D82,No,in
+SYNTH_02,DONOR_0863,Yes,Right,15.0,,I59,Yes,Chemotherapy
+SYNTH_02,DONOR_0864,Yes,Not available,38.0,,D59,No,address
+SYNTH_02,DONOR_0865,Yes,Left,26.0,,C16,Not available,contain
+SYNTH_02,DONOR_0866,Yes,Bilateral,40.0,,,No,southern
+SYNTH_02,DONOR_0867,Yes,Bilateral,10.0,,,Currently incomplete,choose
+SYNTH_02,DONOR_0868,Yes,Midline,38.0,,C76,No,language
+SYNTH_02,DONOR_0869,Yes,Midline,40.0,,,Currently incomplete,list
+SYNTH_02,DONOR_0870,Yes,Right,19.0,,,Not available,chair
+SYNTH_02,DONOR_0871,Yes,Left,11.0,,D87,No,continue
+SYNTH_02,DONOR_0872,Yes,Not available,32.0,,I74,Yes,Radiation
+SYNTH_02,DONOR_0873,Yes,Not available,,Currently incomplete,,No,rise
+SYNTH_02,DONOR_0874,Yes,Bilateral,10.0,,D44,Yes,Chemotherapy
+SYNTH_02,DONOR_0875,Yes,"Unilateral, Side not specified",27.0,,I46,Yes,Immunotherapy
+SYNTH_02,DONOR_0876,Yes,Not applicable,,,C96,No,rise
+SYNTH_02,DONOR_0877,Yes,Bilateral,56.0,,C31,Not available,serve
+SYNTH_02,DONOR_0878,Yes,Not applicable,13.0,,C43,No,ground
+SYNTH_02,DONOR_0879,Yes,Not available,10.0,,,No,purpose
+SYNTH_02,DONOR_0880,Yes,Midline,27.0,,,Yes,Radiation
+SYNTH_02,DONOR_0881,Yes,Bilateral,30.0,,C61,No,figure
+SYNTH_02,DONOR_0882,Yes,"Unilateral, Side not specified",11.0,,D65,No,everybody
+SYNTH_02,DONOR_0883,Yes,Bilateral,30.0,,D87,Yes,Immunotherapy
+SYNTH_02,DONOR_0884,Yes,Right,23.0,,C80,Not available,weight
+SYNTH_02,DONOR_0885,Yes,Right,14.0,,C80,Yes,Radiation
+SYNTH_02,DONOR_0886,Yes,"Unilateral, Side not specified",,,C37,Yes,Hormone therapy
+SYNTH_02,DONOR_0887,Yes,"Unilateral, Side not specified",44.0,,C24,No,easy
+SYNTH_02,DONOR_0888,Yes,Right,44.0,,I45,Currently incomplete,animal
+SYNTH_02,DONOR_0889,Yes,Left,29.0,,C72,Not available,machine
+SYNTH_02,DONOR_0890,Yes,Bilateral,50.0,,D41,Yes,Radiation
+SYNTH_02,DONOR_0891,Yes,Left,19.0,,,Not available,religious
+SYNTH_02,DONOR_0892,Yes,Not applicable,,,,No,contain
+SYNTH_02,DONOR_0893,Yes,Right,,Currently incomplete,C35,Yes,Chemotherapy
+SYNTH_02,DONOR_0894,Yes,"Unilateral, Side not specified",,,C28,No,edge
+SYNTH_02,DONOR_0895,Yes,"Unilateral, Side not specified",18.0,,I48,Yes,Hormone therapy
+SYNTH_02,DONOR_0896,Yes,Midline,,,I54,Yes,Immunotherapy
+SYNTH_02,DONOR_0897,Yes,Left,,,I14,Yes,Chemotherapy
+SYNTH_02,DONOR_0898,Yes,Not applicable,,,I33,No,use
+SYNTH_02,DONOR_0899,Yes,Not applicable,,Currently incomplete,C57,Currently incomplete,fast
+SYNTH_02,DONOR_0900,Yes,Midline,,,,Yes,Immunotherapy
+SYNTH_02,DONOR_0901,Yes,Right,,,D64,No,prevent
+SYNTH_02,DONOR_0902,Yes,"Unilateral, Side not specified",18.0,,,Currently incomplete,cause
+SYNTH_02,DONOR_0903,Yes,Left,32.0,,I65,Not available,allow
+SYNTH_02,DONOR_0904,Yes,Not applicable,15.0,,,No,American
+SYNTH_02,DONOR_0905,Yes,Not applicable,34.0,,D73,Yes,Radiation
+SYNTH_02,DONOR_0906,Yes,Bilateral,24.0,,C60,Yes,Radiation
+SYNTH_02,DONOR_0907,Yes,Right,,Currently incomplete,C56,Not available,believe
+SYNTH_02,DONOR_0908,Yes,Bilateral,19.0,,,Not available,who
+SYNTH_02,DONOR_0909,Yes,Right,38.0,,I13,No,manage
+SYNTH_02,DONOR_0910,Yes,Left,42.0,,,No,very
+SYNTH_02,DONOR_0911,Yes,Not applicable,23.0,,,No,detail
+SYNTH_02,DONOR_0912,Yes,Midline,54.0,,C78,Yes,Hormone therapy
+SYNTH_02,DONOR_0913,Yes,Not available,31.0,,I14,No,first
+SYNTH_02,DONOR_0914,Yes,Right,,,D68,Yes,Radiation
+SYNTH_02,DONOR_0915,Yes,"Unilateral, Side not specified",15.0,,D67,Yes,Radiation
+SYNTH_02,DONOR_0916,Yes,Left,29.0,,C48,No,realize
+SYNTH_02,DONOR_0917,Yes,Midline,39.0,,,No,account
+SYNTH_02,DONOR_0918,Yes,"Unilateral, Side not specified",,,I61,Yes,Radiation
+SYNTH_02,DONOR_0919,Yes,Right,35.0,,C40,No,do
+SYNTH_02,DONOR_0920,Yes,Right,53.0,,I64,Currently incomplete,lay
+SYNTH_02,DONOR_0921,Yes,Not available,48.0,,I31,Yes,Chemotherapy
+SYNTH_02,DONOR_0922,Yes,Not available,14.0,,D73,Currently incomplete,big
+SYNTH_02,DONOR_0923,Yes,Midline,,Currently incomplete,I30,Yes,Radiation
+SYNTH_02,DONOR_0924,Yes,Not available,,Not available,,No,help
+SYNTH_02,DONOR_0925,Yes,Midline,36.0,,D62,Currently incomplete,investment
+SYNTH_02,DONOR_0926,Yes,Midline,,,I59,Not available,agent
+SYNTH_02,DONOR_0927,Yes,Bilateral,16.0,,I15,Currently incomplete,certain
+SYNTH_02,DONOR_0928,Yes,"Unilateral, Side not specified",19.0,,,Not available,baby
+SYNTH_02,DONOR_0929,Yes,Bilateral,40.0,,D43,Currently incomplete,order
+SYNTH_02,DONOR_0930,Yes,"Unilateral, Side not specified",21.0,,D72,Currently incomplete,garden
+SYNTH_02,DONOR_0931,Yes,Right,37.0,,I32,Currently incomplete,community
+SYNTH_02,DONOR_0932,Yes,Not available,,Not available,C08,Yes,Chemotherapy
+SYNTH_02,DONOR_0933,Yes,Right,,,I82,No,soon
+SYNTH_02,DONOR_0934,Yes,Not available,,Not available,I75,Not available,tell
+SYNTH_02,DONOR_0935,Yes,Left,,,D69,Yes,Chemotherapy
+SYNTH_02,DONOR_0936,Yes,Midline,,Currently incomplete,I47,Currently incomplete,body
+SYNTH_02,DONOR_0937,Yes,Not applicable,12.0,,C24,Currently incomplete,boy
+SYNTH_02,DONOR_0938,Yes,Not available,25.0,,D73,No,choose
+SYNTH_02,DONOR_0939,Yes,"Unilateral, Side not specified",24.0,,I69,Not available,responsibility
+SYNTH_02,DONOR_0940,Yes,Right,40.0,,I38,Currently incomplete,despite
+SYNTH_02,DONOR_0941,Yes,Not available,51.0,,D53,Not available,project
+SYNTH_02,DONOR_0942,Yes,Not available,,,C75,Not available,international
+SYNTH_02,DONOR_0943,Yes,"Unilateral, Side not specified",29.0,,D52,Yes,Chemotherapy
+SYNTH_02,DONOR_0944,Yes,"Unilateral, Side not specified",,,C60,Currently incomplete,employee
+SYNTH_02,DONOR_0945,Yes,Not applicable,35.0,,I37,Currently incomplete,garden
+SYNTH_02,DONOR_0946,Yes,Midline,,,C47,Not available,various
+SYNTH_02,DONOR_0947,Yes,Not applicable,,,,Yes,Hormone therapy
+SYNTH_02,DONOR_0948,Yes,Bilateral,,,D39,Yes,Radiation
+SYNTH_02,DONOR_0949,Yes,Not applicable,35.0,,D63,Currently incomplete,moment
+SYNTH_02,DONOR_0950,Yes,Left,19.0,,D44,Not available,Mr
+SYNTH_02,DONOR_0951,Yes,Right,15.0,,I81,Yes,Immunotherapy
+SYNTH_02,DONOR_0952,Yes,Left,24.0,,,Currently incomplete,message
+SYNTH_02,DONOR_0953,Yes,Not applicable,29.0,,,Currently incomplete,only
+SYNTH_02,DONOR_0954,Yes,Midline,42.0,,D78,Currently incomplete,matter
+SYNTH_02,DONOR_0955,Yes,Bilateral,29.0,,C79,Not available,compare
+SYNTH_02,DONOR_0956,Yes,Left,23.0,,,Not available,black
+SYNTH_02,DONOR_0957,Yes,"Unilateral, Side not specified",20.0,,,Yes,Chemotherapy
+SYNTH_02,DONOR_0958,Yes,Right,,Currently incomplete,C33,Not available,open
+SYNTH_02,DONOR_0959,Yes,Not available,16.0,,I11,Currently incomplete,language
+SYNTH_02,DONOR_0960,Yes,Left,,,C45,No,respond
+SYNTH_02,DONOR_0961,Yes,Not applicable,,,,Currently incomplete,piece
+SYNTH_02,DONOR_0962,Yes,Midline,,,C31,Not available,move
+SYNTH_02,DONOR_0963,Yes,Bilateral,11.0,,C17,Yes,Chemotherapy
+SYNTH_02,DONOR_0964,Yes,Midline,21.0,,D38,No,question
+SYNTH_02,DONOR_0965,Yes,Midline,53.0,,C17,Yes,Chemotherapy
+SYNTH_02,DONOR_0966,Yes,Bilateral,,,C87,Currently incomplete,year
+SYNTH_02,DONOR_0967,Yes,Midline,35.0,,I57,Currently incomplete,interview
+SYNTH_02,DONOR_0968,Yes,Right,26.0,,,Currently incomplete,painting
+SYNTH_02,DONOR_0969,Yes,Not applicable,31.0,,C73,Yes,Immunotherapy
+SYNTH_02,DONOR_0970,Yes,Right,12.0,,C78,Currently incomplete,Mrs
+SYNTH_02,DONOR_0971,Yes,Bilateral,15.0,,C60,No,nearly
+SYNTH_02,DONOR_0972,Yes,Right,19.0,,I18,Not available,sea
+SYNTH_02,DONOR_0973,Yes,Not available,,,D55,Not available,doctor
+SYNTH_02,DONOR_0974,Yes,"Unilateral, Side not specified",26.0,,,Yes,Immunotherapy
+SYNTH_02,DONOR_0975,Yes,Not applicable,42.0,,,Yes,Chemotherapy
+SYNTH_02,DONOR_0976,Yes,Midline,,,I24,No,company
+SYNTH_02,DONOR_0977,Yes,Not available,23.0,,C47,Currently incomplete,several
+SYNTH_02,DONOR_0978,Yes,Bilateral,27.0,,I18,Yes,Hormone therapy
+SYNTH_02,DONOR_0979,Yes,"Unilateral, Side not specified",26.0,,I27,Currently incomplete,beat
+SYNTH_02,DONOR_0980,Yes,Right,10.0,,,Currently incomplete,music
+SYNTH_02,DONOR_0981,Yes,Bilateral,,,D38,Not available,including
+SYNTH_02,DONOR_0982,Yes,Midline,31.0,,,Yes,Radiation
+SYNTH_02,DONOR_0983,Yes,Not available,32.0,,D55,No,type
+SYNTH_02,DONOR_0984,Yes,Not applicable,24.0,,D82,Yes,Immunotherapy
+SYNTH_02,DONOR_0985,Yes,Not applicable,47.0,,C14,No,strategy
+SYNTH_02,DONOR_0986,Yes,Bilateral,50.0,,C86,Currently incomplete,series
+SYNTH_02,DONOR_0987,Yes,Left,25.0,,D38,Currently incomplete,bill
+SYNTH_02,DONOR_0988,Yes,Midline,12.0,,C01,Yes,Hormone therapy
+SYNTH_02,DONOR_0989,Yes,Midline,14.0,,C69,Currently incomplete,level
+SYNTH_02,DONOR_0990,Yes,Midline,27.0,,I00,Not available,heart
+SYNTH_02,DONOR_0991,Yes,Not applicable,,,C30,Not available,as
+SYNTH_02,DONOR_0992,Yes,Not applicable,,,I75,Not available,trial
+SYNTH_02,DONOR_0993,Yes,"Unilateral, Side not specified",,,D43,Yes,Hormone therapy
+SYNTH_02,DONOR_0994,Yes,Not applicable,,,C05,No,manage
+SYNTH_02,DONOR_0995,Yes,Midline,19.0,,D45,Yes,Chemotherapy
+SYNTH_02,DONOR_0996,Yes,Left,32.0,,C54,Currently incomplete,use
+SYNTH_02,DONOR_0997,Yes,Not applicable,,,D40,No,citizen
+SYNTH_02,DONOR_0998,Yes,"Unilateral, Side not specified",18.0,,I68,No,Democrat
+SYNTH_02,DONOR_0999,Yes,Midline,,Currently incomplete,D00,No,grow
+SYNTH_02,DONOR_1000,Yes,Left,14.0,,I80,No,daughter
+SYNTH_03,DONOR_1126,Yes,"Unilateral, Side not specified",38.0,,,Currently incomplete,truth
+SYNTH_03,DONOR_1127,Yes,"Unilateral, Side not specified",42.0,,C76,Not available,head
+SYNTH_03,DONOR_1128,Yes,Left,40.0,,,Not available,economic
+SYNTH_03,DONOR_1129,Yes,Bilateral,,,,Not available,career
+SYNTH_03,DONOR_1130,Yes,Not available,25.0,,I81,Currently incomplete,parent
+SYNTH_03,DONOR_1131,Yes,"Unilateral, Side not specified",17.0,,I34,Not available,black
+SYNTH_03,DONOR_1132,Yes,Midline,,Not available,D88,Yes,Immunotherapy
+SYNTH_03,DONOR_1133,Yes,Bilateral,52.0,,C12,No,hour
+SYNTH_03,DONOR_1134,Yes,Right,,Not available,C92,Currently incomplete,recently
+SYNTH_03,DONOR_1135,Yes,"Unilateral, Side not specified",34.0,,C55,Yes,Hormone therapy
+SYNTH_03,DONOR_1136,Yes,Not applicable,34.0,,C96,No,cut
+SYNTH_03,DONOR_1137,Yes,Not available,35.0,,,Currently incomplete,mean
+SYNTH_03,DONOR_1138,Yes,Bilateral,34.0,,I61,Yes,Chemotherapy
+SYNTH_03,DONOR_1139,Yes,Not applicable,,,D42,Yes,Immunotherapy
+SYNTH_03,DONOR_1140,Yes,Left,45.0,,I52,Yes,Immunotherapy
+SYNTH_03,DONOR_1141,Yes,Left,11.0,,D38,No,end
+SYNTH_03,DONOR_1142,Yes,Left,,,C28,Not available,operation
+SYNTH_03,DONOR_1143,Yes,Right,,Not available,D45,No,maintain
+SYNTH_03,DONOR_1144,Yes,Not available,47.0,,,No,more
+SYNTH_03,DONOR_1145,Yes,Not applicable,48.0,,C00,No,almost
+SYNTH_03,DONOR_1146,Yes,Not applicable,,Currently incomplete,D64,No,what
+SYNTH_03,DONOR_1147,Yes,Bilateral,35.0,,C93,Currently incomplete,inside
+SYNTH_03,DONOR_1148,Yes,"Unilateral, Side not specified",46.0,,C45,Currently incomplete,language
+SYNTH_03,DONOR_1149,Yes,Left,22.0,,D83,Currently incomplete,car
+SYNTH_03,DONOR_1150,Yes,Left,39.0,,C14,Yes,Radiation
+SYNTH_03,DONOR_1151,Yes,Not available,24.0,,D66,Yes,Hormone therapy
+SYNTH_03,DONOR_1152,Yes,"Unilateral, Side not specified",53.0,,D84,Not available,media
+SYNTH_03,DONOR_1153,Yes,Left,,,,No,approach
+SYNTH_03,DONOR_1154,Yes,Not applicable,,Not available,I88,Not available,available
+SYNTH_03,DONOR_1155,Yes,Left,31.0,,I17,Yes,Immunotherapy
+SYNTH_03,DONOR_1156,Yes,Not applicable,30.0,,C40,Yes,Radiation
+SYNTH_03,DONOR_1157,Yes,"Unilateral, Side not specified",29.0,,I49,Yes,Hormone therapy
+SYNTH_03,DONOR_1158,Yes,Not applicable,,,D60,Yes,Radiation
+SYNTH_03,DONOR_1159,Yes,Right,,,C34,No,smile
+SYNTH_03,DONOR_1160,Yes,Midline,42.0,,I37,Currently incomplete,finish
+SYNTH_03,DONOR_1161,Yes,Right,27.0,,C43,Currently incomplete,alone
+SYNTH_03,DONOR_1162,Yes,Left,18.0,,C67,Not available,operation
+SYNTH_03,DONOR_1163,Yes,Midline,41.0,,D70,Yes,Radiation
+SYNTH_03,DONOR_1164,Yes,Not applicable,,,I64,Yes,Hormone therapy
+SYNTH_03,DONOR_1165,Yes,Right,45.0,,C40,Currently incomplete,both
+SYNTH_03,DONOR_1166,Yes,Right,41.0,,D78,Yes,Immunotherapy
+SYNTH_03,DONOR_1167,Yes,Midline,31.0,,C26,Yes,Radiation
+SYNTH_03,DONOR_1168,Yes,Not applicable,37.0,,I73,No,many
+SYNTH_03,DONOR_1169,Yes,Right,28.0,,D67,Not available,road
+SYNTH_03,DONOR_1170,Yes,Right,41.0,,I66,No,memory
+SYNTH_03,DONOR_1171,Yes,Not applicable,18.0,,I52,Not available,state
+SYNTH_03,DONOR_1172,Yes,Not available,19.0,,I81,Currently incomplete,education
+SYNTH_03,DONOR_1173,Yes,Not available,37.0,,I95,No,prove
+SYNTH_03,DONOR_1174,Yes,Bilateral,25.0,,,No,medical
+SYNTH_03,DONOR_1175,Yes,Left,16.0,,D38,Currently incomplete,media
+SYNTH_03,DONOR_1176,Yes,Not applicable,32.0,,I08,Currently incomplete,never
+SYNTH_03,DONOR_1177,Yes,Not available,,,D64,Currently incomplete,to
+SYNTH_03,DONOR_1178,Yes,Left,24.0,,C35,Currently incomplete,short
+SYNTH_03,DONOR_1179,Yes,Not applicable,47.0,,I92,No,air
+SYNTH_03,DONOR_1180,Yes,Not applicable,,,I91,Currently incomplete,community
+SYNTH_03,DONOR_1181,Yes,Not applicable,,Not available,I07,Not available,item
+SYNTH_03,DONOR_1182,Yes,Not available,15.0,,I36,Currently incomplete,large
+SYNTH_03,DONOR_1183,Yes,Not available,38.0,,,Not available,like
+SYNTH_03,DONOR_1184,Yes,Not applicable,10.0,,C16,Yes,Hormone therapy
+SYNTH_03,DONOR_1185,Yes,Not applicable,,,D66,No,board
+SYNTH_03,DONOR_1186,Yes,Midline,48.0,,I30,Yes,Hormone therapy
+SYNTH_03,DONOR_1187,Yes,Not available,29.0,,I06,Not available,plan
+SYNTH_03,DONOR_1188,Yes,"Unilateral, Side not specified",12.0,,,Not available,church
+SYNTH_03,DONOR_1189,Yes,"Unilateral, Side not specified",10.0,,I10,No,case
+SYNTH_03,DONOR_1190,Yes,Not applicable,41.0,,D78,Yes,Radiation
+SYNTH_03,DONOR_1191,Yes,Not available,18.0,,I32,No,a
+SYNTH_03,DONOR_1192,Yes,Left,14.0,,D06,Not available,look
+SYNTH_03,DONOR_1193,Yes,Not applicable,14.0,,I80,Yes,Radiation
+SYNTH_03,DONOR_1194,Yes,Midline,52.0,,D63,Not available,movie
+SYNTH_03,DONOR_1195,Yes,"Unilateral, Side not specified",,,C36,Not available,station
+SYNTH_03,DONOR_1196,Yes,Not available,30.0,,D54,Currently incomplete,bit
+SYNTH_03,DONOR_1197,Yes,"Unilateral, Side not specified",,Currently incomplete,C54,Not available,outside
+SYNTH_03,DONOR_1198,Yes,"Unilateral, Side not specified",53.0,,I64,No,beyond
+SYNTH_03,DONOR_1199,Yes,Right,28.0,,C00,Yes,Hormone therapy
+SYNTH_03,DONOR_1200,Yes,Left,16.0,,,No,eye
+SYNTH_03,DONOR_1201,Yes,Right,32.0,,C59,No,enter
+SYNTH_03,DONOR_1202,Yes,Right,,,,No,region
+SYNTH_03,DONOR_1203,Yes,Not applicable,15.0,,C74,Currently incomplete,own
+SYNTH_03,DONOR_1204,Yes,Bilateral,,Currently incomplete,C55,No,across
+SYNTH_03,DONOR_1205,Yes,Left,21.0,,C38,Yes,Radiation
+SYNTH_03,DONOR_1206,Yes,Right,28.0,,,Yes,Chemotherapy
+SYNTH_03,DONOR_1207,Yes,Right,,,C77,Not available,we
+SYNTH_03,DONOR_1208,Yes,Bilateral,39.0,,I40,Currently incomplete,center
+SYNTH_03,DONOR_1209,Yes,Right,38.0,,I93,Yes,Immunotherapy
+SYNTH_03,DONOR_1210,Yes,Not applicable,17.0,,,Yes,Hormone therapy
+SYNTH_03,DONOR_1211,Yes,Left,18.0,,,Not available,instead
+SYNTH_03,DONOR_1212,Yes,"Unilateral, Side not specified",47.0,,I90,Currently incomplete,court
+SYNTH_03,DONOR_1213,Yes,"Unilateral, Side not specified",11.0,,I04,Not available,factor
+SYNTH_03,DONOR_1214,Yes,Not available,13.0,,I41,Not available,father
+SYNTH_03,DONOR_1215,Yes,Left,,,,Currently incomplete,possible
+SYNTH_03,DONOR_1216,Yes,Midline,18.0,,C38,Not available,building
+SYNTH_03,DONOR_1217,Yes,Left,43.0,,D58,Yes,Hormone therapy
+SYNTH_03,DONOR_1218,Yes,Bilateral,28.0,,,Not available,put
+SYNTH_03,DONOR_1219,Yes,Bilateral,,,I22,No,available
+SYNTH_03,DONOR_1220,Yes,Bilateral,14.0,,,Yes,Radiation
+SYNTH_03,DONOR_1221,Yes,Left,34.0,,,Not available,thus
+SYNTH_03,DONOR_1222,Yes,Bilateral,11.0,,,Not available,fact
+SYNTH_03,DONOR_1223,Yes,Left,,,C29,No,quickly
+SYNTH_03,DONOR_1224,Yes,Bilateral,25.0,,D46,Yes,Chemotherapy
+SYNTH_03,DONOR_1225,Yes,Bilateral,,Currently incomplete,I55,Not available,will
+SYNTH_03,DONOR_1226,Yes,"Unilateral, Side not specified",28.0,,C87,Not available,investment
+SYNTH_03,DONOR_1227,Yes,Not applicable,27.0,,D52,No,often
+SYNTH_03,DONOR_1228,Yes,Not applicable,,,C15,No,career
+SYNTH_03,DONOR_1229,Yes,Midline,,Not available,C67,No,range
+SYNTH_03,DONOR_1230,Yes,Not available,27.0,,C90,Not available,not
+SYNTH_03,DONOR_1231,Yes,Right,33.0,,I61,Not available,four
+SYNTH_03,DONOR_1232,Yes,Not available,,,C23,Not available,vote
+SYNTH_03,DONOR_1233,Yes,Right,,Currently incomplete,I14,Not available,firm
+SYNTH_03,DONOR_1234,Yes,Not available,,,I80,Yes,Hormone therapy
+SYNTH_03,DONOR_1235,Yes,Bilateral,17.0,,D81,No,interest
+SYNTH_03,DONOR_1236,Yes,Left,10.0,,I77,Yes,Hormone therapy
+SYNTH_03,DONOR_1237,Yes,Not available,,Currently incomplete,D40,Not available,draw
+SYNTH_03,DONOR_1238,Yes,Left,31.0,,I38,No,account
+SYNTH_03,DONOR_1239,Yes,Midline,19.0,,C58,Not available,bad
+SYNTH_03,DONOR_1240,Yes,Left,14.0,,,Currently incomplete,you
+SYNTH_03,DONOR_1241,Yes,"Unilateral, Side not specified",50.0,,,Currently incomplete,wall
+SYNTH_03,DONOR_1242,Yes,Left,25.0,,I78,Not available,night
+SYNTH_03,DONOR_1243,Yes,Left,13.0,,C56,No,author
+SYNTH_03,DONOR_1244,Yes,Bilateral,43.0,,C84,No,lay
+SYNTH_03,DONOR_1245,Yes,"Unilateral, Side not specified",26.0,,C08,Currently incomplete,would
+SYNTH_03,DONOR_1246,Yes,Midline,11.0,,C70,Yes,Radiation
+SYNTH_03,DONOR_1247,Yes,Bilateral,22.0,,D43,Not available,blood
+SYNTH_03,DONOR_1248,Yes,Not available,30.0,,C78,Yes,Chemotherapy
+SYNTH_03,DONOR_1249,Yes,Not applicable,53.0,,D44,Yes,Hormone therapy
+SYNTH_03,DONOR_1250,Yes,Midline,46.0,,C14,Currently incomplete,fact
+SYNTH_03,DONOR_1251,Yes,"Unilateral, Side not specified",,Currently incomplete,,Currently incomplete,indeed
+SYNTH_03,DONOR_1252,Yes,Not applicable,33.0,,C03,No,present
+SYNTH_03,DONOR_1253,Yes,Not applicable,19.0,,C58,Not available,month
+SYNTH_03,DONOR_1254,Yes,Right,34.0,,I96,Not available,sense
+SYNTH_03,DONOR_1255,Yes,Midline,30.0,,,Yes,Radiation
+SYNTH_03,DONOR_1256,Yes,Bilateral,,,,Not available,body
+SYNTH_03,DONOR_1257,Yes,Left,20.0,,C80,No,whom
+SYNTH_03,DONOR_1258,Yes,"Unilateral, Side not specified",35.0,,I28,Not available,watch
+SYNTH_03,DONOR_1259,Yes,Not available,39.0,,C39,Not available,career
+SYNTH_03,DONOR_1260,Yes,Not available,36.0,,,Yes,Chemotherapy
+SYNTH_03,DONOR_1261,Yes,Left,35.0,,D08,Currently incomplete,quite
+SYNTH_03,DONOR_1262,Yes,Midline,44.0,,,Not available,conference
+SYNTH_03,DONOR_1263,Yes,Bilateral,,Currently incomplete,,Not available,heart
+SYNTH_03,DONOR_1264,Yes,Right,14.0,,D00,No,interest
+SYNTH_03,DONOR_1265,Yes,Not applicable,,,I56,Yes,Chemotherapy
+SYNTH_03,DONOR_1266,Yes,Bilateral,50.0,,I95,Currently incomplete,skill
+SYNTH_03,DONOR_1267,Yes,Not applicable,,,I18,Currently incomplete,this
+SYNTH_03,DONOR_1268,Yes,Not applicable,33.0,,D01,No,community
+SYNTH_03,DONOR_1269,Yes,Not available,22.0,,C12,Currently incomplete,party
+SYNTH_03,DONOR_1270,Yes,Left,35.0,,C06,Currently incomplete,consider
+SYNTH_03,DONOR_1271,Yes,Bilateral,,,I84,Not available,identify
+SYNTH_03,DONOR_1272,Yes,Left,44.0,,,Not available,quite
+SYNTH_03,DONOR_1273,Yes,Not applicable,32.0,,I84,Currently incomplete,behind
+SYNTH_03,DONOR_1274,Yes,Right,17.0,,D56,Currently incomplete,impact
+SYNTH_03,DONOR_1275,Yes,Not applicable,46.0,,C45,Currently incomplete,position
+SYNTH_03,DONOR_1276,Yes,"Unilateral, Side not specified",20.0,,I50,Yes,Radiation
+SYNTH_03,DONOR_1277,Yes,Right,,,,No,none
+SYNTH_03,DONOR_1278,Yes,Midline,,,C44,Not available,box
+SYNTH_03,DONOR_1279,Yes,Right,27.0,,D80,Yes,Chemotherapy
+SYNTH_03,DONOR_1280,Yes,Not available,25.0,,D77,No,unit
+SYNTH_03,DONOR_1281,Yes,Midline,,Currently incomplete,I60,Currently incomplete,customer
+SYNTH_03,DONOR_1282,Yes,Midline,50.0,,D59,Currently incomplete,three
+SYNTH_03,DONOR_1283,Yes,Right,,,C73,Not available,rate
+SYNTH_03,DONOR_1284,Yes,"Unilateral, Side not specified",21.0,,I89,Currently incomplete,decade
+SYNTH_03,DONOR_1285,Yes,"Unilateral, Side not specified",37.0,,D78,Not available,analysis
+SYNTH_03,DONOR_1286,Yes,Bilateral,,,D07,No,specific
+SYNTH_03,DONOR_1287,Yes,Not applicable,13.0,,,Currently incomplete,within
+SYNTH_03,DONOR_1288,Yes,Bilateral,,,I88,Yes,Immunotherapy
+SYNTH_03,DONOR_1289,Yes,Left,,,C15,No,budget
+SYNTH_03,DONOR_1290,Yes,"Unilateral, Side not specified",,,I42,Currently incomplete,fund
+SYNTH_03,DONOR_1291,Yes,Midline,24.0,,D86,Currently incomplete,concern
+SYNTH_03,DONOR_1292,Yes,Midline,28.0,,I23,Not available,kid
+SYNTH_03,DONOR_1293,Yes,Midline,11.0,,I09,Not available,maybe
+SYNTH_03,DONOR_1294,Yes,"Unilateral, Side not specified",,Currently incomplete,C95,Not available,general
+SYNTH_03,DONOR_1295,Yes,"Unilateral, Side not specified",47.0,,I49,Not available,quite
+SYNTH_03,DONOR_1296,Yes,Not available,,Currently incomplete,I06,Not available,play
+SYNTH_03,DONOR_1297,Yes,Not available,28.0,,C93,Yes,Radiation
+SYNTH_03,DONOR_1298,Yes,"Unilateral, Side not specified",26.0,,D78,Not available,project
+SYNTH_03,DONOR_1299,Yes,Midline,28.0,,I34,Yes,Radiation
+SYNTH_03,DONOR_1300,Yes,Not applicable,32.0,,I74,No,street
+SYNTH_03,DONOR_1301,Yes,Not applicable,38.0,,C17,Not available,visit
+SYNTH_03,DONOR_1302,Yes,Bilateral,42.0,,,Yes,Hormone therapy
+SYNTH_03,DONOR_1303,Yes,"Unilateral, Side not specified",29.0,,D45,Yes,Immunotherapy
+SYNTH_03,DONOR_1304,Yes,Not applicable,23.0,,C13,No,rest
+SYNTH_03,DONOR_1305,Yes,Not applicable,56.0,,C88,Currently incomplete,meet
+SYNTH_03,DONOR_1306,Yes,Bilateral,18.0,,I62,No,town
+SYNTH_03,DONOR_1307,Yes,Not applicable,43.0,,C09,Currently incomplete,memory
+SYNTH_03,DONOR_1308,Yes,Bilateral,56.0,,D46,Not available,newspaper
+SYNTH_03,DONOR_1309,Yes,Left,,,,Yes,Chemotherapy
+SYNTH_03,DONOR_1310,Yes,Right,,,C43,Currently incomplete,people
+SYNTH_03,DONOR_1311,Yes,Not available,19.0,,D41,Currently incomplete,every
+SYNTH_03,DONOR_1312,Yes,Not available,18.0,,C23,Not available,free
+SYNTH_03,DONOR_1313,Yes,"Unilateral, Side not specified",21.0,,I11,No,make
+SYNTH_03,DONOR_1314,Yes,Not available,23.0,,D08,Currently incomplete,result
+SYNTH_03,DONOR_1315,Yes,"Unilateral, Side not specified",20.0,,I95,Not available,student
+SYNTH_03,DONOR_1316,Yes,Left,55.0,,I64,Not available,what
+SYNTH_03,DONOR_1317,Yes,Not available,,,I05,Not available,own
+SYNTH_03,DONOR_1318,Yes,Bilateral,48.0,,I69,Yes,Radiation
+SYNTH_03,DONOR_1319,Yes,Right,23.0,,D87,No,floor
+SYNTH_03,DONOR_1320,Yes,"Unilateral, Side not specified",18.0,,C46,Yes,Chemotherapy
+SYNTH_03,DONOR_1321,Yes,Not applicable,,,,No,deal
+SYNTH_03,DONOR_1322,Yes,Not available,29.0,,D63,No,player
+SYNTH_03,DONOR_1323,Yes,Midline,,Not available,I01,Currently incomplete,economic
+SYNTH_03,DONOR_1324,Yes,Midline,,Not available,I34,No,knowledge
+SYNTH_03,DONOR_1325,Yes,Not applicable,,Currently incomplete,I51,Currently incomplete,very
+SYNTH_03,DONOR_1326,Yes,Midline,23.0,,C34,No,coach
+SYNTH_03,DONOR_1327,Yes,Not available,23.0,,C09,Yes,Chemotherapy
+SYNTH_03,DONOR_1328,Yes,Not applicable,,,I15,Yes,Hormone therapy
+SYNTH_03,DONOR_1329,Yes,Not available,44.0,,D47,Not available,would
+SYNTH_03,DONOR_1330,Yes,Not available,28.0,,D41,No,accept
+SYNTH_03,DONOR_1331,Yes,Not available,12.0,,,Currently incomplete,push
+SYNTH_03,DONOR_1332,Yes,"Unilateral, Side not specified",53.0,,C73,Currently incomplete,fear
+SYNTH_03,DONOR_1333,Yes,Midline,45.0,,D45,Yes,Hormone therapy
+SYNTH_03,DONOR_1334,Yes,Midline,,,C66,Not available,also
+SYNTH_03,DONOR_1335,Yes,Midline,,Not available,C88,Not available,election
+SYNTH_03,DONOR_1336,Yes,Not applicable,,,C24,Not available,outside
+SYNTH_03,DONOR_1337,Yes,Midline,13.0,,C12,No,activity
+SYNTH_03,DONOR_1338,Yes,Left,51.0,,I62,Currently incomplete,avoid
+SYNTH_03,DONOR_1339,Yes,Bilateral,54.0,,I04,Yes,Radiation
+SYNTH_03,DONOR_1340,Yes,Left,20.0,,C96,Not available,night
+SYNTH_03,DONOR_1341,Yes,Not available,24.0,,D66,Currently incomplete,take
+SYNTH_03,DONOR_1342,Yes,"Unilateral, Side not specified",14.0,,I00,Yes,Radiation
+SYNTH_03,DONOR_1343,Yes,"Unilateral, Side not specified",36.0,,C14,No,practice
+SYNTH_03,DONOR_1344,Yes,Left,44.0,,C12,Yes,Immunotherapy
+SYNTH_03,DONOR_1345,Yes,Midline,16.0,,I92,Not available,clearly
+SYNTH_03,DONOR_1346,Yes,Left,14.0,,,Not available,source
+SYNTH_03,DONOR_1347,Yes,"Unilateral, Side not specified",16.0,,,No,health
+SYNTH_03,DONOR_1348,Yes,Not applicable,,,D08,Currently incomplete,thus
+SYNTH_03,DONOR_1349,Yes,Right,,,I75,Yes,Immunotherapy
+SYNTH_03,DONOR_1350,Yes,Right,,,C20,Yes,Hormone therapy
+SYNTH_03,DONOR_1351,Yes,Left,37.0,,C35,Yes,Radiation
+SYNTH_03,DONOR_1352,Yes,"Unilateral, Side not specified",19.0,,C32,No,room
+SYNTH_03,DONOR_1353,Yes,Left,49.0,,,Currently incomplete,modern
+SYNTH_03,DONOR_1354,Yes,Not available,11.0,,I49,Not available,check
+SYNTH_03,DONOR_1355,Yes,Midline,,Not available,C23,Yes,Hormone therapy
+SYNTH_03,DONOR_1356,Yes,"Unilateral, Side not specified",53.0,,C95,Not available,degree
+SYNTH_03,DONOR_1357,Yes,Bilateral,26.0,,C55,Yes,Immunotherapy
+SYNTH_03,DONOR_1358,Yes,Midline,,Not available,,Currently incomplete,magazine
+SYNTH_03,DONOR_1359,Yes,Not available,40.0,,C75,Yes,Immunotherapy
+SYNTH_03,DONOR_1360,Yes,Left,41.0,,C70,Not available,general
+SYNTH_03,DONOR_1361,Yes,Left,27.0,,C08,Yes,Radiation
+SYNTH_03,DONOR_1362,Yes,Bilateral,,,I61,Currently incomplete,sense
+SYNTH_03,DONOR_1363,Yes,"Unilateral, Side not specified",,,I17,No,check
+SYNTH_03,DONOR_1364,Yes,Left,,,,Not available,catch
+SYNTH_03,DONOR_1365,Yes,Midline,55.0,,D69,Currently incomplete,until
+SYNTH_03,DONOR_1366,Yes,Midline,49.0,,D05,Yes,Immunotherapy
+SYNTH_03,DONOR_1367,Yes,Midline,,Not available,,No,want
+SYNTH_03,DONOR_1368,Yes,Not available,33.0,,,No,drop
+SYNTH_03,DONOR_1369,Yes,Bilateral,13.0,,I75,Currently incomplete,technology
+SYNTH_03,DONOR_1370,Yes,Midline,22.0,,I83,Yes,Chemotherapy
+SYNTH_03,DONOR_1371,Yes,Bilateral,,,C12,Not available,least
+SYNTH_03,DONOR_1372,Yes,Not applicable,,,C02,Yes,Immunotherapy
+SYNTH_03,DONOR_1373,Yes,Midline,13.0,,I10,Not available,green
+SYNTH_03,DONOR_1374,Yes,Not applicable,48.0,,C91,Not available,product
+SYNTH_03,DONOR_1375,Yes,Left,34.0,,I73,Not available,guy
+SYNTH_03,DONOR_1376,Yes,"Unilateral, Side not specified",28.0,,,Not available,under
+SYNTH_03,DONOR_1377,Yes,"Unilateral, Side not specified",18.0,,D61,Currently incomplete,mother
+SYNTH_03,DONOR_1378,Yes,Left,,,D65,Yes,Hormone therapy
+SYNTH_03,DONOR_1379,Yes,Bilateral,42.0,,,Currently incomplete,seat
+SYNTH_03,DONOR_1380,Yes,Midline,,,C55,Not available,opportunity
+SYNTH_03,DONOR_1381,Yes,Left,41.0,,I18,Not available,boy
+SYNTH_03,DONOR_1382,Yes,Right,30.0,,I56,Currently incomplete,put
+SYNTH_03,DONOR_1383,Yes,Midline,32.0,,C21,No,reveal
+SYNTH_03,DONOR_1384,Yes,Not applicable,28.0,,D00,Not available,add
+SYNTH_03,DONOR_1385,Yes,Right,17.0,,I05,Currently incomplete,report
+SYNTH_03,DONOR_1386,Yes,Not applicable,41.0,,,Not available,power
+SYNTH_03,DONOR_1387,Yes,Left,,Not available,,No,two
+SYNTH_03,DONOR_1388,Yes,Not applicable,31.0,,D88,Not available,prepare
+SYNTH_03,DONOR_1389,Yes,Not available,,,I23,Not available,there
+SYNTH_03,DONOR_1390,Yes,Not applicable,,,I69,Yes,Hormone therapy
+SYNTH_03,DONOR_1391,Yes,Right,,Not available,I18,Currently incomplete,training
+SYNTH_03,DONOR_1392,Yes,"Unilateral, Side not specified",11.0,,C68,Not available,painting
+SYNTH_03,DONOR_1393,Yes,Midline,,,D78,No,charge
+SYNTH_03,DONOR_1394,Yes,Right,27.0,,,No,so
+SYNTH_03,DONOR_1395,Yes,Not applicable,36.0,,I05,Yes,Hormone therapy
+SYNTH_03,DONOR_1396,Yes,Not available,17.0,,C85,Not available,they
+SYNTH_03,DONOR_1397,Yes,Not available,40.0,,,Not available,compare
+SYNTH_03,DONOR_1398,Yes,Midline,27.0,,C01,Not available,probably
+SYNTH_03,DONOR_1399,Yes,Not available,52.0,,C10,Yes,Hormone therapy
+SYNTH_03,DONOR_1400,Yes,Left,,,D81,No,perhaps
+SYNTH_03,DONOR_1401,Yes,Midline,23.0,,C70,No,cup
+SYNTH_03,DONOR_1402,Yes,"Unilateral, Side not specified",,,,Currently incomplete,eight
+SYNTH_03,DONOR_1403,Yes,"Unilateral, Side not specified",41.0,,I72,Yes,Immunotherapy
+SYNTH_03,DONOR_1404,Yes,Bilateral,,,,Yes,Immunotherapy
+SYNTH_03,DONOR_1405,Yes,"Unilateral, Side not specified",25.0,,C56,Yes,Chemotherapy
+SYNTH_03,DONOR_1406,Yes,Left,24.0,,C72,Currently incomplete,scientist
+SYNTH_03,DONOR_1407,Yes,Midline,,,C36,No,scene
+SYNTH_03,DONOR_1408,Yes,Not available,17.0,,,Currently incomplete,different
+SYNTH_03,DONOR_1409,Yes,Midline,,,I97,Currently incomplete,save
+SYNTH_03,DONOR_1410,Yes,"Unilateral, Side not specified",36.0,,I84,Yes,Hormone therapy
+SYNTH_03,DONOR_1411,Yes,"Unilateral, Side not specified",34.0,,,Currently incomplete,help
+SYNTH_03,DONOR_1412,Yes,"Unilateral, Side not specified",32.0,,C42,No,themselves
+SYNTH_03,DONOR_1413,Yes,Not available,10.0,,C79,Yes,Immunotherapy
+SYNTH_03,DONOR_1414,Yes,Bilateral,25.0,,C51,Yes,Immunotherapy
+SYNTH_03,DONOR_1415,Yes,Not applicable,32.0,,C66,Yes,Chemotherapy
+SYNTH_03,DONOR_1416,Yes,Left,,Currently incomplete,I94,Not available,draw
+SYNTH_03,DONOR_1417,Yes,Not available,,Not available,I17,No,picture
+SYNTH_03,DONOR_1418,Yes,Not available,25.0,,I18,Currently incomplete,manager
+SYNTH_03,DONOR_1419,Yes,Not available,15.0,,C65,Not available,surface
+SYNTH_03,DONOR_1420,Yes,Right,34.0,,C39,Yes,Radiation
+SYNTH_03,DONOR_1421,Yes,"Unilateral, Side not specified",54.0,,C91,Currently incomplete,analysis
+SYNTH_03,DONOR_1422,Yes,Not applicable,15.0,,D45,Yes,Hormone therapy
+SYNTH_03,DONOR_1423,Yes,Bilateral,30.0,,C29,No,wait
+SYNTH_03,DONOR_1424,Yes,Left,,Currently incomplete,C11,Currently incomplete,budget
+SYNTH_03,DONOR_1425,Yes,Right,40.0,,D41,No,ever
+SYNTH_03,DONOR_1426,Yes,Right,26.0,,D65,Currently incomplete,question
+SYNTH_03,DONOR_1427,Yes,Midline,15.0,,C85,Yes,Radiation
+SYNTH_03,DONOR_1428,Yes,Left,39.0,,C73,Not available,carry
+SYNTH_03,DONOR_1429,Yes,Not available,,,D73,Currently incomplete,choose
+SYNTH_03,DONOR_1430,Yes,Midline,34.0,,I29,No,seven
+SYNTH_03,DONOR_1431,Yes,Not applicable,32.0,,I66,No,age
+SYNTH_03,DONOR_1432,Yes,Left,,,C36,Yes,Radiation
+SYNTH_03,DONOR_1433,Yes,Bilateral,,Not available,C22,Not available,focus
+SYNTH_03,DONOR_1434,Yes,"Unilateral, Side not specified",41.0,,C52,Currently incomplete,agreement
+SYNTH_03,DONOR_1435,Yes,Midline,,,D38,Yes,Radiation
+SYNTH_03,DONOR_1436,Yes,Bilateral,18.0,,I16,Yes,Hormone therapy
+SYNTH_03,DONOR_1437,Yes,Not applicable,28.0,,D62,Currently incomplete,late
+SYNTH_03,DONOR_1438,Yes,Left,31.0,,C21,Not available,write
+SYNTH_03,DONOR_1439,Yes,Bilateral,19.0,,I17,Yes,Immunotherapy
+SYNTH_03,DONOR_1440,Yes,Not applicable,44.0,,D42,Not available,before
+SYNTH_03,DONOR_1441,Yes,"Unilateral, Side not specified",15.0,,I04,No,style
+SYNTH_03,DONOR_1442,Yes,Left,12.0,,C14,No,defense
+SYNTH_03,DONOR_1443,Yes,"Unilateral, Side not specified",22.0,,C57,No,city
+SYNTH_03,DONOR_1444,Yes,"Unilateral, Side not specified",28.0,,I41,No,sign
+SYNTH_03,DONOR_1445,Yes,Midline,16.0,,C38,Not available,voice
+SYNTH_03,DONOR_1446,Yes,Not applicable,13.0,,C47,Yes,Chemotherapy
+SYNTH_03,DONOR_1447,Yes,Midline,22.0,,C16,Currently incomplete,account
+SYNTH_03,DONOR_1448,Yes,"Unilateral, Side not specified",14.0,,C64,No,share
+SYNTH_03,DONOR_1449,Yes,Bilateral,,Not available,I29,Currently incomplete,government
+SYNTH_03,DONOR_1450,Yes,Left,,,D58,No,power
+SYNTH_03,DONOR_1451,Yes,Not available,13.0,,C41,Not available,again
+SYNTH_03,DONOR_1452,Yes,Right,14.0,,,Not available,would
+SYNTH_03,DONOR_1453,Yes,Not available,,Currently incomplete,C13,Yes,Hormone therapy
+SYNTH_03,DONOR_1454,Yes,Left,,,C96,Currently incomplete,huge
+SYNTH_03,DONOR_1455,Yes,"Unilateral, Side not specified",41.0,,D04,Yes,Hormone therapy
+SYNTH_03,DONOR_1456,Yes,Not available,,,I71,Not available,single
+SYNTH_03,DONOR_1457,Yes,"Unilateral, Side not specified",33.0,,C28,Yes,Immunotherapy
+SYNTH_03,DONOR_1458,Yes,Not available,25.0,,,Yes,Chemotherapy
+SYNTH_03,DONOR_1459,Yes,Left,11.0,,,Not available,environmental
+SYNTH_03,DONOR_1460,Yes,"Unilateral, Side not specified",,,D46,Currently incomplete,trip
+SYNTH_03,DONOR_1461,Yes,Left,,Not available,C14,Not available,interest
+SYNTH_03,DONOR_1462,Yes,Not available,38.0,,,Not available,able
+SYNTH_03,DONOR_1463,Yes,Right,22.0,,,Currently incomplete,ability
+SYNTH_03,DONOR_1464,Yes,Right,,,C70,No,professional
+SYNTH_03,DONOR_1465,Yes,"Unilateral, Side not specified",43.0,,D41,Currently incomplete,writer
+SYNTH_03,DONOR_1466,Yes,Not available,32.0,,,Currently incomplete,but
+SYNTH_03,DONOR_1467,Yes,Midline,52.0,,I37,Not available,same
+SYNTH_03,DONOR_1468,Yes,"Unilateral, Side not specified",29.0,,I72,No,different
+SYNTH_03,DONOR_1469,Yes,Midline,40.0,,I19,No,brother
+SYNTH_03,DONOR_1470,Yes,Left,33.0,,I05,Currently incomplete,unit
+SYNTH_03,DONOR_1471,Yes,Left,26.0,,C74,Currently incomplete,side
+SYNTH_03,DONOR_1472,Yes,Left,27.0,,I02,No,live
+SYNTH_03,DONOR_1473,Yes,Midline,37.0,,I49,Yes,Hormone therapy
+SYNTH_03,DONOR_1474,Yes,Not applicable,23.0,,D83,Yes,Radiation
+SYNTH_03,DONOR_1475,Yes,Left,10.0,,I78,Yes,Chemotherapy
+SYNTH_03,DONOR_1476,Yes,Left,,,I65,Yes,Hormone therapy
+SYNTH_03,DONOR_1477,Yes,Not applicable,11.0,,,No,seek
+SYNTH_03,DONOR_1478,Yes,Right,,Currently incomplete,I92,Yes,Radiation
+SYNTH_03,DONOR_1479,Yes,Right,14.0,,D02,Currently incomplete,food
+SYNTH_03,DONOR_1480,Yes,"Unilateral, Side not specified",11.0,,I54,Yes,Radiation
+SYNTH_03,DONOR_1481,Yes,Not applicable,48.0,,C93,No,fire
+SYNTH_03,DONOR_1482,Yes,Bilateral,42.0,,D73,Not available,director
+SYNTH_03,DONOR_1483,Yes,Not available,,,C58,No,decade
+SYNTH_03,DONOR_1484,Yes,Left,32.0,,,Yes,Chemotherapy
+SYNTH_03,DONOR_1485,Yes,Midline,25.0,,C91,Yes,Hormone therapy
+SYNTH_03,DONOR_1486,Yes,Midline,19.0,,I97,Currently incomplete,form
+SYNTH_03,DONOR_1487,Yes,"Unilateral, Side not specified",,Currently incomplete,C89,No,marriage
+SYNTH_03,DONOR_1488,Yes,"Unilateral, Side not specified",30.0,,,Yes,Radiation
+SYNTH_03,DONOR_1489,Yes,Left,39.0,,I85,Currently incomplete,hope
+SYNTH_03,DONOR_1490,Yes,Left,35.0,,D86,Not available,reveal
+SYNTH_03,DONOR_1491,Yes,Right,,,I27,Yes,Hormone therapy
+SYNTH_03,DONOR_1492,Yes,Bilateral,27.0,,D41,Yes,Chemotherapy
+SYNTH_03,DONOR_1493,Yes,Not available,29.0,,,Yes,Immunotherapy
+SYNTH_03,DONOR_1494,Yes,Left,27.0,,,Currently incomplete,the
+SYNTH_03,DONOR_1495,Yes,Midline,13.0,,C94,No,reason
+SYNTH_03,DONOR_1496,Yes,"Unilateral, Side not specified",14.0,,D60,Not available,either
+SYNTH_03,DONOR_1497,Yes,"Unilateral, Side not specified",,,,Currently incomplete,thousand
+SYNTH_03,DONOR_1498,Yes,Right,,,,No,Republican
+SYNTH_03,DONOR_1499,Yes,Right,16.0,,I41,Not available,open
+SYNTH_03,DONOR_1500,Yes,Midline,33.0,,I47,Currently incomplete,good
+SYNTH_04,DONOR_1626,Yes,Bilateral,19.0,,C66,No,mention
+SYNTH_04,DONOR_1627,Yes,Not applicable,,,I29,Yes,Immunotherapy
+SYNTH_04,DONOR_1628,Yes,Left,35.0,,C40,Currently incomplete,believe
+SYNTH_04,DONOR_1629,Yes,Not available,,,I94,Yes,Chemotherapy
+SYNTH_04,DONOR_1630,Yes,Not applicable,21.0,,C95,No,step
+SYNTH_04,DONOR_1631,Yes,"Unilateral, Side not specified",,Not available,I33,Yes,Hormone therapy
+SYNTH_04,DONOR_1632,Yes,Right,22.0,,C38,Currently incomplete,million
+SYNTH_04,DONOR_1633,Yes,Right,,,I64,No,already
+SYNTH_04,DONOR_1634,Yes,Not available,14.0,,C61,Yes,Radiation
+SYNTH_04,DONOR_1635,Yes,"Unilateral, Side not specified",31.0,,D02,Not available,to
+SYNTH_04,DONOR_1636,Yes,"Unilateral, Side not specified",14.0,,,No,worry
+SYNTH_04,DONOR_1637,Yes,Bilateral,,Not available,D57,Currently incomplete,management
+SYNTH_04,DONOR_1638,Yes,Midline,12.0,,D40,No,only
+SYNTH_04,DONOR_1639,Yes,Left,36.0,,C32,Currently incomplete,protect
+SYNTH_04,DONOR_1640,Yes,Left,56.0,,D39,No,open
+SYNTH_04,DONOR_1641,Yes,"Unilateral, Side not specified",,,I54,Currently incomplete,just
+SYNTH_04,DONOR_1642,Yes,Left,39.0,,C17,No,allow
+SYNTH_04,DONOR_1643,Yes,Midline,16.0,,C58,Yes,Hormone therapy
+SYNTH_04,DONOR_1644,Yes,Not applicable,,,I32,Not available,behind
+SYNTH_04,DONOR_1645,Yes,Left,,Not available,C04,Not available,trial
+SYNTH_04,DONOR_1646,Yes,Midline,19.0,,D45,No,western
+SYNTH_04,DONOR_1647,Yes,"Unilateral, Side not specified",36.0,,I83,Yes,Chemotherapy
+SYNTH_04,DONOR_1648,Yes,Not available,38.0,,C69,Yes,Chemotherapy
+SYNTH_04,DONOR_1649,Yes,Not available,38.0,,D54,Not available,production
+SYNTH_04,DONOR_1650,Yes,Midline,12.0,,D44,Yes,Hormone therapy
+SYNTH_04,DONOR_1651,Yes,Left,32.0,,C36,Yes,Chemotherapy
+SYNTH_04,DONOR_1652,Yes,Midline,,Not available,D55,Yes,Immunotherapy
+SYNTH_04,DONOR_1653,Yes,Left,37.0,,D40,No,final
+SYNTH_04,DONOR_1654,Yes,Bilateral,,,,Not available,fly
+SYNTH_04,DONOR_1655,Yes,Not applicable,19.0,,I36,Not available,scene
+SYNTH_04,DONOR_1656,Yes,"Unilateral, Side not specified",,,D47,Not available,will
+SYNTH_04,DONOR_1657,Yes,Right,19.0,,D75,Currently incomplete,make
+SYNTH_04,DONOR_1658,Yes,"Unilateral, Side not specified",,,C85,Currently incomplete,study
+SYNTH_04,DONOR_1659,Yes,Left,16.0,,,No,black
+SYNTH_04,DONOR_1660,Yes,Left,18.0,,C73,Currently incomplete,any
+SYNTH_04,DONOR_1661,Yes,Left,,,I30,Currently incomplete,edge
+SYNTH_04,DONOR_1662,Yes,Midline,29.0,,C44,Yes,Chemotherapy
+SYNTH_04,DONOR_1663,Yes,Not available,35.0,,I49,Currently incomplete,rather
+SYNTH_04,DONOR_1664,Yes,Not applicable,15.0,,C62,No,because
+SYNTH_04,DONOR_1665,Yes,Right,23.0,,I18,Yes,Chemotherapy
+SYNTH_04,DONOR_1666,Yes,Not applicable,25.0,,C41,No,painting
+SYNTH_04,DONOR_1667,Yes,Not applicable,27.0,,I86,No,big
+SYNTH_04,DONOR_1668,Yes,Midline,37.0,,D80,Not available,southern
+SYNTH_04,DONOR_1669,Yes,"Unilateral, Side not specified",14.0,,I01,Yes,Radiation
+SYNTH_04,DONOR_1670,Yes,Bilateral,47.0,,C29,Not available,mission
+SYNTH_04,DONOR_1671,Yes,Midline,15.0,,C30,Yes,Immunotherapy
+SYNTH_04,DONOR_1672,Yes,Midline,,,I92,No,kid
+SYNTH_04,DONOR_1673,Yes,Not applicable,21.0,,C33,No,floor
+SYNTH_04,DONOR_1674,Yes,Left,23.0,,,Not available,young
+SYNTH_04,DONOR_1675,Yes,Bilateral,,,C37,Not available,fact
+SYNTH_04,DONOR_1676,Yes,Left,17.0,,I07,Currently incomplete,list
+SYNTH_04,DONOR_1677,Yes,Midline,34.0,,C61,Not available,half
+SYNTH_04,DONOR_1678,Yes,"Unilateral, Side not specified",53.0,,,Yes,Chemotherapy
+SYNTH_04,DONOR_1679,Yes,Left,38.0,,I06,Currently incomplete,rather
+SYNTH_04,DONOR_1680,Yes,"Unilateral, Side not specified",,,I22,Not available,ok
+SYNTH_04,DONOR_1681,Yes,Not applicable,54.0,,C25,No,last
+SYNTH_04,DONOR_1682,Yes,Left,35.0,,C36,Currently incomplete,program
+SYNTH_04,DONOR_1683,Yes,Right,39.0,,I79,Yes,Hormone therapy
+SYNTH_04,DONOR_1684,Yes,"Unilateral, Side not specified",32.0,,D86,Not available,blue
+SYNTH_04,DONOR_1685,Yes,Not available,11.0,,,Yes,Immunotherapy
+SYNTH_04,DONOR_1686,Yes,Left,25.0,,C71,No,loss
+SYNTH_04,DONOR_1687,Yes,Midline,,,I45,Currently incomplete,catch
+SYNTH_04,DONOR_1688,Yes,Not applicable,20.0,,C33,No,me
+SYNTH_04,DONOR_1689,Yes,Not applicable,38.0,,I86,Not available,red
+SYNTH_04,DONOR_1690,Yes,Not applicable,32.0,,C54,Not available,more
+SYNTH_04,DONOR_1691,Yes,Not applicable,16.0,,C19,Currently incomplete,parent
+SYNTH_04,DONOR_1692,Yes,"Unilateral, Side not specified",10.0,,I01,Not available,themselves
+SYNTH_04,DONOR_1693,Yes,Right,,Not available,C43,No,spend
+SYNTH_04,DONOR_1694,Yes,Left,,,D41,Yes,Chemotherapy
+SYNTH_04,DONOR_1695,Yes,Right,19.0,,C05,No,heart
+SYNTH_04,DONOR_1696,Yes,Not applicable,32.0,,,Currently incomplete,everyone
+SYNTH_04,DONOR_1697,Yes,Left,49.0,,C28,Yes,Hormone therapy
+SYNTH_04,DONOR_1698,Yes,Not available,25.0,,C52,Currently incomplete,not
+SYNTH_04,DONOR_1699,Yes,Not available,,,I69,Currently incomplete,many
+SYNTH_04,DONOR_1700,Yes,Midline,35.0,,I97,Currently incomplete,share
+SYNTH_04,DONOR_1701,Yes,Not available,17.0,,I85,Currently incomplete,evidence
+SYNTH_04,DONOR_1702,Yes,Not applicable,18.0,,C20,Not available,suddenly
+SYNTH_04,DONOR_1703,Yes,Right,38.0,,,Currently incomplete,deep
+SYNTH_04,DONOR_1704,Yes,Not applicable,32.0,,C55,No,deep
+SYNTH_04,DONOR_1705,Yes,Left,11.0,,,Currently incomplete,including
+SYNTH_04,DONOR_1706,Yes,Left,11.0,,,Not available,way
+SYNTH_04,DONOR_1707,Yes,Not applicable,,,I05,Yes,Chemotherapy
+SYNTH_04,DONOR_1708,Yes,Right,,,D68,Not available,sign
+SYNTH_04,DONOR_1709,Yes,"Unilateral, Side not specified",39.0,,D52,No,especially
+SYNTH_04,DONOR_1710,Yes,Midline,,Not available,C42,Currently incomplete,class
+SYNTH_04,DONOR_1711,Yes,"Unilateral, Side not specified",,Not available,C89,Not available,page
+SYNTH_04,DONOR_1712,Yes,Right,37.0,,C52,Not available,up
+SYNTH_04,DONOR_1713,Yes,Right,35.0,,D42,Yes,Immunotherapy
+SYNTH_04,DONOR_1714,Yes,Bilateral,22.0,,D76,Yes,Hormone therapy
+SYNTH_04,DONOR_1715,Yes,Right,23.0,,C58,Yes,Radiation
+SYNTH_04,DONOR_1716,Yes,Midline,35.0,,D40,Not available,bit
+SYNTH_04,DONOR_1717,Yes,Left,18.0,,I01,Currently incomplete,sing
+SYNTH_04,DONOR_1718,Yes,Left,,,I98,Currently incomplete,cell
+SYNTH_04,DONOR_1719,Yes,Right,10.0,,I58,No,west
+SYNTH_04,DONOR_1720,Yes,Right,17.0,,D44,No,project
+SYNTH_04,DONOR_1721,Yes,Midline,,,C34,No,huge
+SYNTH_04,DONOR_1722,Yes,"Unilateral, Side not specified",28.0,,I22,Not available,voice
+SYNTH_04,DONOR_1723,Yes,Not applicable,,Not available,C22,Currently incomplete,adult
+SYNTH_04,DONOR_1724,Yes,Midline,,,D47,Not available,college
+SYNTH_04,DONOR_1725,Yes,Not available,,,C65,Currently incomplete,ready
+SYNTH_04,DONOR_1726,Yes,Midline,,Not available,C51,Yes,Immunotherapy
+SYNTH_04,DONOR_1727,Yes,Not available,34.0,,D73,Not available,star
+SYNTH_04,DONOR_1728,Yes,Right,11.0,,I48,No,follow
+SYNTH_04,DONOR_1729,Yes,Not available,40.0,,C66,No,moment
+SYNTH_04,DONOR_1730,Yes,Right,20.0,,C51,Not available,raise
+SYNTH_04,DONOR_1731,Yes,Not applicable,34.0,,D04,Yes,Radiation
+SYNTH_04,DONOR_1732,Yes,Bilateral,10.0,,C55,Not available,provide
+SYNTH_04,DONOR_1733,Yes,Midline,32.0,,,Not available,bring
+SYNTH_04,DONOR_1734,Yes,Midline,28.0,,D83,No,poor
+SYNTH_04,DONOR_1735,Yes,Midline,,Not available,D00,Currently incomplete,create
+SYNTH_04,DONOR_1736,Yes,Not available,19.0,,I21,Not available,region
+SYNTH_04,DONOR_1737,Yes,Right,35.0,,C10,Not available,two
+SYNTH_04,DONOR_1738,Yes,"Unilateral, Side not specified",,,C93,Not available,chance
+SYNTH_04,DONOR_1739,Yes,Right,,Not available,,Not available,nice
+SYNTH_04,DONOR_1740,Yes,Not available,27.0,,C92,Yes,Chemotherapy
+SYNTH_04,DONOR_1741,Yes,Bilateral,11.0,,C35,Currently incomplete,produce
+SYNTH_04,DONOR_1742,Yes,Midline,21.0,,,Yes,Hormone therapy
+SYNTH_04,DONOR_1743,Yes,Not applicable,,Currently incomplete,C35,Currently incomplete,cold
+SYNTH_04,DONOR_1744,Yes,Bilateral,26.0,,,Yes,Immunotherapy
+SYNTH_04,DONOR_1745,Yes,Bilateral,,Currently incomplete,C54,Currently incomplete,as
+SYNTH_04,DONOR_1746,Yes,Not available,,,C53,Currently incomplete,face
+SYNTH_04,DONOR_1747,Yes,Bilateral,48.0,,D47,Not available,eat
+SYNTH_04,DONOR_1748,Yes,Bilateral,20.0,,D46,Not available,wide
+SYNTH_04,DONOR_1749,Yes,Bilateral,43.0,,I13,Yes,Radiation
+SYNTH_04,DONOR_1750,Yes,Bilateral,,Currently incomplete,I26,Currently incomplete,first
+SYNTH_04,DONOR_1751,Yes,Bilateral,,Not available,D45,No,protect
+SYNTH_04,DONOR_1752,Yes,Midline,17.0,,C03,No,mention
+SYNTH_04,DONOR_1753,Yes,Left,,Not available,C57,Currently incomplete,theory
+SYNTH_04,DONOR_1754,Yes,Right,12.0,,C72,Not available,anything
+SYNTH_04,DONOR_1755,Yes,"Unilateral, Side not specified",41.0,,C05,Currently incomplete,time
+SYNTH_04,DONOR_1756,Yes,Midline,44.0,,C00,Not available,arm
+SYNTH_04,DONOR_1757,Yes,Bilateral,13.0,,C29,Currently incomplete,food
+SYNTH_04,DONOR_1758,Yes,Left,,,C01,No,occur
+SYNTH_04,DONOR_1759,Yes,Left,,,C42,Yes,Immunotherapy
+SYNTH_04,DONOR_1760,Yes,Not applicable,44.0,,I91,No,white
+SYNTH_04,DONOR_1761,Yes,Right,53.0,,C61,Not available,animal
+SYNTH_04,DONOR_1762,Yes,Right,28.0,,C90,No,few
+SYNTH_04,DONOR_1763,Yes,Not applicable,,,C50,Currently incomplete,final
+SYNTH_04,DONOR_1764,Yes,Not applicable,12.0,,I57,Not available,author
+SYNTH_04,DONOR_1765,Yes,Left,,Not available,,Currently incomplete,race
+SYNTH_04,DONOR_1766,Yes,Left,21.0,,D72,No,bank
+SYNTH_04,DONOR_1767,Yes,Midline,33.0,,D74,No,away
+SYNTH_04,DONOR_1768,Yes,Bilateral,17.0,,C45,Currently incomplete,age
+SYNTH_04,DONOR_1769,Yes,Not applicable,35.0,,,Currently incomplete,join
+SYNTH_04,DONOR_1770,Yes,Midline,,,D41,No,case
+SYNTH_04,DONOR_1771,Yes,Bilateral,23.0,,I59,Yes,Immunotherapy
+SYNTH_04,DONOR_1772,Yes,Bilateral,22.0,,D44,Yes,Chemotherapy
+SYNTH_04,DONOR_1773,Yes,"Unilateral, Side not specified",,Currently incomplete,,No,town
+SYNTH_04,DONOR_1774,Yes,Left,14.0,,,Currently incomplete,they
+SYNTH_04,DONOR_1775,Yes,Not applicable,23.0,,I44,Not available,treatment
+SYNTH_04,DONOR_1776,Yes,"Unilateral, Side not specified",23.0,,I09,Currently incomplete,continue
+SYNTH_04,DONOR_1777,Yes,Left,,,C87,Currently incomplete,director
+SYNTH_04,DONOR_1778,Yes,Right,18.0,,C94,Not available,price
+SYNTH_04,DONOR_1779,Yes,Not applicable,,Currently incomplete,C14,No,event
+SYNTH_04,DONOR_1780,Yes,"Unilateral, Side not specified",28.0,,I26,Yes,Hormone therapy
+SYNTH_04,DONOR_1781,Yes,Left,41.0,,,Not available,safe
+SYNTH_04,DONOR_1782,Yes,Not applicable,,,I12,Not available,most
+SYNTH_04,DONOR_1783,Yes,Not available,10.0,,D68,Not available,represent
+SYNTH_04,DONOR_1784,Yes,Right,,Currently incomplete,D81,Yes,Chemotherapy
+SYNTH_04,DONOR_1785,Yes,Right,25.0,,I65,No,Congress
+SYNTH_04,DONOR_1786,Yes,Right,,,,Not available,bad
+SYNTH_04,DONOR_1787,Yes,Left,,,,Currently incomplete,stuff
+SYNTH_04,DONOR_1788,Yes,Right,,,C10,Not available,dream
+SYNTH_04,DONOR_1789,Yes,Not available,25.0,,,Not available,old
+SYNTH_04,DONOR_1790,Yes,Not available,22.0,,C33,Currently incomplete,expect
+SYNTH_04,DONOR_1791,Yes,Not available,,,C60,Currently incomplete,office
+SYNTH_04,DONOR_1792,Yes,Not applicable,56.0,,I41,Currently incomplete,senior
+SYNTH_04,DONOR_1793,Yes,Bilateral,,,I14,Currently incomplete,near
+SYNTH_04,DONOR_1794,Yes,Not applicable,,,D46,Currently incomplete,last
+SYNTH_04,DONOR_1795,Yes,Bilateral,37.0,,C37,No,sort
+SYNTH_04,DONOR_1796,Yes,Not available,17.0,,D40,Currently incomplete,tree
+SYNTH_04,DONOR_1797,Yes,Not applicable,30.0,,,No,positive
+SYNTH_04,DONOR_1798,Yes,Not available,15.0,,I24,Not available,trouble
+SYNTH_04,DONOR_1799,Yes,"Unilateral, Side not specified",24.0,,,Yes,Chemotherapy
+SYNTH_04,DONOR_1800,Yes,"Unilateral, Side not specified",25.0,,,Yes,Hormone therapy
+SYNTH_04,DONOR_1801,Yes,Bilateral,24.0,,I58,No,admit
+SYNTH_04,DONOR_1802,Yes,Midline,19.0,,,Not available,town
+SYNTH_04,DONOR_1803,Yes,"Unilateral, Side not specified",36.0,,D81,No,town
+SYNTH_04,DONOR_1804,Yes,Right,20.0,,C78,Currently incomplete,throw
+SYNTH_04,DONOR_1805,Yes,Midline,45.0,,,Currently incomplete,nearly
+SYNTH_04,DONOR_1806,Yes,Right,,,D73,Currently incomplete,commercial
+SYNTH_04,DONOR_1807,Yes,Bilateral,29.0,,,Currently incomplete,focus
+SYNTH_04,DONOR_1808,Yes,Not available,16.0,,I37,Yes,Radiation
+SYNTH_04,DONOR_1809,Yes,Bilateral,28.0,,C57,Not available,whose
+SYNTH_04,DONOR_1810,Yes,Midline,12.0,,C49,Not available,better
+SYNTH_04,DONOR_1811,Yes,Not available,30.0,,D50,Yes,Chemotherapy
+SYNTH_04,DONOR_1812,Yes,Left,35.0,,D74,No,wife
+SYNTH_04,DONOR_1813,Yes,Not available,53.0,,I43,Not available,project
+SYNTH_04,DONOR_1814,Yes,Left,36.0,,C44,Not available,magazine
+SYNTH_04,DONOR_1815,Yes,Not applicable,,Currently incomplete,C72,No,owner
+SYNTH_04,DONOR_1816,Yes,Left,16.0,,C84,Yes,Hormone therapy
+SYNTH_04,DONOR_1817,Yes,Bilateral,21.0,,D73,Not available,close
+SYNTH_04,DONOR_1818,Yes,Not applicable,,Not available,,Yes,Chemotherapy
+SYNTH_04,DONOR_1819,Yes,Left,,,I35,Currently incomplete,everyone
+SYNTH_04,DONOR_1820,Yes,Bilateral,,Currently incomplete,D53,Yes,Radiation
+SYNTH_04,DONOR_1821,Yes,Not available,34.0,,C08,No,nor
+SYNTH_04,DONOR_1822,Yes,Not applicable,25.0,,I14,No,find
+SYNTH_04,DONOR_1823,Yes,Left,,,,No,try
+SYNTH_04,DONOR_1824,Yes,Right,29.0,,D05,Not available,item
+SYNTH_04,DONOR_1825,Yes,Not available,29.0,,C71,Yes,Chemotherapy
+SYNTH_04,DONOR_1826,Yes,Midline,,Currently incomplete,C55,Currently incomplete,letter
+SYNTH_04,DONOR_1827,Yes,Left,18.0,,D70,Currently incomplete,war
+SYNTH_04,DONOR_1828,Yes,Not available,21.0,,I23,No,change
+SYNTH_04,DONOR_1829,Yes,Right,48.0,,C85,Not available,health
+SYNTH_04,DONOR_1830,Yes,Bilateral,20.0,,C31,Not available,itself
+SYNTH_04,DONOR_1831,Yes,Not available,31.0,,C49,Currently incomplete,five
+SYNTH_04,DONOR_1832,Yes,Right,38.0,,,No,house
+SYNTH_04,DONOR_1833,Yes,Left,,,C03,No,his
+SYNTH_04,DONOR_1834,Yes,Right,43.0,,C80,No,marriage
+SYNTH_04,DONOR_1835,Yes,Not available,42.0,,C49,Currently incomplete,race
+SYNTH_04,DONOR_1836,Yes,Midline,29.0,,,Not available,type
+SYNTH_04,DONOR_1837,Yes,Right,20.0,,D38,Yes,Radiation
+SYNTH_04,DONOR_1838,Yes,Left,20.0,,D01,Not available,themselves
+SYNTH_04,DONOR_1839,Yes,Bilateral,10.0,,C11,Yes,Radiation
+SYNTH_04,DONOR_1840,Yes,Not applicable,24.0,,I04,Currently incomplete,successful
+SYNTH_04,DONOR_1841,Yes,Midline,52.0,,I74,Yes,Immunotherapy
+SYNTH_04,DONOR_1842,Yes,Right,45.0,,I71,Not available,she
+SYNTH_04,DONOR_1843,Yes,Right,,Not available,C05,Yes,Hormone therapy
+SYNTH_04,DONOR_1844,Yes,"Unilateral, Side not specified",35.0,,,Yes,Chemotherapy
+SYNTH_04,DONOR_1845,Yes,Midline,29.0,,I35,Currently incomplete,finally
+SYNTH_04,DONOR_1846,Yes,Midline,49.0,,C70,No,lawyer
+SYNTH_04,DONOR_1847,Yes,Not applicable,,Not available,I14,No,economy
+SYNTH_04,DONOR_1848,Yes,Right,,Currently incomplete,I05,Not available,us
+SYNTH_04,DONOR_1849,Yes,Not available,27.0,,,Not available,clear
+SYNTH_04,DONOR_1850,Yes,Right,,,C48,Yes,Chemotherapy
+SYNTH_04,DONOR_1851,Yes,"Unilateral, Side not specified",34.0,,,No,various
+SYNTH_04,DONOR_1852,Yes,Not available,,Currently incomplete,C88,Not available,purpose
+SYNTH_04,DONOR_1853,Yes,Midline,36.0,,C52,Yes,Chemotherapy
+SYNTH_04,DONOR_1854,Yes,Not applicable,28.0,,D88,No,finally
+SYNTH_04,DONOR_1855,Yes,Right,24.0,,C76,Currently incomplete,significant
+SYNTH_04,DONOR_1856,Yes,Not applicable,38.0,,I00,Not available,enough
+SYNTH_04,DONOR_1857,Yes,Not available,13.0,,,Not available,above
+SYNTH_04,DONOR_1858,Yes,Not applicable,22.0,,D77,Yes,Hormone therapy
+SYNTH_04,DONOR_1859,Yes,"Unilateral, Side not specified",,,C67,Not available,truth
+SYNTH_04,DONOR_1860,Yes,Midline,31.0,,D77,Currently incomplete,material
+SYNTH_04,DONOR_1861,Yes,"Unilateral, Side not specified",,Not available,C05,Yes,Radiation
+SYNTH_04,DONOR_1862,Yes,"Unilateral, Side not specified",,,,No,matter
+SYNTH_04,DONOR_1863,Yes,Midline,38.0,,C14,No,stage
+SYNTH_04,DONOR_1864,Yes,Bilateral,37.0,,C82,Not available,trade
+SYNTH_04,DONOR_1865,Yes,Bilateral,,,I19,Currently incomplete,special
+SYNTH_04,DONOR_1866,Yes,"Unilateral, Side not specified",18.0,,D70,No,personal
+SYNTH_04,DONOR_1867,Yes,Left,,Not available,I96,Yes,Immunotherapy
+SYNTH_04,DONOR_1868,Yes,"Unilateral, Side not specified",44.0,,I72,Yes,Immunotherapy
+SYNTH_04,DONOR_1869,Yes,"Unilateral, Side not specified",38.0,,C81,Yes,Radiation
+SYNTH_04,DONOR_1870,Yes,Not applicable,18.0,,,Currently incomplete,change
+SYNTH_04,DONOR_1871,Yes,Left,46.0,,D40,Not available,now
+SYNTH_04,DONOR_1872,Yes,Not available,33.0,,I64,Not available,car
+SYNTH_04,DONOR_1873,Yes,Bilateral,,Currently incomplete,I41,No,performance
+SYNTH_04,DONOR_1874,Yes,Not available,,,C51,Yes,Hormone therapy
+SYNTH_04,DONOR_1875,Yes,Not applicable,,Not available,,No,draw
+SYNTH_04,DONOR_1876,Yes,Bilateral,16.0,,,No,marriage
+SYNTH_04,DONOR_1877,Yes,"Unilateral, Side not specified",,,I14,Not available,stock
+SYNTH_04,DONOR_1878,Yes,Right,16.0,,I31,Not available,these
+SYNTH_04,DONOR_1879,Yes,Midline,30.0,,I75,Yes,Hormone therapy
+SYNTH_04,DONOR_1880,Yes,Right,,,I63,Not available,summer
+SYNTH_04,DONOR_1881,Yes,Not available,10.0,,,No,race
+SYNTH_04,DONOR_1882,Yes,Not available,,,D72,Currently incomplete,body
+SYNTH_04,DONOR_1883,Yes,Midline,56.0,,C68,Yes,Chemotherapy
+SYNTH_04,DONOR_1884,Yes,Midline,34.0,,D70,Not available,success
+SYNTH_04,DONOR_1885,Yes,Right,,Currently incomplete,,Not available,line
+SYNTH_04,DONOR_1886,Yes,Not available,22.0,,C91,No,ask
+SYNTH_04,DONOR_1887,Yes,Right,30.0,,C64,No,light
+SYNTH_04,DONOR_1888,Yes,Not available,32.0,,D41,Yes,Chemotherapy
+SYNTH_04,DONOR_1889,Yes,Midline,19.0,,,Currently incomplete,piece
+SYNTH_04,DONOR_1890,Yes,Right,52.0,,I37,Not available,statement
+SYNTH_04,DONOR_1891,Yes,Not available,37.0,,C95,Not available,speech
+SYNTH_04,DONOR_1892,Yes,Bilateral,11.0,,C33,Not available,agency
+SYNTH_04,DONOR_1893,Yes,"Unilateral, Side not specified",17.0,,I34,Yes,Immunotherapy
+SYNTH_04,DONOR_1894,Yes,Not available,,,D37,Currently incomplete,heart
+SYNTH_04,DONOR_1895,Yes,Right,10.0,,I07,Not available,style
+SYNTH_04,DONOR_1896,Yes,Right,21.0,,I47,No,model
+SYNTH_04,DONOR_1897,Yes,Not available,40.0,,C01,Currently incomplete,today
+SYNTH_04,DONOR_1898,Yes,Bilateral,30.0,,C26,No,color
+SYNTH_04,DONOR_1899,Yes,Not available,,,C45,Currently incomplete,spend
+SYNTH_04,DONOR_1900,Yes,"Unilateral, Side not specified",,,,Not available,agreement
+SYNTH_04,DONOR_1901,Yes,Midline,29.0,,I94,No,my
+SYNTH_04,DONOR_1902,Yes,Bilateral,12.0,,,No,see
+SYNTH_04,DONOR_1903,Yes,Not applicable,17.0,,I40,No,side
+SYNTH_04,DONOR_1904,Yes,Midline,,,I88,No,whom
+SYNTH_04,DONOR_1905,Yes,Left,,Not available,D88,Currently incomplete,act
+SYNTH_04,DONOR_1906,Yes,Right,,,I27,Not available,challenge
+SYNTH_04,DONOR_1907,Yes,Not applicable,17.0,,C85,No,drug
+SYNTH_04,DONOR_1908,Yes,Not available,,,I34,Currently incomplete,a
+SYNTH_04,DONOR_1909,Yes,Bilateral,22.0,,,Yes,Immunotherapy
+SYNTH_04,DONOR_1910,Yes,Right,36.0,,I70,No,few
+SYNTH_04,DONOR_1911,Yes,Right,42.0,,D43,Not available,war
+SYNTH_04,DONOR_1912,Yes,Not available,22.0,,C29,Not available,glass
+SYNTH_04,DONOR_1913,Yes,Not available,23.0,,D40,No,represent
+SYNTH_04,DONOR_1914,Yes,Not available,,,C47,No,themselves
+SYNTH_04,DONOR_1915,Yes,Bilateral,28.0,,I47,No,want
+SYNTH_04,DONOR_1916,Yes,Bilateral,37.0,,C96,Not available,improve
+SYNTH_04,DONOR_1917,Yes,Bilateral,39.0,,C38,Not available,sense
+SYNTH_04,DONOR_1918,Yes,Left,25.0,,I57,Yes,Hormone therapy
+SYNTH_04,DONOR_1919,Yes,Right,24.0,,I08,Currently incomplete,art
+SYNTH_04,DONOR_1920,Yes,Bilateral,11.0,,D06,Yes,Chemotherapy
+SYNTH_04,DONOR_1921,Yes,Midline,49.0,,I85,No,body
+SYNTH_04,DONOR_1922,Yes,Midline,,Currently incomplete,C93,Yes,Radiation
+SYNTH_04,DONOR_1923,Yes,Midline,33.0,,C92,No,include
+SYNTH_04,DONOR_1924,Yes,Right,13.0,,I79,Currently incomplete,finish
+SYNTH_04,DONOR_1925,Yes,Midline,,Not available,C09,Currently incomplete,end
+SYNTH_04,DONOR_1926,Yes,Right,40.0,,C01,Not available,level
+SYNTH_04,DONOR_1927,Yes,Not applicable,11.0,,D60,Yes,Hormone therapy
+SYNTH_04,DONOR_1928,Yes,Not available,,,C82,Not available,mention
+SYNTH_04,DONOR_1929,Yes,Not applicable,,Not available,I89,Yes,Hormone therapy
+SYNTH_04,DONOR_1930,Yes,Bilateral,,,D72,Not available,my
+SYNTH_04,DONOR_1931,Yes,Midline,18.0,,,No,garden
+SYNTH_04,DONOR_1932,Yes,Right,43.0,,C08,Currently incomplete,style
+SYNTH_04,DONOR_1933,Yes,Not applicable,49.0,,D40,No,radio
+SYNTH_04,DONOR_1934,Yes,"Unilateral, Side not specified",,,D53,Yes,Immunotherapy
+SYNTH_04,DONOR_1935,Yes,"Unilateral, Side not specified",14.0,,C32,Yes,Hormone therapy
+SYNTH_04,DONOR_1936,Yes,"Unilateral, Side not specified",24.0,,D46,No,newspaper
+SYNTH_04,DONOR_1937,Yes,Left,45.0,,C75,Yes,Hormone therapy
+SYNTH_04,DONOR_1938,Yes,Right,32.0,,I32,Not available,get
+SYNTH_04,DONOR_1939,Yes,Not available,,,,No,bed
+SYNTH_04,DONOR_1940,Yes,Midline,11.0,,I93,Currently incomplete,example
+SYNTH_04,DONOR_1941,Yes,Bilateral,,,,Not available,already
+SYNTH_04,DONOR_1942,Yes,Left,18.0,,I09,Currently incomplete,small
+SYNTH_04,DONOR_1943,Yes,Not applicable,14.0,,C44,No,with
+SYNTH_04,DONOR_1944,Yes,Bilateral,,,D74,No,thing
+SYNTH_04,DONOR_1945,Yes,Not available,36.0,,,Currently incomplete,turn
+SYNTH_04,DONOR_1946,Yes,Right,,Currently incomplete,D07,Not available,fall
+SYNTH_04,DONOR_1947,Yes,Left,22.0,,I87,No,history
+SYNTH_04,DONOR_1948,Yes,Left,,,C42,Currently incomplete,realize
+SYNTH_04,DONOR_1949,Yes,Not applicable,19.0,,D44,Currently incomplete,firm
+SYNTH_04,DONOR_1950,Yes,Not available,31.0,,C57,No,skill
+SYNTH_04,DONOR_1951,Yes,Right,35.0,,,Currently incomplete,street
+SYNTH_04,DONOR_1952,Yes,Left,,Currently incomplete,C42,No,they
+SYNTH_04,DONOR_1953,Yes,Left,36.0,,I78,Yes,Hormone therapy
+SYNTH_04,DONOR_1954,Yes,Midline,11.0,,,No,sit
+SYNTH_04,DONOR_1955,Yes,Bilateral,24.0,,C00,Yes,Radiation
+SYNTH_04,DONOR_1956,Yes,Left,,Currently incomplete,C83,Yes,Immunotherapy
+SYNTH_04,DONOR_1957,Yes,Not applicable,37.0,,,Not available,move
+SYNTH_04,DONOR_1958,Yes,Left,43.0,,C34,Yes,Chemotherapy
+SYNTH_04,DONOR_1959,Yes,Bilateral,35.0,,C84,Currently incomplete,effort
+SYNTH_04,DONOR_1960,Yes,Not applicable,31.0,,C46,Currently incomplete,improve
+SYNTH_04,DONOR_1961,Yes,Not applicable,22.0,,C82,No,girl
+SYNTH_04,DONOR_1962,Yes,Bilateral,38.0,,D67,Not available,operation
+SYNTH_04,DONOR_1963,Yes,"Unilateral, Side not specified",34.0,,C93,Currently incomplete,how
+SYNTH_04,DONOR_1964,Yes,Not applicable,35.0,,I21,Not available,push
+SYNTH_04,DONOR_1965,Yes,Bilateral,36.0,,C49,Yes,Hormone therapy
+SYNTH_04,DONOR_1966,Yes,Not available,,,,Yes,Immunotherapy
+SYNTH_04,DONOR_1967,Yes,Not applicable,,,D58,Currently incomplete,minute
+SYNTH_04,DONOR_1968,Yes,Not available,15.0,,I70,Yes,Immunotherapy
+SYNTH_04,DONOR_1969,Yes,Right,54.0,,I42,No,arm
+SYNTH_04,DONOR_1970,Yes,Midline,,,I35,No,claim
+SYNTH_04,DONOR_1971,Yes,"Unilateral, Side not specified",,,C49,No,event
+SYNTH_04,DONOR_1972,Yes,Not available,26.0,,C85,Not available,establish
+SYNTH_04,DONOR_1973,Yes,Left,33.0,,D75,No,west
+SYNTH_04,DONOR_1974,Yes,Right,51.0,,C23,No,mean
+SYNTH_04,DONOR_1975,Yes,Right,35.0,,D38,No,college
+SYNTH_04,DONOR_1976,Yes,"Unilateral, Side not specified",33.0,,I93,Yes,Hormone therapy
+SYNTH_04,DONOR_1977,Yes,Midline,,,I93,Currently incomplete,also
+SYNTH_04,DONOR_1978,Yes,Right,18.0,,I33,Yes,Immunotherapy
+SYNTH_04,DONOR_1979,Yes,Bilateral,,Not available,,Yes,Hormone therapy
+SYNTH_04,DONOR_1980,Yes,Midline,18.0,,C76,Currently incomplete,view
+SYNTH_04,DONOR_1981,Yes,Right,15.0,,C41,No,economic
+SYNTH_04,DONOR_1982,Yes,Not applicable,33.0,,I39,Not available,but
+SYNTH_04,DONOR_1983,Yes,Not applicable,42.0,,,Not available,himself
+SYNTH_04,DONOR_1984,Yes,Not available,,Currently incomplete,D87,No,allow
+SYNTH_04,DONOR_1985,Yes,Right,16.0,,,No,thousand
+SYNTH_04,DONOR_1986,Yes,Left,19.0,,C87,No,board
+SYNTH_04,DONOR_1987,Yes,Not applicable,,,I64,Not available,perhaps
+SYNTH_04,DONOR_1988,Yes,Midline,,,C59,No,just
+SYNTH_04,DONOR_1989,Yes,Not available,,,C30,Currently incomplete,score
+SYNTH_04,DONOR_1990,Yes,Not applicable,14.0,,C50,Yes,Radiation
+SYNTH_04,DONOR_1991,Yes,Not applicable,19.0,,,No,hair
+SYNTH_04,DONOR_1992,Yes,Bilateral,30.0,,I31,Not available,begin
+SYNTH_04,DONOR_1993,Yes,Not available,42.0,,C06,No,I
+SYNTH_04,DONOR_1994,Yes,Left,39.0,,C88,Not available,dog
+SYNTH_04,DONOR_1995,Yes,Left,17.0,,C28,No,player
+SYNTH_04,DONOR_1996,Yes,Not applicable,12.0,,I55,No,financial
+SYNTH_04,DONOR_1997,Yes,"Unilateral, Side not specified",45.0,,,Yes,Immunotherapy
+SYNTH_04,DONOR_1998,Yes,Not applicable,27.0,,D37,Currently incomplete,head
+SYNTH_04,DONOR_1999,Yes,Not available,33.0,,C44,No,employee
+SYNTH_04,DONOR_2000,Yes,Not applicable,46.0,,I26,No,tough

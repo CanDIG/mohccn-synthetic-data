@@ -1,6 +1,6 @@
-program_id,submitter_donor_id,prior_malignancy,laterality_of_prior_malignancy,age_at_comorbidity_diagnosis,age_at_comorbidity_diagnosis_not_available,comorbidity_type_code,comorbidity_treatment_status,comorbidity_treatment
-SYNTH_01,DONOR_0004,Yes,Right,46,True,C35,Yes,Hormone therapy
-SYNTH_01,DONOR_0005,No,,44,False,I16,Not available,exist
-SYNTH_02,DONOR_0009,Yes,,31,False,I77,Not available,receive
-SYNTH_02,DONOR_0010,Not available,,21,False,I92,Yes,camera
-SYNTH_01,DONOR_ALL_0001,No,,20,False,F00,Yes,Treated with Donepezil (Aricept).
+program_id,submitter_donor_id,prior_malignancy,laterality_of_prior_malignancy,age_at_comorbidity_diagnosis,age_at_comorbidity_diagnosis_missing_reason,comorbidity_type_code,comorbidity_treatment_status,comorbidity_treatment
+SYNTH_01,DONOR_0004,Yes,Bilateral,34.0,,,Not available,occur
+SYNTH_01,DONOR_0005,Yes,Midline,,,D42,Yes,Radiation
+SYNTH_02,DONOR_0009,Yes,Not applicable,24.0,,C68,Currently incomplete,tough
+SYNTH_02,DONOR_0010,Yes,Not available,26.0,,I54,Yes,Radiation
+SYNTH_01,DONOR_ALL_0001,Yes,Left,12.0,,C18.6,Currently incomplete,Treated with surgery and chemotherapy (Oxaliplatin).
