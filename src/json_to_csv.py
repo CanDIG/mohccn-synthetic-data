@@ -23,6 +23,7 @@ def sort_key(file_name):
         'systemictherapy.json',
         'radiation.json',
         'surgery.json',
+        'radiopharmaceuticaltherapy.json',
         'followup.json',
         'biomarker.json',
         'comorbidity.json',
