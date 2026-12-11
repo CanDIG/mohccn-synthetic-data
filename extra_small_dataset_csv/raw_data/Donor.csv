@@ -1,13 +1,13 @@
-submitter_donor_id,program_id,gender,sex_at_birth,is_deceased,lost_to_followup_after_clinical_event_identifier,lost_to_followup_reason,date_alive_after_lost_to_followup,cause_of_death,date_of_birth,date_of_death,date_resolution
-DONOR_0001,SYNTH_01,Non-binary,Not available,Not available,,,,,"{'day_interval': -18975, 'month_interval': -624}",,day
-DONOR_0002,SYNTH_01,Woman,Male,Not available,,,,,"{'day_interval': -17104, 'month_interval': -562}",,day
-DONOR_0003,SYNTH_01,Non-binary,Other,Yes,,,,Died of cancer,"{'day_interval': -17029, 'month_interval': -560}","{'day_interval': 4600, 'month_interval': 151}",day
-DONOR_0004,SYNTH_01,Man,Male,Not available,,,,,"{'day_interval': -15239, 'month_interval': -501}",,day
-DONOR_0005,SYNTH_01,Other,,Yes,,,,Not available,"{'day_interval': -18874, 'month_interval': -621}","{'day_interval': 12834, 'month_interval': 421}",day
-DONOR_0006,SYNTH_02,,Female,Yes,,,,Not available,"{'day_interval': -18163, 'month_interval': -597}","{'day_interval': 11977, 'month_interval': 393}",day
-DONOR_0007,SYNTH_02,Woman,,Not available,,,,,,,day
-DONOR_0008,SYNTH_02,Non-binary,Female,Yes,,,,Died of cancer,"{'day_interval': -19265, 'month_interval': -633}","{'day_interval': 14391, 'month_interval': 472}",day
-DONOR_0009,SYNTH_02,Not available,Male,Not available,,,,,"{'day_interval': -18319, 'month_interval': -602}",,day
-DONOR_0010,SYNTH_02,Woman,Not available,Not available,,,,,"{'day_interval': -15438, 'month_interval': -508}",,day
-DONOR_NULL_0001,SYNTH_01,,,,,,,,,,day
-DONOR_ALL_0001,SYNTH_01,Man,Female,Yes,,,,Died of cancer,"{'day_interval': -18355, 'month_interval': -604}","{'day_interval': 4070, 'month_interval': 133}",day
+submitter_donor_id,program_id,gender,sex_at_birth,is_deceased,date_of_birth,date_of_birth_missing_reason,date_of_death,date_of_death_missing_reason,date_of_death_is_estimated,date_resolution,cause_of_death,lost_to_follow_up,lost_to_followup_reason
+DONOR_0001,SYNTH_01,Other,Currently incomplete,No,,Currently incomplete,,,,day,Not applicable,No,
+DONOR_0002,SYNTH_01,Not available,,Yes,"{'day_interval': -18174, 'month_interval': -598}",,"{'day_interval': 6817, 'month_interval': 223}",,Currently incomplete,day,Died of other reasons,,
+DONOR_0003,SYNTH_01,Other,Female,No,"{'day_interval': -13372, 'month_interval': -440}",,,,,day,Not applicable,Yes,Not available
+DONOR_0004,SYNTH_01,Prefer not to disclose,Male,Yes,"{'day_interval': -12964, 'month_interval': -426}",,"{'day_interval': 12462, 'month_interval': 409}",,Yes,day,Not available,,
+DONOR_0005,SYNTH_01,Not available,Female,Yes,,Not available,"{'day_interval': 12006, 'month_interval': 394}",,Yes,day,Not applicable,,
+DONOR_0006,SYNTH_02,Woman,Female,Yes,"{'day_interval': -18082, 'month_interval': -595}",,"{'day_interval': 15031, 'month_interval': 493}",,Currently incomplete,day,Not applicable,,
+DONOR_0007,SYNTH_02,Woman,Currently incomplete,Yes,"{'day_interval': -21144, 'month_interval': -695}",,"{'day_interval': 4935, 'month_interval': 162}",,No,day,Not applicable,,
+DONOR_0008,SYNTH_02,Other,Currently incomplete,Yes,"{'day_interval': -14566, 'month_interval': -479}",,"{'day_interval': 7304, 'month_interval': 239}",,No,day,Currently incomplete,,
+DONOR_0009,SYNTH_02,Not available,Male,Yes,"{'day_interval': -20615, 'month_interval': -678}",,"{'day_interval': 15045, 'month_interval': 494}",,Not available,day,Died of other reasons,,
+DONOR_0010,SYNTH_02,Non-binary,Female,Yes,,Currently incomplete,"{'day_interval': 12898, 'month_interval': 423}",,Not available,day,Died of other reasons,,
+DONOR_NULL_0001,SYNTH_01,,,,,,,Not applicable,,day,,,
+DONOR_ALL_0001,SYNTH_01,Non-binary,Other,Not available,"{'day_interval': -19993, 'month_interval': -657}",,,,,day,Not applicable,Yes,Discharged to palliative care
