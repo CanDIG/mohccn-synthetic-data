@@ -1,13 +1,13 @@
 program_id,submitter_donor_id,submitter_treatment_id,surgery_reference_database,surgery_reference_identifier,surgery_type,surgery_site,surgery_location,tumour_length,tumour_length_missing_reason,tumour_width,tumour_width_missing_reason,greatest_dimension_tumour,greatest_dimension_tumour_missing_reason,tumour_focality,residual_tumour_classification,margins_status,lymphovascular_invasion,perineural_invasion
-SYNTH_01,DONOR_0001,TREATMENT_0001,NCIt,C185240,Total gastrectomy,C51.8,Currently incomplete,10.0,,1.0,,8.0,,Unifocal,Not applicable,Margin(s) involved,Lymphatic and small vessel invasion only,Absent
-SYNTH_01,DONOR_0002,TREATMENT_0003,SNOMED,26294005,Radical prostatectomy,C53.1,Not available,10.0,,8.0,,9.0,,Multifocal,Not available,Currently incomplete,Not available,Not applicable
-SYNTH_01,DONOR_0003,TREATMENT_0005,SNOMED,,ftlxYQHTVeMx,C03.0,Currently incomplete,2.0,,9.0,,4.0,,Not available,,Currently incomplete,Present,Not applicable
-SYNTH_01,DONOR_0004,TREATMENT_0007,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C25.4,Currently incomplete,10.0,,3.0,,,Not available,Unifocal,Not available,Not applicable,Both lymphatic and small vessel and venous (large vessel) invasion,Cannot be assessed
-SYNTH_01,DONOR_0005,TREATMENT_0009,UMLS,C1304782,Total gastrectomy,C47.3,Not available,8.0,,2.0,,,Currently incomplete,Cannot be assessed,Not applicable,Margins clear,Both lymphatic and small vessel and venous (large vessel) invasion,Not available
-SYNTH_02,DONOR_0006,TREATMENT_0011,NCIt,C15281,Total Mastectomy,C56.9,Local recurrence,5.0,,2.0,,4.0,,Cannot be assessed,Not applicable,Not applicable,Lymphatic and small vessel invasion only,Not available
-SYNTH_02,DONOR_0007,TREATMENT_0013,UMLS,C0005558,Biopsy,C01.9,Currently incomplete,5.0,,2.0,,5.0,,Not available,RX,Not available,Not applicable,Not applicable
-SYNTH_02,DONOR_0008,TREATMENT_0015,UMLS,C0005558,Biopsy,C15.2,Not available,2.0,,5.0,,5.0,,Not applicable,Not available,Currently incomplete,Not available,Absent
-SYNTH_02,DONOR_0009,TREATMENT_0017,SNOMED,86273004,Biopsy,C77.8,Primary,2.0,,4.0,,1.0,,Not available,Not applicable,Margins clear,Not available,Present
-SYNTH_02,DONOR_0010,TREATMENT_0019,NCIt,C15281,Total Mastectomy,C48.8,Local recurrence,6.0,,8.0,,9.0,,Cannot be assessed,Not applicable,Margin(s) involved,Absent,Cannot be assessed
+SYNTH_01,DONOR_0001,TREATMENT_0001,NCIt,C15281,Total Mastectomy,C51.8,Currently incomplete,,Currently incomplete,2.0,,2.0,,Unifocal,Not applicable,Margin(s) involved,Lymphatic and small vessel invasion only,Absent
+SYNTH_01,DONOR_0002,TREATMENT_0003,NCIt,C185240,Total gastrectomy,C51.0,Metastatic,3.0,,10.0,,7.0,,Not available,,,Not applicable,Not applicable
+SYNTH_01,DONOR_0003,TREATMENT_0005,NCIt,C51779,Exploratory laparotomy,C06.2,Primary,4.0,,,Currently incomplete,1.0,,Not available,Not applicable,Margin(s) involved,Venous (large vessel) invasion only,Not applicable
+SYNTH_01,DONOR_0004,TREATMENT_0007,UMLS,C1304782,Total gastrectomy,C11.8,,9.0,,,Not available,6.0,,,R2,,Present,Not available
+SYNTH_01,DONOR_0005,TREATMENT_0009,NCIt,C51779,Exploratory laparotomy,C69.3,Metastatic,3.0,,4.0,,10.0,,Multifocal,RX,Not applicable,Not applicable,Not available
+SYNTH_02,DONOR_0006,TREATMENT_0011,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C54.2,Primary,10.0,,,Not available,,Not available,Unifocal,,Margin(s) involved,Present,Present
+SYNTH_02,DONOR_0007,TREATMENT_0013,CCI,,anCbMKcuMlnXULhOWlFrgrPfm,C15.8,Metastatic,10.0,,7.0,,2.0,,Cannot be assessed,R0,Margin(s) involved,Lymphatic and small vessel invasion only,Present
+SYNTH_02,DONOR_0008,TREATMENT_0015,NCIt,C51779,Exploratory laparotomy,C06.0,,5.0,,3.0,,10.0,,Not applicable,Not applicable,,Venous (large vessel) invasion only,Not applicable
+SYNTH_02,DONOR_0009,TREATMENT_0017,UMLS,C1304782,Total gastrectomy,C44.3,Primary,9.0,,8.0,,7.0,,Not available,Not applicable,Margins clear,Present,Not available
+SYNTH_02,DONOR_0010,TREATMENT_0019,NCIt,C15281,Total Mastectomy,C12.9,Metastatic,10.0,,10.0,,10.0,,Cannot be assessed,R0,Margins clear,Not available,Present
 SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0001,Currently incomplete,,Currently incomplete,Currently incomplete,,,,,,,,,,Not applicable,,
-SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0001,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C75.4,Currently incomplete,4.0,,2.0,,8.0,,Not applicable,R0,Margin(s) involved,Both lymphatic and small vessel and venous (large vessel) invasion,Not available
+SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0001,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C69.6,Currently incomplete,4.0,,4.0,,10.0,,Not applicable,Not applicable,Currently incomplete,Absent,Cannot be assessed

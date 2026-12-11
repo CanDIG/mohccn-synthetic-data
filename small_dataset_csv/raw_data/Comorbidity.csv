@@ -1,41 +1,41 @@
 program_id,submitter_donor_id,prior_malignancy,laterality_of_prior_malignancy,age_at_comorbidity_diagnosis,age_at_comorbidity_diagnosis_missing_reason,comorbidity_type_code,comorbidity_treatment_status,comorbidity_treatment
-SYNTH_01,DONOR_0011,Yes,Right,,,C30,Yes,Radiation
-SYNTH_01,DONOR_0012,Yes,Midline,,,D05,Currently incomplete,may
-SYNTH_01,DONOR_0013,Yes,Not applicable,11.0,,C25,Currently incomplete,under
-SYNTH_01,DONOR_0014,Yes,Left,23.0,,,Currently incomplete,order
-SYNTH_01,DONOR_0015,Yes,Bilateral,35.0,,I08,Yes,Radiation
-SYNTH_01,DONOR_0016,Yes,Bilateral,,,I83,Yes,Immunotherapy
-SYNTH_01,DONOR_0017,Yes,Left,21.0,,I27,Currently incomplete,do
-SYNTH_01,DONOR_0018,Yes,Bilateral,44.0,,,Yes,Hormone therapy
-SYNTH_01,DONOR_0019,Yes,Midline,,,C42,Not available,per
-SYNTH_01,DONOR_0020,Yes,Left,40.0,,I04,Currently incomplete,shake
-SYNTH_02,DONOR_0031,Yes,Not applicable,12.0,,I92,Yes,Radiation
-SYNTH_02,DONOR_0032,Yes,Left,,,I05,No,anyone
-SYNTH_02,DONOR_0033,Yes,Right,36.0,,C64,Yes,Immunotherapy
-SYNTH_02,DONOR_0034,Yes,Bilateral,,Not available,,Not available,require
-SYNTH_02,DONOR_0035,Yes,Not applicable,27.0,,D58,No,minute
-SYNTH_02,DONOR_0036,Yes,Not applicable,,,D74,Not available,central
-SYNTH_02,DONOR_0037,Yes,Not available,38.0,,C74,Currently incomplete,administration
-SYNTH_02,DONOR_0038,Yes,Midline,16.0,,C06,Not available,bad
-SYNTH_02,DONOR_0039,Yes,Not applicable,21.0,,I93,Not available,play
-SYNTH_02,DONOR_0040,Yes,Not available,,Currently incomplete,D40,No,rate
-SYNTH_03,DONOR_0051,Yes,Bilateral,15.0,,C03,Not available,particular
-SYNTH_03,DONOR_0052,Yes,Bilateral,43.0,,,Currently incomplete,reality
-SYNTH_03,DONOR_0053,Yes,Left,15.0,,I97,No,weight
-SYNTH_03,DONOR_0054,Yes,Not available,37.0,,D40,No,suffer
-SYNTH_03,DONOR_0055,Yes,Left,36.0,,I90,No,into
-SYNTH_03,DONOR_0056,Yes,Bilateral,28.0,,C03,No,support
-SYNTH_03,DONOR_0057,Yes,Bilateral,26.0,,I19,Yes,Hormone therapy
-SYNTH_03,DONOR_0058,Yes,"Unilateral, Side not specified",,,D71,Yes,Chemotherapy
-SYNTH_03,DONOR_0059,Yes,Bilateral,,Currently incomplete,,Currently incomplete,view
-SYNTH_03,DONOR_0060,Yes,"Unilateral, Side not specified",42.0,,,Not available,sign
-SYNTH_04,DONOR_0071,Yes,"Unilateral, Side not specified",,,,No,street
-SYNTH_04,DONOR_0072,Yes,Right,,Not available,I13,Yes,Hormone therapy
-SYNTH_04,DONOR_0073,Yes,Bilateral,42.0,,C55,Currently incomplete,base
-SYNTH_04,DONOR_0074,Yes,Bilateral,,Not available,D58,No,week
-SYNTH_04,DONOR_0075,Yes,Right,,Not available,,No,fish
-SYNTH_04,DONOR_0076,Yes,"Unilateral, Side not specified",26.0,,C31,Currently incomplete,student
-SYNTH_04,DONOR_0077,Yes,Right,28.0,,I23,No,home
-SYNTH_04,DONOR_0078,Yes,Midline,,Currently incomplete,I13,Yes,Immunotherapy
-SYNTH_04,DONOR_0079,Yes,Not applicable,,,D68,Currently incomplete,soon
-SYNTH_04,DONOR_0080,Yes,Right,54.0,,C66,Not available,entire
+SYNTH_01,DONOR_0011,Yes,Bilateral,35.0,,C07,No,also
+SYNTH_01,DONOR_0012,Yes,Left,39.0,,D07,Currently incomplete,section
+SYNTH_01,DONOR_0013,Yes,Midline,16.0,,D05,Yes,Chemotherapy
+SYNTH_01,DONOR_0014,Yes,Bilateral,,,D74,No,today
+SYNTH_01,DONOR_0015,Yes,"Unilateral, Side not specified",26.0,,D53,Not available,sound
+SYNTH_01,DONOR_0016,Yes,Midline,12.0,,C12,Not available,because
+SYNTH_01,DONOR_0017,Yes,"Unilateral, Side not specified",,Not available,I27,Yes,Hormone therapy
+SYNTH_01,DONOR_0018,Yes,,,,,Yes,stage
+SYNTH_01,DONOR_0019,Yes,Right,,,I57,Not available,watch
+SYNTH_01,DONOR_0020,Yes,Midline,23.0,,I40,Not available,add
+SYNTH_02,DONOR_0031,Yes,Left,43.0,,I92,Not available,cause
+SYNTH_02,DONOR_0032,Yes,Not applicable,,,I05,No,anyone
+SYNTH_02,DONOR_0033,Yes,"Unilateral, Side not specified",,Not available,C64,No,entire
+SYNTH_02,DONOR_0034,Yes,Not available,15.0,,D06,Currently incomplete,management
+SYNTH_02,DONOR_0035,No,,,,,No,situation
+SYNTH_02,DONOR_0036,Yes,Midline,,,D78,No,explain
+SYNTH_02,DONOR_0037,Yes,Bilateral,22.0,,C23,Currently incomplete,determine
+SYNTH_02,DONOR_0038,Yes,Bilateral,16.0,,C57,No,far
+SYNTH_02,DONOR_0039,Yes,"Unilateral, Side not specified",35.0,,I38,Yes,Hormone therapy
+SYNTH_02,DONOR_0040,Currently incomplete,,,,,Yes,education
+SYNTH_03,DONOR_0051,Yes,Bilateral,14.0,,I44,No,various
+SYNTH_03,DONOR_0052,Yes,Not available,26.0,,D85,No,attack
+SYNTH_03,DONOR_0053,Yes,"Unilateral, Side not specified",49.0,,D76,Yes,Hormone therapy
+SYNTH_03,DONOR_0054,Yes,Not applicable,,,I31,Currently incomplete,land
+SYNTH_03,DONOR_0055,Yes,Left,18.0,,C89,Yes,Radiation
+SYNTH_03,DONOR_0056,Yes,Midline,44.0,,C30,Currently incomplete,recently
+SYNTH_03,DONOR_0057,Yes,Right,45.0,,C14,Currently incomplete,today
+SYNTH_03,DONOR_0058,Yes,Bilateral,,,C06,Not available,morning
+SYNTH_03,DONOR_0059,,,,,,Yes,interesting
+SYNTH_03,DONOR_0060,Yes,Right,,,I21,Not available,machine
+SYNTH_04,DONOR_0071,Not available,,,,,Yes,again
+SYNTH_04,DONOR_0072,Yes,Not available,12.0,,I73,Not available,action
+SYNTH_04,DONOR_0073,Yes,Right,,,I13,Yes,Immunotherapy
+SYNTH_04,DONOR_0074,,,,,,Not available,bag
+SYNTH_04,DONOR_0075,Yes,Midline,15.0,,I91,Currently incomplete,young
+SYNTH_04,DONOR_0076,Yes,Right,37.0,,C09,No,law
+SYNTH_04,DONOR_0077,Not available,,,,,No,family
+SYNTH_04,DONOR_0078,Yes,Left,25.0,,I57,Not available,be
+SYNTH_04,DONOR_0079,Yes,Not available,29.0,,D85,Currently incomplete,close
+SYNTH_04,DONOR_0080,Yes,Midline,31.0,,D47,Currently incomplete,bank

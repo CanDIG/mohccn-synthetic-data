@@ -1,85 +1,85 @@
 program_id,submitter_donor_id,submitter_treatment_id,surgery_reference_database,surgery_reference_identifier,surgery_type,surgery_site,surgery_location,tumour_length,tumour_length_missing_reason,tumour_width,tumour_width_missing_reason,greatest_dimension_tumour,greatest_dimension_tumour_missing_reason,tumour_focality,residual_tumour_classification,margins_status,lymphovascular_invasion,perineural_invasion
-SYNTH_01,DONOR_0001,TREATMENT_0001,SNOMED,74770008,Exploratory laparotomy,C74.0,Local recurrence,1.0,,5.0,,4.0,,Unifocal,Not available,Currently incomplete,Not applicable,Not available
-SYNTH_01,DONOR_0002,TREATMENT_0003,NCIt,C15399,Radical prostatectomy,C34.9,Currently incomplete,1.0,,10.0,,5.0,,,R2,,Both lymphatic and small vessel and venous (large vessel) invasion,Not available
-SYNTH_01,DONOR_0003,TREATMENT_0005,SNOMED,74770008,Exploratory laparotomy,C44.0,Local recurrence,8.0,,1.0,,3.0,,Cannot be assessed,R1,Not applicable,Absent,Present
-SYNTH_01,DONOR_0004,TREATMENT_0007,SNOMED,,ldbsQxZVdbnhMMWBdwArWHkJyhrVdvQtrMnTOWEQTiyMtBPPWLGGTGkc,C71.8,Primary,9.0,,3.0,,5.0,,Not applicable,,,Present,Cannot be assessed
-SYNTH_01,DONOR_0005,TREATMENT_0009,UMLS,C0005558,Biopsy,C75.1,Metastatic,3.0,,10.0,,8.0,,Cannot be assessed,,Margin(s) involved,Venous (large vessel) invasion only,Cannot be assessed
-SYNTH_01,DONOR_0006,TREATMENT_0011,UMLS,C0194810,Radical prostatectomy,C41.9,Currently incomplete,8.0,,8.0,,9.0,,Unifocal,,Currently incomplete,Not applicable,Not applicable
-SYNTH_01,DONOR_0007,TREATMENT_0013,SNOMED,86273004,Biopsy,C32.9,Metastatic,10.0,,7.0,,7.0,,Unifocal,R1,Margin(s) involved,Not applicable,Absent
-SYNTH_01,DONOR_0008,TREATMENT_0015,CCI,,ENjWVRuctYqUzqqdVcjfJkyQvkSjZTcJpXgUMer,C25.3,Metastatic,,Currently incomplete,9.0,,6.0,,Cannot be assessed,R1,Margins clear,Lymphatic and small vessel invasion only,Absent
-SYNTH_01,DONOR_0009,TREATMENT_0017,NCIt,C51779,Exploratory laparotomy,C51.2,,7.0,,8.0,,8.0,,Not applicable,R1,Margin(s) involved,Absent,Present
-SYNTH_01,DONOR_0010,TREATMENT_0019,NCIt,C15281,Total Mastectomy,C38.4,Primary,6.0,,5.0,,5.0,,Multifocal,R0,Currently incomplete,Not applicable,Present
-SYNTH_01,DONOR_0011,TREATMENT_0021,NCIt,C15399,Radical prostatectomy,C57.4,,6.0,,3.0,,5.0,,,R0,Margins clear,Present,Not applicable
-SYNTH_01,DONOR_0012,TREATMENT_0023,NCIt,C15281,Total Mastectomy,C34.1,Primary,10.0,,4.0,,9.0,,Not available,,Not available,Absent,Not applicable
-SYNTH_01,DONOR_0013,TREATMENT_0025,UMLS,C0399839,Bypass Gastrojejunostomy,C53.0,Local recurrence,5.0,,,Currently incomplete,5.0,,Not available,Not available,Margins clear,Not applicable,Present
-SYNTH_01,DONOR_0014,TREATMENT_0027,SNOMED,26452005,Total gastrectomy,C21.1,Currently incomplete,7.0,,9.0,,2.0,,Not applicable,RX,Margin(s) involved,Present,Present
-SYNTH_01,DONOR_0015,TREATMENT_0029,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C75.4,Metastatic,3.0,,8.0,,9.0,,Not applicable,Not applicable,Currently incomplete,Lymphatic and small vessel invasion only,Not available
-SYNTH_01,DONOR_0016,TREATMENT_0031,UMLS,C0194810,Radical prostatectomy,C11.3,Not available,,Currently incomplete,6.0,,,Not available,Not applicable,R2,Not available,Present,Present
-SYNTH_01,DONOR_0017,TREATMENT_0033,SNOMED,74770008,Exploratory laparotomy,C41.9,,9.0,,4.0,,9.0,,Cannot be assessed,R1,Not applicable,Not applicable,Not applicable
-SYNTH_01,DONOR_0018,TREATMENT_0035,UMLS,C0005558,Biopsy,C77.2,Local recurrence,7.0,,3.0,,4.0,,,Not applicable,Not applicable,Not available,Not available
-SYNTH_01,DONOR_0019,TREATMENT_0037,SNOMED,74770008,Exploratory laparotomy,C17.3,Currently incomplete,9.0,,4.0,,3.0,,Multifocal,R2,Not applicable,Both lymphatic and small vessel and venous (large vessel) invasion,Not applicable
-SYNTH_01,DONOR_0020,TREATMENT_0039,UMLS,C1304782,Total gastrectomy,C25.7,Not available,2.0,,7.0,,4.0,,,R0,Not applicable,Both lymphatic and small vessel and venous (large vessel) invasion,Not applicable
-SYNTH_02,DONOR_0021,TREATMENT_0041,NCIt,C15281,Total Mastectomy,C24.9,Primary,7.0,,2.0,,1.0,,Multifocal,R2,Currently incomplete,Venous (large vessel) invasion only,Present
-SYNTH_02,DONOR_0022,TREATMENT_0043,NCIt,C15399,Radical prostatectomy,C50.1,Metastatic,4.0,,9.0,,5.0,,Unifocal,,Not applicable,Present,Not applicable
-SYNTH_02,DONOR_0023,TREATMENT_0045,NCIt,C185240,Total gastrectomy,C13.9,Local recurrence,7.0,,7.0,,9.0,,Cannot be assessed,R1,Margins clear,Not applicable,Absent
-SYNTH_02,DONOR_0024,TREATMENT_0047,SNOMED,26294005,Radical prostatectomy,C03.0,Metastatic,4.0,,,Currently incomplete,6.0,,Multifocal,,,Lymphatic and small vessel invasion only,Not applicable
-SYNTH_02,DONOR_0025,TREATMENT_0049,CCI,,QUGZTYBWdXewvJeYZRIvgSOKMMAdoWcOSGaPvPbwcTNApiPIJQQJgsnPO,C17.1,Metastatic,5.0,,4.0,,3.0,,,Not applicable,,Both lymphatic and small vessel and venous (large vessel) invasion,Not available
-SYNTH_02,DONOR_0026,TREATMENT_0051,NCIt,C185240,Total gastrectomy,C40.8,Currently incomplete,7.0,,7.0,,6.0,,,RX,Currently incomplete,Venous (large vessel) invasion only,Absent
-SYNTH_02,DONOR_0027,TREATMENT_0053,NCIt,C185240,Total gastrectomy,C71.1,,6.0,,4.0,,2.0,,Unifocal,Not applicable,Not applicable,Not applicable,Not applicable
-SYNTH_02,DONOR_0028,TREATMENT_0055,SNOMED,49245001,Bypass Gastrojejunostomy,C76.2,,1.0,,1.0,,8.0,,Cannot be assessed,R0,Not available,Not applicable,Present
-SYNTH_02,DONOR_0029,TREATMENT_0057,SNOMED,26294005,Radical prostatectomy,C44.3,,8.0,,2.0,,5.0,,Cannot be assessed,,Margins clear,Absent,Not available
-SYNTH_02,DONOR_0030,TREATMENT_0059,UMLS,C0194810,Radical prostatectomy,C44.1,,,Currently incomplete,5.0,,3.0,,Multifocal,RX,,Not applicable,Not applicable
-SYNTH_02,DONOR_0031,TREATMENT_0061,UMLS,C0085704,Exploratory laparotomy,C06.8,,5.0,,4.0,,1.0,,Not available,R2,Margin(s) involved,Both lymphatic and small vessel and venous (large vessel) invasion,Not applicable
-SYNTH_02,DONOR_0032,TREATMENT_0063,UMLS,C0085704,Exploratory laparotomy,C66.9,Local recurrence,,Currently incomplete,2.0,,1.0,,Not applicable,R0,Not applicable,Present,Not applicable
-SYNTH_02,DONOR_0033,TREATMENT_0065,NCIt,C15281,Total Mastectomy,C02.1,Primary,8.0,,2.0,,9.0,,Unifocal,Not applicable,Currently incomplete,Venous (large vessel) invasion only,Cannot be assessed
-SYNTH_02,DONOR_0034,TREATMENT_0067,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C76.1,Currently incomplete,1.0,,6.0,,8.0,,Cannot be assessed,Not applicable,Not applicable,Both lymphatic and small vessel and venous (large vessel) invasion,Not available
-SYNTH_02,DONOR_0035,TREATMENT_0069,UMLS,C0194810,Radical prostatectomy,C74.1,Currently incomplete,3.0,,9.0,,2.0,,Cannot be assessed,,Currently incomplete,Not available,Not available
-SYNTH_02,DONOR_0036,TREATMENT_0071,NCIt,C51779,Exploratory laparotomy,C76.4,Not available,4.0,,8.0,,8.0,,Not applicable,R1,Currently incomplete,Absent,Absent
-SYNTH_02,DONOR_0037,TREATMENT_0073,CCI,,qoeqqiMqufTaKiSIRmZzSxHneOdIGpvUjHDMKmrTUyoeNmlJO,C10.8,Primary,2.0,,5.0,,2.0,,Not available,R0,Not applicable,Present,Absent
-SYNTH_02,DONOR_0038,TREATMENT_0075,UMLS,C1304782,Total gastrectomy,C72.3,Metastatic,7.0,,,Not available,5.0,,,Not applicable,Margin(s) involved,Not applicable,Cannot be assessed
-SYNTH_02,DONOR_0039,TREATMENT_0077,NCIt,C51779,Exploratory laparotomy,C15.3,Not available,7.0,,6.0,,5.0,,Cannot be assessed,R1,Margin(s) involved,Not applicable,Not available
-SYNTH_02,DONOR_0040,TREATMENT_0079,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C42.2,Metastatic,8.0,,2.0,,6.0,,Cannot be assessed,Not applicable,Currently incomplete,Lymphatic and small vessel invasion only,Absent
-SYNTH_03,DONOR_0041,TREATMENT_0081,NCIt,C51779,Exploratory laparotomy,C17.3,Currently incomplete,1.0,,10.0,,3.0,,Not applicable,Not applicable,Margins clear,Both lymphatic and small vessel and venous (large vessel) invasion,Not available
-SYNTH_03,DONOR_0042,TREATMENT_0083,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C69.1,Currently incomplete,1.0,,2.0,,5.0,,Not applicable,R0,Margins clear,Venous (large vessel) invasion only,Present
-SYNTH_03,DONOR_0043,TREATMENT_0085,UMLS,,NPLJjfrkfnMIrFPmONRollpLswIZsFuEkXbmPRKwIzgToIiByMjFa,C00.1,Metastatic,5.0,,3.0,,10.0,,Not applicable,R2,Margin(s) involved,Venous (large vessel) invasion only,Not applicable
-SYNTH_03,DONOR_0044,TREATMENT_0087,UMLS,C1304782,Total gastrectomy,C06.9,Not available,9.0,,7.0,,,Not available,,Not applicable,Currently incomplete,Not applicable,Absent
-SYNTH_03,DONOR_0045,TREATMENT_0089,NCIt,C51779,Exploratory laparotomy,C49.8,Primary,6.0,,6.0,,1.0,,Cannot be assessed,RX,,Not applicable,Present
-SYNTH_03,DONOR_0046,TREATMENT_0091,SNOMED,49245001,Bypass Gastrojejunostomy,C71.6,,9.0,,9.0,,9.0,,Not available,Not applicable,Not available,Not applicable,Not applicable
-SYNTH_03,DONOR_0047,TREATMENT_0093,SNOMED,49245001,Bypass Gastrojejunostomy,C17.8,Currently incomplete,4.0,,6.0,,9.0,,Unifocal,R0,,Venous (large vessel) invasion only,Not applicable
-SYNTH_03,DONOR_0048,TREATMENT_0095,UMLS,,lcVfewsFnjtFYFw,C47.0,Metastatic,3.0,,9.0,,8.0,,Unifocal,RX,Margins clear,Not available,Not available
-SYNTH_03,DONOR_0049,TREATMENT_0097,UMLS,,DWhndyJdEoChFPtArgaNHjUFHUmJxg,C49.8,Currently incomplete,3.0,,8.0,,10.0,,Not applicable,R0,,Lymphatic and small vessel invasion only,Not applicable
-SYNTH_03,DONOR_0050,TREATMENT_0099,CCI,,CaeuZWeeblpEAVpvVKJggCmLIFfMFGXuQKrnYKlEbBczZeSW,C25.4,Currently incomplete,3.0,,9.0,,1.0,,Cannot be assessed,Not available,Currently incomplete,Absent,Not available
-SYNTH_03,DONOR_0051,TREATMENT_0101,UMLS,C0085704,Exploratory laparotomy,C25.2,Not available,3.0,,7.0,,4.0,,Unifocal,Not applicable,Not available,Not available,Not applicable
-SYNTH_03,DONOR_0052,TREATMENT_0103,SNOMED,86273004,Biopsy,C68.1,Currently incomplete,6.0,,5.0,,9.0,,Cannot be assessed,Not available,,Present,Not applicable
-SYNTH_03,DONOR_0053,TREATMENT_0105,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C25.2,Currently incomplete,10.0,,3.0,,8.0,,Cannot be assessed,,Margins clear,Not applicable,Present
-SYNTH_03,DONOR_0054,TREATMENT_0107,NCIt,C15281,Total Mastectomy,C02.8,Metastatic,2.0,,6.0,,,Currently incomplete,Cannot be assessed,,Currently incomplete,Absent,Not available
-SYNTH_03,DONOR_0055,TREATMENT_0109,UMLS,C0194810,Radical prostatectomy,C14.2,Currently incomplete,1.0,,,Currently incomplete,7.0,,,R2,Margin(s) involved,Not applicable,Not available
-SYNTH_03,DONOR_0056,TREATMENT_0111,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C25.7,Metastatic,10.0,,3.0,,6.0,,Not applicable,RX,Currently incomplete,Venous (large vessel) invasion only,Not applicable
-SYNTH_03,DONOR_0057,TREATMENT_0113,NCIt,,IjtXrcWhETMhKxPqmnXXkvCXHhNRRQpqgotmbeAgJonx,C67.1,Metastatic,4.0,,,Currently incomplete,9.0,,Unifocal,,Currently incomplete,Absent,Present
-SYNTH_03,DONOR_0058,TREATMENT_0115,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C52.9,Local recurrence,1.0,,10.0,,8.0,,,RX,Margins clear,Present,Cannot be assessed
-SYNTH_03,DONOR_0059,TREATMENT_0117,NCIt,C51779,Exploratory laparotomy,C11.8,Primary,8.0,,3.0,,8.0,,Unifocal,Not applicable,Margin(s) involved,Absent,Not applicable
-SYNTH_03,DONOR_0060,TREATMENT_0119,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C05.9,Not available,5.0,,10.0,,6.0,,Cannot be assessed,RX,Currently incomplete,Not applicable,Not applicable
-SYNTH_04,DONOR_0061,TREATMENT_0121,UMLS,C0399839,Bypass Gastrojejunostomy,C75.8,Local recurrence,6.0,,,Not available,8.0,,Multifocal,R1,Margins clear,Absent,Cannot be assessed
-SYNTH_04,DONOR_0062,TREATMENT_0123,UMLS,C0005558,Biopsy,C38.2,Currently incomplete,3.0,,1.0,,1.0,,Unifocal,Not applicable,Margin(s) involved,Venous (large vessel) invasion only,Not available
-SYNTH_04,DONOR_0063,TREATMENT_0125,NCIt,C15281,Total Mastectomy,C42.0,Not available,9.0,,10.0,,3.0,,Not available,,Margins clear,Both lymphatic and small vessel and venous (large vessel) invasion,Not applicable
-SYNTH_04,DONOR_0064,TREATMENT_0127,UMLS,C0194810,Radical prostatectomy,C54.8,Metastatic,6.0,,1.0,,3.0,,Multifocal,Not applicable,Currently incomplete,Not applicable,Absent
-SYNTH_04,DONOR_0065,TREATMENT_0129,NCIt,C15399,Radical prostatectomy,C44.5,,6.0,,7.0,,10.0,,Cannot be assessed,Not available,Margins clear,Venous (large vessel) invasion only,Not applicable
-SYNTH_04,DONOR_0066,TREATMENT_0131,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C10.3,Primary,5.0,,10.0,,7.0,,Not applicable,RX,Margin(s) involved,Venous (large vessel) invasion only,Not applicable
-SYNTH_04,DONOR_0067,TREATMENT_0133,NCIt,C185240,Total gastrectomy,C70.0,,7.0,,6.0,,8.0,,Cannot be assessed,Not applicable,Margins clear,Both lymphatic and small vessel and venous (large vessel) invasion,Not available
-SYNTH_04,DONOR_0068,TREATMENT_0135,SNOMED,26452005,Total gastrectomy,C49.5,,4.0,,4.0,,2.0,,Unifocal,RX,Margin(s) involved,Not applicable,Not available
-SYNTH_04,DONOR_0069,TREATMENT_0137,UMLS,C0005558,Biopsy,C49.4,Not available,1.0,,,Currently incomplete,2.0,,,R1,,Both lymphatic and small vessel and venous (large vessel) invasion,Absent
-SYNTH_04,DONOR_0070,TREATMENT_0139,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C76.7,Metastatic,8.0,,7.0,,4.0,,,R1,Margins clear,Venous (large vessel) invasion only,Not applicable
-SYNTH_04,DONOR_0071,TREATMENT_0141,SNOMED,49245001,Bypass Gastrojejunostomy,C69.1,Currently incomplete,,Currently incomplete,7.0,,1.0,,Not applicable,Not applicable,Margins clear,Not available,Not applicable
-SYNTH_04,DONOR_0072,TREATMENT_0143,SNOMED,26294005,Radical prostatectomy,C05.8,Currently incomplete,4.0,,8.0,,4.0,,Multifocal,R2,Not applicable,Present,Absent
-SYNTH_04,DONOR_0073,TREATMENT_0145,NCIt,C51758,Bypass Gastrojejunostomy,C70.0,,3.0,,2.0,,8.0,,Not applicable,,Currently incomplete,Not applicable,Absent
-SYNTH_04,DONOR_0074,TREATMENT_0147,NCIt,C51779,Exploratory laparotomy,C14.0,Currently incomplete,10.0,,3.0,,4.0,,Multifocal,,Currently incomplete,Both lymphatic and small vessel and venous (large vessel) invasion,Not available
-SYNTH_04,DONOR_0075,TREATMENT_0149,SNOMED,86273004,Biopsy,C10.8,Primary,6.0,,10.0,,,Not available,,R2,Margins clear,Lymphatic and small vessel invasion only,Not applicable
-SYNTH_04,DONOR_0076,TREATMENT_0151,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C18.7,,1.0,,,Currently incomplete,1.0,,,R0,Margins clear,Absent,Not available
-SYNTH_04,DONOR_0077,TREATMENT_0153,UMLS,C0085704,Exploratory laparotomy,,Not available,3.0,,4.0,,10.0,,Unifocal,,Not applicable,Not applicable,Cannot be assessed
-SYNTH_04,DONOR_0078,TREATMENT_0155,SNOMED,74770008,Exploratory laparotomy,C44.6,Not available,2.0,,2.0,,8.0,,Unifocal,,Currently incomplete,Lymphatic and small vessel invasion only,Present
-SYNTH_04,DONOR_0079,TREATMENT_0157,UMLS,C0194810,Radical prostatectomy,C41.9,Metastatic,9.0,,3.0,,9.0,,Unifocal,R1,Not applicable,Present,Present
-SYNTH_04,DONOR_0080,TREATMENT_0159,NCIt,C51779,Exploratory laparotomy,C00.5,Not available,7.0,,,Not available,9.0,,Multifocal,R1,Not applicable,Present,Not available
+SYNTH_01,DONOR_0001,TREATMENT_0001,NCIt,C15189,Biopsy,C71.0,Metastatic,4.0,,8.0,,5.0,,Not available,R1,Not applicable,Not applicable,Present
+SYNTH_01,DONOR_0002,TREATMENT_0003,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C72.4,Currently incomplete,4.0,,9.0,,,Currently incomplete,Cannot be assessed,Not applicable,Currently incomplete,Not applicable,Present
+SYNTH_01,DONOR_0003,TREATMENT_0005,UMLS,C0005558,Biopsy,C05.9,Not available,3.0,,6.0,,6.0,,Unifocal,Not applicable,Margin(s) involved,Present,Cannot be assessed
+SYNTH_01,DONOR_0004,TREATMENT_0007,NCIt,C51758,Bypass Gastrojejunostomy,C44.4,,6.0,,7.0,,5.0,,Cannot be assessed,R2,Margins clear,Not applicable,Not available
+SYNTH_01,DONOR_0005,TREATMENT_0009,SNOMED,26294005,Radical prostatectomy,C44.3,Metastatic,7.0,,1.0,,6.0,,Not applicable,R0,Margins clear,Not applicable,Absent
+SYNTH_01,DONOR_0006,TREATMENT_0011,NCIt,C15399,Radical prostatectomy,C74.9,Local recurrence,7.0,,1.0,,9.0,,,,Margin(s) involved,Venous (large vessel) invasion only,Absent
+SYNTH_01,DONOR_0007,TREATMENT_0013,UMLS,C0399839,Bypass Gastrojejunostomy,C72.0,Primary,9.0,,1.0,,2.0,,Unifocal,,,Not available,Cannot be assessed
+SYNTH_01,DONOR_0008,TREATMENT_0015,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C77.1,Not available,6.0,,3.0,,10.0,,Cannot be assessed,Not applicable,Margins clear,Not available,Not available
+SYNTH_01,DONOR_0009,TREATMENT_0017,UMLS,C0194810,Radical prostatectomy,C41.1,Not available,7.0,,7.0,,1.0,,,R1,,Absent,Absent
+SYNTH_01,DONOR_0010,TREATMENT_0019,NCIt,C51758,Bypass Gastrojejunostomy,C72.1,Local recurrence,6.0,,8.0,,8.0,,Cannot be assessed,Not applicable,Margins clear,Both lymphatic and small vessel and venous (large vessel) invasion,Not applicable
+SYNTH_01,DONOR_0011,TREATMENT_0021,SNOMED,26294005,Radical prostatectomy,C00.6,Not available,9.0,,1.0,,9.0,,Not available,Not applicable,Not available,Not available,Not applicable
+SYNTH_01,DONOR_0012,TREATMENT_0023,NCIt,C185240,Total gastrectomy,C04.8,,10.0,,3.0,,10.0,,Cannot be assessed,,Margin(s) involved,Not applicable,Not applicable
+SYNTH_01,DONOR_0013,TREATMENT_0025,CCI,,iiylcbDVkZvJRyypc,C15.9,Currently incomplete,4.0,,8.0,,7.0,,Not applicable,R2,Margins clear,Both lymphatic and small vessel and venous (large vessel) invasion,Not applicable
+SYNTH_01,DONOR_0014,TREATMENT_0027,NCIt,C185240,Total gastrectomy,C15.8,Currently incomplete,,Currently incomplete,,Currently incomplete,8.0,,Multifocal,R0,Margins clear,Not available,Not applicable
+SYNTH_01,DONOR_0015,TREATMENT_0029,UMLS,C0085704,Exploratory laparotomy,C25.7,Local recurrence,3.0,,6.0,,6.0,,Not applicable,Not applicable,Margin(s) involved,Not available,Cannot be assessed
+SYNTH_01,DONOR_0016,TREATMENT_0031,UMLS,C0085704,Exploratory laparotomy,C49.6,,10.0,,9.0,,8.0,,Cannot be assessed,Not available,Margins clear,Not applicable,Absent
+SYNTH_01,DONOR_0017,TREATMENT_0033,UMLS,C0085704,Exploratory laparotomy,C41.9,,6.0,,7.0,,10.0,,Cannot be assessed,R1,Not applicable,Not applicable,Not applicable
+SYNTH_01,DONOR_0018,TREATMENT_0035,SNOMED,74770008,Exploratory laparotomy,C77.2,Local recurrence,1.0,,8.0,,8.0,,,Not applicable,Not applicable,Not available,Not available
+SYNTH_01,DONOR_0019,TREATMENT_0037,SNOMED,86273004,Biopsy,C62.9,Local recurrence,8.0,,8.0,,1.0,,Not available,R0,Not available,Not applicable,Not applicable
+SYNTH_01,DONOR_0020,TREATMENT_0039,UMLS,,AclVjnFDYWu,C17.1,,1.0,,7.0,,6.0,,Cannot be assessed,RX,,Not applicable,Not applicable
+SYNTH_02,DONOR_0021,TREATMENT_0041,SNOMED,,TPnsnJvfAcqWEqNznbZCIFpcwNIgwCJCgOnUvGgqPTBWtchcArUbMBt,C18.0,Not available,3.0,,1.0,,3.0,,Unifocal,,Currently incomplete,Not applicable,Cannot be assessed
+SYNTH_02,DONOR_0022,TREATMENT_0043,NCIt,C51779,Exploratory laparotomy,C72.0,Not available,4.0,,4.0,,4.0,,Multifocal,R2,,Absent,Not applicable
+SYNTH_02,DONOR_0023,TREATMENT_0045,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C00.0,Primary,3.0,,1.0,,,Not available,Not applicable,R2,Margin(s) involved,Venous (large vessel) invasion only,Present
+SYNTH_02,DONOR_0024,TREATMENT_0047,UMLS,C1304782,Total gastrectomy,C10.8,,6.0,,6.0,,2.0,,Not applicable,R2,Not applicable,Not applicable,Not available
+SYNTH_02,DONOR_0025,TREATMENT_0049,UMLS,C0194810,Radical prostatectomy,C24.9,Local recurrence,10.0,,10.0,,4.0,,,R0,Not available,Venous (large vessel) invasion only,Absent
+SYNTH_02,DONOR_0026,TREATMENT_0051,UMLS,C0085704,Exploratory laparotomy,C10.1,,,Currently incomplete,2.0,,,Currently incomplete,Not applicable,Not applicable,,Absent,Cannot be assessed
+SYNTH_02,DONOR_0027,TREATMENT_0053,SNOMED,74770008,Exploratory laparotomy,C00.2,Not available,1.0,,8.0,,4.0,,Multifocal,Not applicable,Margins clear,Not available,Not available
+SYNTH_02,DONOR_0028,TREATMENT_0055,UMLS,,aznYsBRusRYkdZKYcCfADXncGWWsRRTiUKUSkwgtdAUztXvYYnkXnYhdHJeB,C76.2,,2.0,,2.0,,8.0,,Cannot be assessed,R0,Not available,Not applicable,Present
+SYNTH_02,DONOR_0029,TREATMENT_0057,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C40.1,Local recurrence,5.0,,5.0,,,Not available,,Not applicable,Currently incomplete,Not applicable,Absent
+SYNTH_02,DONOR_0030,TREATMENT_0059,SNOMED,,lfWvsqGUERsMJIvprvnTEtrlKt,C50.8,Metastatic,4.0,,1.0,,8.0,,,RX,Margins clear,Both lymphatic and small vessel and venous (large vessel) invasion,Cannot be assessed
+SYNTH_02,DONOR_0031,TREATMENT_0061,SNOMED,86273004,Biopsy,C03.9,Metastatic,6.0,,6.0,,4.0,,Not applicable,Not applicable,,Absent,Not available
+SYNTH_02,DONOR_0032,TREATMENT_0063,NCIt,,XmKwPnrYUsq,C66.9,Local recurrence,6.0,,2.0,,8.0,,Not applicable,R0,Not applicable,Present,Not applicable
+SYNTH_02,DONOR_0033,TREATMENT_0065,SNOMED,,YgeqLbKWgHpLefcyuUSJZcXyaGlmmDBcgTlVRaIufcMEQjWbJmdEXLYvE,C02.1,Primary,10.0,,10.0,,10.0,,Unifocal,Not applicable,Currently incomplete,Venous (large vessel) invasion only,Cannot be assessed
+SYNTH_02,DONOR_0034,TREATMENT_0067,NCIt,C15281,Total Mastectomy,C19.9,Currently incomplete,6.0,,8.0,,9.0,,Unifocal,R1,Not available,Both lymphatic and small vessel and venous (large vessel) invasion,Not applicable
+SYNTH_02,DONOR_0035,TREATMENT_0069,SNOMED,26452005,Total gastrectomy,C50.9,Metastatic,2.0,,2.0,,9.0,,Cannot be assessed,R2,Currently incomplete,Present,Not available
+SYNTH_02,DONOR_0036,TREATMENT_0071,UMLS,C1304782,Total gastrectomy,C80.9,Local recurrence,,Currently incomplete,1.0,,2.0,,Not applicable,,Margin(s) involved,Lymphatic and small vessel invasion only,Not applicable
+SYNTH_02,DONOR_0037,TREATMENT_0073,SNOMED,49245001,Bypass Gastrojejunostomy,C38.3,Metastatic,1.0,,5.0,,3.0,,Cannot be assessed,Not available,Margin(s) involved,Venous (large vessel) invasion only,Cannot be assessed
+SYNTH_02,DONOR_0038,TREATMENT_0075,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C76.5,Local recurrence,10.0,,5.0,,5.0,,Not applicable,R0,Not available,Lymphatic and small vessel invasion only,Not applicable
+SYNTH_02,DONOR_0039,TREATMENT_0077,SNOMED,26452005,Total gastrectomy,C11.3,Local recurrence,3.0,,7.0,,,Not available,Cannot be assessed,Not applicable,Margin(s) involved,Not applicable,Present
+SYNTH_02,DONOR_0040,TREATMENT_0079,CCI,,TPUDqhNGLKOsDOJXSFcoyNyCCGWXcPFfzZXnqryBmZXudXWluiNchD,C50.2,Primary,9.0,,9.0,,8.0,,Multifocal,,Not available,Absent,Cannot be assessed
+SYNTH_03,DONOR_0041,TREATMENT_0081,UMLS,C0085704,Exploratory laparotomy,C02.1,Metastatic,6.0,,8.0,,,Currently incomplete,Unifocal,R2,Margin(s) involved,Absent,Not applicable
+SYNTH_03,DONOR_0042,TREATMENT_0083,NCIt,C15281,Total Mastectomy,C44.5,Currently incomplete,7.0,,7.0,,6.0,,Not applicable,RX,,Both lymphatic and small vessel and venous (large vessel) invasion,Absent
+SYNTH_03,DONOR_0043,TREATMENT_0085,SNOMED,26452005,Total gastrectomy,C50.0,Metastatic,1.0,,,Currently incomplete,1.0,,Not available,Not applicable,Margin(s) involved,Absent,Not applicable
+SYNTH_03,DONOR_0044,TREATMENT_0087,UMLS,C0399839,Bypass Gastrojejunostomy,C71.3,Local recurrence,,Currently incomplete,3.0,,1.0,,Cannot be assessed,Not applicable,Currently incomplete,Not applicable,Not applicable
+SYNTH_03,DONOR_0045,TREATMENT_0089,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C15.5,Metastatic,7.0,,6.0,,9.0,,Multifocal,R1,Not available,Venous (large vessel) invasion only,Present
+SYNTH_03,DONOR_0046,TREATMENT_0091,NCIt,C15399,Radical prostatectomy,C38.0,Not available,,Currently incomplete,7.0,,5.0,,Not applicable,RX,Not applicable,Not applicable,Not applicable
+SYNTH_03,DONOR_0047,TREATMENT_0093,UMLS,C0005558,Biopsy,C04.1,Not available,1.0,,5.0,,5.0,,Cannot be assessed,,Currently incomplete,Venous (large vessel) invasion only,Cannot be assessed
+SYNTH_03,DONOR_0048,TREATMENT_0095,UMLS,C0005558,Biopsy,C15.2,Local recurrence,3.0,,8.0,,1.0,,Multifocal,Not applicable,Margins clear,Not applicable,Not applicable
+SYNTH_03,DONOR_0049,TREATMENT_0097,UMLS,C0005558,Biopsy,C10.3,Currently incomplete,5.0,,6.0,,7.0,,Not applicable,R0,Margin(s) involved,Not available,Cannot be assessed
+SYNTH_03,DONOR_0050,TREATMENT_0099,SNOMED,,YFHDynEALqrKGWtYTfDizURuXjOlcTtbSdypRtteiyzNybbZLEIwgbWvjR,C77.9,Currently incomplete,10.0,,2.0,,7.0,,Not available,Not applicable,Not available,Absent,Not applicable
+SYNTH_03,DONOR_0051,TREATMENT_0101,UMLS,C1304782,Total gastrectomy,C60.9,Currently incomplete,7.0,,1.0,,1.0,,Not applicable,R1,Not available,Not available,Cannot be assessed
+SYNTH_03,DONOR_0052,TREATMENT_0103,UMLS,C0399839,Bypass Gastrojejunostomy,C38.1,Local recurrence,9.0,,3.0,,1.0,,,R0,Margin(s) involved,Not available,Absent
+SYNTH_03,DONOR_0053,TREATMENT_0105,UMLS,C0399839,Bypass Gastrojejunostomy,C72.8,Primary,1.0,,3.0,,4.0,,Cannot be assessed,Not applicable,,Lymphatic and small vessel invasion only,Not available
+SYNTH_03,DONOR_0054,TREATMENT_0107,NCIt,C15189,Biopsy,C39.9,,9.0,,4.0,,,Currently incomplete,Multifocal,Not available,Margins clear,Not applicable,Cannot be assessed
+SYNTH_03,DONOR_0055,TREATMENT_0109,SNOMED,26294005,Radical prostatectomy,C76.1,Metastatic,1.0,,8.0,,3.0,,,,Not applicable,Lymphatic and small vessel invasion only,Cannot be assessed
+SYNTH_03,DONOR_0056,TREATMENT_0111,NCIt,C185240,Total gastrectomy,C57.8,Not available,8.0,,2.0,,1.0,,Cannot be assessed,R2,Not applicable,Both lymphatic and small vessel and venous (large vessel) invasion,Present
+SYNTH_03,DONOR_0057,TREATMENT_0113,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C17.0,Metastatic,2.0,,2.0,,10.0,,Not available,R0,Not applicable,Absent,Not applicable
+SYNTH_03,DONOR_0058,TREATMENT_0115,NCIt,C15189,Biopsy,C39.8,Primary,1.0,,2.0,,2.0,,Unifocal,,Currently incomplete,Absent,Not applicable
+SYNTH_03,DONOR_0059,TREATMENT_0117,UMLS,C0005558,Biopsy,C22.1,Local recurrence,2.0,,9.0,,,Not available,Not applicable,RX,Not available,Present,Cannot be assessed
+SYNTH_03,DONOR_0060,TREATMENT_0119,SNOMED,74770008,Exploratory laparotomy,C60.0,Local recurrence,3.0,,4.0,,8.0,,Multifocal,Not applicable,Margin(s) involved,Absent,Present
+SYNTH_04,DONOR_0061,TREATMENT_0121,Currently incomplete,,yInlkGLuSGnzrFcbJMvGWohbKYj,C13.2,Primary,4.0,,5.0,,7.0,,Unifocal,Not available,,Venous (large vessel) invasion only,Not applicable
+SYNTH_04,DONOR_0062,TREATMENT_0123,UMLS,C0005558,Biopsy,C53.1,Metastatic,7.0,,1.0,,7.0,,Cannot be assessed,RX,Currently incomplete,Not available,Present
+SYNTH_04,DONOR_0063,TREATMENT_0125,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C17.1,Not available,,Currently incomplete,5.0,,2.0,,Not available,R0,Not applicable,Lymphatic and small vessel invasion only,Not applicable
+SYNTH_04,DONOR_0064,TREATMENT_0127,NCIt,C15281,Total Mastectomy,C13.0,Local recurrence,5.0,,4.0,,,Currently incomplete,Cannot be assessed,R1,Margin(s) involved,Not available,Not applicable
+SYNTH_04,DONOR_0065,TREATMENT_0129,UMLS,C0005558,Biopsy,C15.5,Currently incomplete,4.0,,1.0,,,Not available,Cannot be assessed,R2,Not available,Venous (large vessel) invasion only,Cannot be assessed
+SYNTH_04,DONOR_0066,TREATMENT_0131,NCIt,C185240,Total gastrectomy,C10.8,Metastatic,8.0,,6.0,,8.0,,Cannot be assessed,,Currently incomplete,Not applicable,Cannot be assessed
+SYNTH_04,DONOR_0067,TREATMENT_0133,UMLS,,wueLeWmwLGvMEzgt,C04.8,,5.0,,8.0,,6.0,,Multifocal,R0,Not available,Absent,Not applicable
+SYNTH_04,DONOR_0068,TREATMENT_0135,UMLS,,qTdYAalDLrcwDREQ,C00.8,Local recurrence,,Not available,,Currently incomplete,2.0,,Unifocal,Not available,Currently incomplete,Not applicable,Present
+SYNTH_04,DONOR_0069,TREATMENT_0137,UMLS,C0085704,Exploratory laparotomy,C50.4,Local recurrence,2.0,,1.0,,10.0,,,RX,Currently incomplete,Both lymphatic and small vessel and venous (large vessel) invasion,Cannot be assessed
+SYNTH_04,DONOR_0070,TREATMENT_0139,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C49.9,Not available,8.0,,1.0,,,Currently incomplete,Multifocal,Not applicable,Margin(s) involved,Not available,Not available
+SYNTH_04,DONOR_0071,TREATMENT_0141,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C62.0,Metastatic,9.0,,,Not available,10.0,,Multifocal,Not available,Currently incomplete,Present,Not available
+SYNTH_04,DONOR_0072,TREATMENT_0143,CCI,,LCGtXwkjvTmlZMdYRdmssjtmLNcasOHDHwJSKprhnVDJntHGIqnVCyeeLXwLrK,C50.0,Primary,2.0,,2.0,,8.0,,Not applicable,,Not applicable,Not available,Not available
+SYNTH_04,DONOR_0073,TREATMENT_0145,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C05.8,Currently incomplete,3.0,,3.0,,9.0,,Multifocal,R2,Not applicable,Present,Absent
+SYNTH_04,DONOR_0074,TREATMENT_0147,SNOMED,49245001,Bypass Gastrojejunostomy,C54.0,Currently incomplete,8.0,,,Currently incomplete,7.0,,,,Not applicable,Venous (large vessel) invasion only,Not applicable
+SYNTH_04,DONOR_0075,TREATMENT_0149,UMLS,C0005558,Biopsy,C31.0,Not available,9.0,,9.0,,,Currently incomplete,Not available,Not applicable,Currently incomplete,Not applicable,Not available
+SYNTH_04,DONOR_0076,TREATMENT_0151,SNOMED,49245001,Bypass Gastrojejunostomy,C67.9,Local recurrence,1.0,,9.0,,8.0,,Unifocal,Not applicable,Not applicable,Lymphatic and small vessel invasion only,Not available
+SYNTH_04,DONOR_0077,TREATMENT_0153,UMLS,C0085704,Exploratory laparotomy,C09.9,Primary,,Not available,9.0,,,Currently incomplete,Not applicable,Not applicable,Not available,Not available,Cannot be assessed
+SYNTH_04,DONOR_0078,TREATMENT_0155,NCIt,C15281,Total Mastectomy,C50.1,,3.0,,6.0,,5.0,,Multifocal,R1,,Absent,Present
+SYNTH_04,DONOR_0079,TREATMENT_0157,SNOMED,49245001,Bypass Gastrojejunostomy,C05.9,Metastatic,6.0,,10.0,,,Currently incomplete,Not applicable,Not available,Not available,Present,Not applicable
+SYNTH_04,DONOR_0080,TREATMENT_0159,SNOMED,66398006,Mastectomy with excision of regional lymph nodes,C08.0,Not available,8.0,,2.0,,9.0,,Not applicable,R2,Margin(s) involved,Present,Not available
 SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0001,Currently incomplete,,Currently incomplete,Currently incomplete,,,,,,,,,,Not applicable,,
 SYNTH_01,DONOR_NULL_0002,TREATMENT_NULL_0003,Currently incomplete,,Currently incomplete,Currently incomplete,,,,,,,,,,Not applicable,,
-SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0001,UMLS,C0005558,Biopsy,C50.6,Metastatic,8.0,,2.0,,10.0,,Cannot be assessed,Not applicable,Margin(s) involved,Lymphatic and small vessel invasion only,Absent
-SYNTH_01,DONOR_ALL_0002,TREATMENT_ALL_0003,SNOMED,86273004,Biopsy,C39.8,Currently incomplete,10.0,,9.0,,4.0,,Unifocal,R2,Currently incomplete,Not applicable,Absent
+SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0001,UMLS,C0005558,Biopsy,C76.0,Primary,5.0,,10.0,,6.0,,Unifocal,R2,Margin(s) involved,Absent,Absent
+SYNTH_01,DONOR_ALL_0002,TREATMENT_ALL_0003,UMLS,C0399839,Bypass Gastrojejunostomy,C69.4,Primary,6.0,,10.0,,8.0,,Not applicable,R2,Not applicable,Lymphatic and small vessel invasion only,Cannot be assessed

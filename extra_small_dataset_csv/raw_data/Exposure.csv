@@ -1,6 +1,6 @@
 program_id,submitter_donor_id,tobacco_smoking_status,tobacco_type,pack_years_smoked,pack_years_smoked_missing_reason
-SYNTH_01,DONOR_0003,Current reformed smoker for > 15 years,Not available|Roll-ups|Cigar,67.0,
-SYNTH_01,DONOR_0004,"Current reformed smoker, duration not specified",Roll-ups|Pipe,,Not available
-SYNTH_02,DONOR_0008,Current reformed smoker for > 15 years,Cigarettes,51.0,
+SYNTH_01,DONOR_0003,Current reformed smoker for > 15 years,Not available|Cigarettes|Snuff,59.3983574032304,
+SYNTH_01,DONOR_0004,,,,
+SYNTH_02,DONOR_0008,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
 SYNTH_02,DONOR_0009,Not available,,,
-SYNTH_01,DONOR_ALL_0001,"Current reformed smoker, duration not specified",Roll-ups|Electronic cigarettes,,Currently incomplete
+SYNTH_01,DONOR_ALL_0001,Not applicable,,,Not available
