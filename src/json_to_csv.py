@@ -47,7 +47,7 @@ def convert_to_csv(size, input_path):
     file_list = filter(lambda x: ".json" in x, file_list)
     file_list = sorted(file_list, key=sort_key)
     for filename in file_list:
-        if filename.endswith('.json') and not filename.startswith("Program"):
+        if filename.endswith('.json'):
             print(filename)
             json_file_path = os.path.join(synthetic_data_folder, filename)
             with open(json_file_path, 'r') as f:
