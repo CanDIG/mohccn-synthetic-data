@@ -1,505 +1,505 @@
 program_id,submitter_donor_id,submitter_specimen_id,submitter_primary_diagnosis_id,submitter_treatment_id,submitter_follow_up_id,test_date,test_date_missing_reason,psa_level,psa_level_missing_reason,ca125,ca125_missing_reason,cea,cea_missing_reason,ca19_9,ca19_9_missing_reason,er_status,er_percent_positive,er_percent_positive_missing_reason,pr_status,pr_percent_positive,pr_percent_positive_missing_reason,her2_ihc_status,her2_ish_status,hpv_ihc_status,hpv_pcr_status,hpv_strain
-SYNTH_01,DONOR_0001,,,,,"{'day_interval': 11543, 'month_interval': 379}",,85.17,,99.46,,50.43,,93.78,,Positive,51.19,,Negative,,,Equivocal,,Not applicable,Negative,HPV35|HPV45|HPV39
-SYNTH_01,DONOR_0002,SPECIMEN_0002,,,,"{'day_interval': 25258, 'month_interval': 829}",,70.07,,74.77,,56.21,,44.84,,Negative,,,Not available,56.54,,Equivocal,Negative,Positive,Negative,HPV59|HPV39|HPV45
-SYNTH_01,DONOR_0003,,DIAG_0003,,,"{'day_interval': 28744, 'month_interval': 944}",,58.25,,75.29,,37.67,,32.9,,Not applicable,,,Cannot be determined,,,Equivocal,Cannot be determined,Negative,Cannot be determined,HPV68|HPV52|HPV35
-SYNTH_01,DONOR_0004,,,TREATMENT_0007,,"{'day_interval': 8569, 'month_interval': 281}",,69.41,,29.33,,35.66,,14.46,,,40.68,,Not applicable,,,,,Positive,Not available,
-SYNTH_01,DONOR_0005,,,,FOLLOW_UP_0005,"{'day_interval': 11203, 'month_interval': 368}",,84.14,,51.6,,63.48,,45.93,,Cannot be determined,,,Negative,,,Negative,Cannot be determined,Not applicable,Negative,
-SYNTH_01,DONOR_0006,,,,,"{'day_interval': -5583, 'month_interval': -184}",,13.31,,91.16,,53.86,,57.16,,Cannot be determined,,,,65.37,,Cannot be determined,Negative,Not applicable,Positive,HPV18|HPV66|HPV45
-SYNTH_01,DONOR_0007,SPECIMEN_0007,,,,"{'day_interval': 18727, 'month_interval': 615}",,,Currently incomplete,,Currently incomplete,11.24,,72.37,,,9.22,,Negative,,,,,Negative,Negative,HPV58|HPV31|HPV73
-SYNTH_01,DONOR_0008,,DIAG_0008,,,"{'day_interval': -12776, 'month_interval': -420}",,69.76,,62.27,,76.43,,33.34,,Not available,15.53,,Not available,61.14,,,,Positive,Not available,HPV33|HPV58|HPV51
-SYNTH_01,DONOR_0009,,,TREATMENT_0017,,"{'day_interval': -7287, 'month_interval': -240}",,81.95,,5.04,,84.74,,29.06,,Not applicable,,,Cannot be determined,,,Cannot be determined,Negative,Cannot be determined,Cannot be determined,HPV51|HPV73|HPV45
-SYNTH_01,DONOR_0010,,,,FOLLOW_UP_0010,"{'day_interval': -4348, 'month_interval': -143}",,84.31,,50.74,,51.22,,95.31,,Positive,39.5,,Not available,64.48,,,Not applicable,Negative,Cannot be determined,HPV39|HPV58|HPV52
-SYNTH_01,DONOR_0011,,,,,"{'day_interval': 27101, 'month_interval': 890}",,53.63,,31.05,,45.01,,76.59,,Positive,26.22,,Positive,68.18,,Positive,Negative,Negative,Not available,HPV58|HPV35|HPV51
-SYNTH_01,DONOR_0012,SPECIMEN_0012,,,,"{'day_interval': 5038, 'month_interval': 165}",,99.95,,15.76,,38.64,,57.31,,Not applicable,,,Positive,32.75,,Not applicable,Equivocal,Positive,Not available,
-SYNTH_01,DONOR_0013,,DIAG_0013,,,"{'day_interval': 24090, 'month_interval': 791}",,47.98,,15.86,,88.9,,40.11,,Positive,63.61,,Positive,0.27,,Cannot be determined,Cannot be determined,Not applicable,Cannot be determined,HPV33|HPV73|HPV45
-SYNTH_01,DONOR_0014,,,TREATMENT_0027,,"{'day_interval': -9127, 'month_interval': -300}",,83.02,,33.68,,,Currently incomplete,54.86,,Positive,82.02,,Negative,,,Not applicable,Equivocal,Cannot be determined,Positive,
-SYNTH_01,DONOR_0015,,,,FOLLOW_UP_0015,"{'day_interval': -1854, 'month_interval': -61}",,72.09,,13.07,,,Not available,43.27,,Positive,49.91,,,86.38,,,,Positive,Negative,HPV33|HPV56|HPV18
-SYNTH_01,DONOR_0016,,,,,"{'day_interval': 8656, 'month_interval': 284}",,23.79,,53.37,,13.26,,16.22,,Not available,15.69,,Negative,,,,Cannot be determined,Cannot be determined,Positive,HPV58|HPV52|HPV66
-SYNTH_01,DONOR_0017,SPECIMEN_0017,,,,"{'day_interval': 299, 'month_interval': 9}",,99.53,,4.16,,,Not available,30.74,,Negative,,,Positive,93.97,,Cannot be determined,Equivocal,Not available,Cannot be determined,HPV73|HPV18|HPV16
-SYNTH_01,DONOR_0018,,DIAG_0018,,,"{'day_interval': 22962, 'month_interval': 754}",,7.6,,68.07,,41.42,,56.6,,Cannot be determined,,,Not available,64.46,,,,Negative,Positive,HPV45|HPV58|HPV59
-SYNTH_01,DONOR_0019,,,TREATMENT_0037,,"{'day_interval': 22524, 'month_interval': 740}",,98.51,,75.46,,67.26,,31.32,,Not available,36.02,,Positive,4.9,,,Not available,Cannot be determined,Cannot be determined,HPV59|HPV33|HPV52
-SYNTH_01,DONOR_0020,,,,FOLLOW_UP_0020,"{'day_interval': 398, 'month_interval': 13}",,63.32,,42.06,,33.39,,43.72,,Negative,,,Negative,,,,Cannot be determined,Negative,Not available,HPV16|HPV52|HPV39
-SYNTH_01,DONOR_0021,,,,,"{'day_interval': 14502, 'month_interval': 476}",,52.36,,36.85,,14.26,,75.78,,Not available,16.98,,Positive,94.18,,Cannot be determined,Positive,Positive,Positive,HPV39|HPV68|HPV33
-SYNTH_01,DONOR_0022,SPECIMEN_0022,,,,"{'day_interval': 12641, 'month_interval': 415}",,14.2,,44.49,,26.59,,94.69,,Cannot be determined,,,,73.13,,Positive,Not applicable,Cannot be determined,Not applicable,HPV68|HPV51|HPV33
-SYNTH_01,DONOR_0023,,DIAG_0023,,,"{'day_interval': -1131, 'month_interval': -38}",,22.31,,97.47,,94.32,,70.45,,Positive,7.15,,Cannot be determined,,,Cannot be determined,Not applicable,Cannot be determined,Positive,HPV39|HPV35|HPV58
-SYNTH_01,DONOR_0024,,,TREATMENT_0047,,,Not available,72.5,,,Not available,4.4,,26.95,,Negative,,,,98.18,,,Cannot be determined,Not applicable,Not applicable,HPV39|HPV68|HPV18
-SYNTH_01,DONOR_0025,,,,FOLLOW_UP_0025,,Not available,45.44,,26.23,,,Not available,62.73,,Not applicable,,,Positive,76.26,,Negative,Not available,Not available,Not available,HPV58|HPV18|HPV56
-SYNTH_01,DONOR_0026,,,,,"{'day_interval': 27451, 'month_interval': 901}",,11.13,,70.43,,88.79,,86.96,,Not applicable,,,Cannot be determined,,,Negative,Equivocal,Not applicable,Positive,HPV45|HPV16|HPV39
-SYNTH_01,DONOR_0027,SPECIMEN_0027,,,,"{'day_interval': 16264, 'month_interval': 534}",,57.09,,60.49,,77.28,,19.9,,Cannot be determined,,,Not available,67.12,,Negative,Not applicable,Not available,Cannot be determined,HPV66|HPV59|HPV45
-SYNTH_01,DONOR_0028,,DIAG_0028,,,"{'day_interval': 14326, 'month_interval': 470}",,60.86,,73.68,,74.89,,80.14,,Not available,44.46,,,64.01,,Not available,,Negative,Negative,
-SYNTH_01,DONOR_0029,,,TREATMENT_0057,,"{'day_interval': -8735, 'month_interval': -287}",,85.92,,12.74,,26.18,,50.44,,Not available,90.98,,Cannot be determined,,,Negative,Not available,Positive,Negative,HPV39|HPV56|HPV73
-SYNTH_01,DONOR_0030,,,,FOLLOW_UP_0030,,Currently incomplete,,Not available,73.48,,45.3,,2.82,,,67.89,,Cannot be determined,,,Positive,Equivocal,Not applicable,Not available,HPV56|HPV18|HPV31
-SYNTH_01,DONOR_0031,,,,,"{'day_interval': -3224, 'month_interval': -106}",,12.39,,92.88,,80.41,,76.99,,Cannot be determined,,,,92.55,,,Not applicable,Cannot be determined,Positive,HPV33|HPV35|HPV73
-SYNTH_01,DONOR_0032,SPECIMEN_0032,,,,"{'day_interval': -7236, 'month_interval': -238}",,55.89,,96.96,,99.34,,70.41,,Negative,,,Negative,,,Positive,Not available,Negative,Negative,HPV52|HPV31|HPV45
-SYNTH_01,DONOR_0033,,DIAG_0033,,,"{'day_interval': 29763, 'month_interval': 977}",,23.72,,3.15,,,Not available,,Not available,Positive,32.92,,Cannot be determined,,,,,Not available,Negative,HPV18|HPV31|HPV45
-SYNTH_01,DONOR_0034,,,TREATMENT_0067,,"{'day_interval': 1278, 'month_interval': 41}",,41.13,,53.86,,,Currently incomplete,56.35,,,99.03,,Positive,98.76,,,Cannot be determined,Negative,Not available,HPV39|HPV52|HPV66
-SYNTH_01,DONOR_0035,,,,FOLLOW_UP_0035,"{'day_interval': 1638, 'month_interval': 53}",,50.7,,95.85,,79.26,,49.05,,Cannot be determined,,,Negative,,,Positive,Not available,Negative,Cannot be determined,HPV31|HPV52|HPV68
-SYNTH_01,DONOR_0036,,,,,"{'day_interval': -12150, 'month_interval': -400}",,96.53,,69.98,,94.94,,21.05,,Negative,,,,3.47,,Not applicable,Not available,Not available,Cannot be determined,HPV73|HPV58|HPV35
-SYNTH_01,DONOR_0037,SPECIMEN_0037,,,,"{'day_interval': 8055, 'month_interval': 264}",,48.18,,60.44,,15.2,,64.67,,Not applicable,,,Negative,,,Not applicable,Not applicable,Positive,Cannot be determined,HPV33|HPV18|HPV59
-SYNTH_01,DONOR_0038,,DIAG_0038,,,"{'day_interval': 28133, 'month_interval': 924}",,84.57,,99.73,,59.5,,77.41,,Cannot be determined,,,Negative,,,,Equivocal,Positive,Not applicable,HPV58|HPV51|HPV18
-SYNTH_01,DONOR_0039,,,TREATMENT_0077,,"{'day_interval': 8041, 'month_interval': 264}",,52.14,,73.68,,83.34,,34.89,,,79.34,,Not available,64.08,,Positive,Positive,Negative,Not applicable,HPV35|HPV33|HPV52
-SYNTH_01,DONOR_0040,,,,FOLLOW_UP_0040,"{'day_interval': -13781, 'month_interval': -453}",,,Not available,79.4,,13.92,,6.8,,Cannot be determined,,,Not applicable,,,Equivocal,Cannot be determined,Not available,Positive,HPV33|HPV66|HPV45
-SYNTH_01,DONOR_0041,,,,,"{'day_interval': -6730, 'month_interval': -222}",,94.19,,79.85,,36.97,,49.04,,Negative,,,Not available,76.07,,Equivocal,,Negative,Cannot be determined,HPV68|HPV52|HPV35
-SYNTH_01,DONOR_0042,SPECIMEN_0042,,,,"{'day_interval': 18569, 'month_interval': 610}",,22.93,,98.06,,62.5,,7.9,,Positive,97.43,,Not available,49.56,,,,Negative,Not applicable,
-SYNTH_01,DONOR_0043,,DIAG_0043,,,"{'day_interval': 13785, 'month_interval': 452}",,86.39,,45.41,,91.75,,,Not available,Negative,,,Positive,32.11,,,Negative,Not available,Cannot be determined,HPV52|HPV31|HPV56
-SYNTH_01,DONOR_0044,,,TREATMENT_0087,,"{'day_interval': -10120, 'month_interval': -333}",,,Currently incomplete,18.82,,91.78,,18.13,,,69.1,,Cannot be determined,,,Not applicable,Not applicable,Negative,Not available,HPV35|HPV56|HPV59
-SYNTH_01,DONOR_0045,,,,FOLLOW_UP_0045,"{'day_interval': -19652, 'month_interval': -646}",,78.35,,5.96,,39.59,,31.26,,Positive,93.49,,,5.62,,,Not applicable,Not available,Positive,HPV16|HPV68|HPV56
-SYNTH_01,DONOR_0046,,,,,"{'day_interval': -18331, 'month_interval': -603}",,22.67,,19.23,,13.77,,32.43,,Negative,,,Not available,36.25,,Negative,Equivocal,Negative,Negative,
-SYNTH_01,DONOR_0047,SPECIMEN_0047,,,,"{'day_interval': -17021, 'month_interval': -560}",,82.56,,49.57,,23.94,,76.91,,,95.48,,Not available,73.26,,Negative,Cannot be determined,Positive,Not available,HPV52|HPV39|HPV56
-SYNTH_01,DONOR_0048,,DIAG_0048,,,"{'day_interval': 3320, 'month_interval': 109}",,30.48,,45.15,,,Not available,61.56,,Positive,85.53,,Not applicable,,,Cannot be determined,Negative,Positive,Cannot be determined,HPV66|HPV58|HPV68
-SYNTH_01,DONOR_0049,,,TREATMENT_0097,,"{'day_interval': -3979, 'month_interval': -131}",,72.74,,81.48,,35.6,,48.61,,Positive,46.35,,Not available,48.26,,Negative,,Not applicable,Not applicable,HPV31|HPV39|HPV58
-SYNTH_01,DONOR_0050,,,,FOLLOW_UP_0050,"{'day_interval': -12532, 'month_interval': -412}",,62.97,,72.45,,30.0,,86.88,,,50.7,,,81.28,,Not available,,Not available,Cannot be determined,HPV18|HPV33|HPV51
-SYNTH_01,DONOR_0051,,,,,"{'day_interval': 21673, 'month_interval': 712}",,86.85,,98.67,,71.74,,32.95,,Not available,39.4,,Negative,,,Negative,Not applicable,Not applicable,Not available,
-SYNTH_01,DONOR_0052,SPECIMEN_0052,,,,"{'day_interval': 7564, 'month_interval': 248}",,46.77,,44.56,,86.52,,81.06,,Not available,19.65,,,66.26,,,Equivocal,Negative,Cannot be determined,HPV35|HPV68|HPV18
-SYNTH_01,DONOR_0053,,DIAG_0053,,,"{'day_interval': -6261, 'month_interval': -206}",,8.74,,31.13,,,Not available,59.9,,Not available,97.53,,Not available,33.27,,Equivocal,Not applicable,Cannot be determined,Cannot be determined,HPV33|HPV16|HPV35
-SYNTH_01,DONOR_0054,,,TREATMENT_0107,,"{'day_interval': -2146, 'month_interval': -71}",,,Not available,87.41,,26.16,,43.05,,Not available,51.84,,Not available,1.9,,,,Not available,Cannot be determined,HPV52|HPV66|HPV35
-SYNTH_01,DONOR_0055,,,,FOLLOW_UP_0055,"{'day_interval': -5687, 'month_interval': -187}",,96.71,,0.83,,59.69,,42.89,,Positive,69.3,,Cannot be determined,,,Negative,Positive,Negative,Not applicable,HPV18|HPV66|HPV16
-SYNTH_01,DONOR_0056,,,,,"{'day_interval': 11366, 'month_interval': 373}",,92.83,,16.04,,0.25,,52.13,,Not available,69.02,,,38.78,,Equivocal,Not available,Not available,Not applicable,HPV58|HPV66|HPV52
-SYNTH_01,DONOR_0057,SPECIMEN_0057,,,,"{'day_interval': 16262, 'month_interval': 534}",,64.16,,41.73,,50.21,,78.53,,Negative,,,Not available,63.01,,Not applicable,Cannot be determined,Not applicable,Negative,HPV45|HPV39|HPV52
-SYNTH_01,DONOR_0058,,DIAG_0058,,,"{'day_interval': 1770, 'month_interval': 58}",,80.42,,,Currently incomplete,26.74,,34.02,,Positive,25.83,,Positive,82.11,,Negative,Negative,Positive,Cannot be determined,HPV33|HPV16|HPV18
-SYNTH_01,DONOR_0059,,,TREATMENT_0117,,"{'day_interval': -4987, 'month_interval': -164}",,24.26,,77.88,,76.71,,70.44,,Not available,18.6,,Cannot be determined,,,Positive,,Cannot be determined,Negative,HPV73|HPV58|HPV18
-SYNTH_01,DONOR_0060,,,,FOLLOW_UP_0060,"{'day_interval': 31611, 'month_interval': 1038}",,37.54,,14.05,,0.74,,76.02,,Negative,,,,89.66,,Positive,Cannot be determined,Not applicable,Positive,HPV59|HPV39|HPV35
-SYNTH_01,DONOR_0061,,,,,"{'day_interval': 2229, 'month_interval': 73}",,,Currently incomplete,94.45,,4.82,,89.71,,Cannot be determined,,,Not available,25.83,,,Not available,Negative,Cannot be determined,HPV31|HPV59|HPV58
-SYNTH_01,DONOR_0062,SPECIMEN_0062,,,,"{'day_interval': -18798, 'month_interval': -618}",,84.28,,97.66,,13.76,,8.94,,Cannot be determined,,,,86.86,,Not applicable,Equivocal,Not available,Negative,HPV33|HPV16|HPV35
-SYNTH_01,DONOR_0063,,DIAG_0063,,,"{'day_interval': -5979, 'month_interval': -197}",,89.91,,57.37,,11.92,,3.46,,Not available,44.98,,Not available,69.47,,Cannot be determined,,Positive,Negative,
-SYNTH_01,DONOR_0064,,,TREATMENT_0127,,"{'day_interval': -11662, 'month_interval': -384}",,68.3,,57.47,,85.92,,42.93,,,23.69,,,78.5,,,Negative,Cannot be determined,Cannot be determined,HPV59|HPV73|HPV31
-SYNTH_01,DONOR_0065,,,,FOLLOW_UP_0065,"{'day_interval': -7666, 'month_interval': -252}",,34.94,,0.85,,9.54,,77.13,,Not available,63.38,,Not applicable,,,Equivocal,Cannot be determined,Cannot be determined,Negative,HPV73|HPV52|HPV39
-SYNTH_01,DONOR_0066,,,,,"{'day_interval': 22646, 'month_interval': 744}",,38.81,,57.82,,71.15,,61.83,,Positive,30.06,,Negative,,,Equivocal,Not applicable,Not available,Negative,HPV59|HPV73|HPV51
-SYNTH_01,DONOR_0067,SPECIMEN_0067,,,,,Currently incomplete,,Currently incomplete,53.67,,,Not available,70.0,,Negative,,,Not applicable,,,,Not applicable,Positive,Not available,HPV18|HPV73|HPV68
-SYNTH_01,DONOR_0068,,DIAG_0068,,,"{'day_interval': 32497, 'month_interval': 1067}",,26.98,,67.71,,86.32,,83.13,,,15.35,,Cannot be determined,,,Negative,Cannot be determined,Not applicable,Not available,HPV52|HPV73|HPV31
-SYNTH_01,DONOR_0069,,,TREATMENT_0137,,"{'day_interval': 21888, 'month_interval': 719}",,40.6,,98.07,,49.77,,1.24,,Not applicable,,,Cannot be determined,,,Equivocal,Positive,Negative,Cannot be determined,HPV56|HPV52|HPV66
-SYNTH_01,DONOR_0070,,,,FOLLOW_UP_0070,"{'day_interval': 25879, 'month_interval': 850}",,30.38,,82.43,,34.68,,6.61,,Negative,,,Negative,,,Not applicable,,Positive,Negative,HPV45|HPV59|HPV51
-SYNTH_01,DONOR_0071,,,,,"{'day_interval': -11302, 'month_interval': -372}",,30.3,,40.75,,76.51,,51.89,,,80.81,,,2.9,,Equivocal,Not available,Not applicable,Negative,HPV66|HPV73|HPV68
-SYNTH_01,DONOR_0072,SPECIMEN_0072,,,,"{'day_interval': 27921, 'month_interval': 917}",,35.22,,34.84,,64.29,,37.98,,Negative,,,Not applicable,,,,Equivocal,Positive,Negative,HPV66|HPV68|HPV16
-SYNTH_01,DONOR_0073,,DIAG_0073,,,"{'day_interval': 31670, 'month_interval': 1040}",,81.48,,56.48,,11.86,,26.2,,Positive,53.79,,Not available,5.55,,Not available,,Cannot be determined,Not applicable,HPV59|HPV39|HPV73
-SYNTH_01,DONOR_0074,,,TREATMENT_0147,,"{'day_interval': -5621, 'month_interval': -185}",,,Currently incomplete,21.82,,52.94,,49.14,,,83.2,,Not applicable,,,Equivocal,Negative,Positive,Cannot be determined,HPV68|HPV59|HPV18
-SYNTH_01,DONOR_0075,,,,FOLLOW_UP_0075,"{'day_interval': 8788, 'month_interval': 288}",,14.05,,71.17,,18.42,,91.53,,Positive,38.62,,Positive,11.61,,Positive,Not applicable,Negative,Negative,HPV56|HPV51|HPV66
-SYNTH_01,DONOR_0076,,,,,"{'day_interval': 30943, 'month_interval': 1016}",,,Not available,20.55,,22.11,,21.55,,Negative,,,,12.61,,Not available,Equivocal,Negative,Not applicable,
-SYNTH_01,DONOR_0077,SPECIMEN_0077,,,,"{'day_interval': -7543, 'month_interval': -248}",,64.3,,0.94,,85.2,,27.54,,,47.33,,Positive,92.06,,Not applicable,Cannot be determined,Cannot be determined,Negative,HPV73|HPV45|HPV35
-SYNTH_01,DONOR_0078,,DIAG_0078,,,"{'day_interval': 23052, 'month_interval': 757}",,,Currently incomplete,3.03,,98.05,,59.83,,Not applicable,,,Not available,12.88,,Equivocal,Positive,Not applicable,Cannot be determined,HPV45|HPV56|HPV58
-SYNTH_01,DONOR_0079,,,TREATMENT_0157,,"{'day_interval': -8416, 'month_interval': -277}",,8.13,,36.13,,96.8,,51.69,,,30.88,,Not applicable,,,Not available,Not available,Not available,Negative,HPV31|HPV16|HPV45
-SYNTH_01,DONOR_0080,,,,FOLLOW_UP_0080,"{'day_interval': 46, 'month_interval': 1}",,97.76,,85.49,,98.67,,19.58,,Negative,,,Positive,77.7,,Negative,Cannot be determined,Negative,Not available,HPV39|HPV66|HPV18
-SYNTH_01,DONOR_0081,,,,,"{'day_interval': 17680, 'month_interval': 580}",,80.88,,84.41,,72.44,,,Currently incomplete,Not available,46.22,,Not applicable,,,Cannot be determined,Not applicable,Positive,Negative,
-SYNTH_01,DONOR_0082,SPECIMEN_0082,,,,"{'day_interval': 23785, 'month_interval': 781}",,9.04,,32.18,,78.65,,89.9,,Cannot be determined,,,Negative,,,Not available,,Positive,Positive,HPV16|HPV45|HPV18
-SYNTH_01,DONOR_0083,,DIAG_0083,,,"{'day_interval': -10541, 'month_interval': -347}",,46.5,,40.82,,45.0,,63.19,,Not applicable,,,Not available,50.24,,Not applicable,Equivocal,Positive,Positive,HPV45|HPV31|HPV18
-SYNTH_01,DONOR_0084,,,TREATMENT_0167,,"{'day_interval': 14808, 'month_interval': 486}",,77.92,,92.76,,,Currently incomplete,23.0,,Positive,22.29,,,51.54,,Negative,Cannot be determined,Cannot be determined,Cannot be determined,HPV51|HPV16|HPV59
-SYNTH_01,DONOR_0085,,,,FOLLOW_UP_0085,"{'day_interval': 15103, 'month_interval': 496}",,66.22,,67.06,,89.23,,28.1,,,73.61,,Negative,,,Not applicable,,Not applicable,Not applicable,HPV51|HPV16|HPV56
-SYNTH_01,DONOR_0086,,,,,"{'day_interval': -6115, 'month_interval': -201}",,33.49,,77.05,,95.72,,13.93,,,67.38,,,80.33,,Cannot be determined,Equivocal,Not available,Cannot be determined,HPV73|HPV45|HPV59
-SYNTH_01,DONOR_0087,SPECIMEN_0087,,,,"{'day_interval': -15510, 'month_interval': -510}",,41.58,,32.45,,58.48,,79.61,,Cannot be determined,,,Not applicable,,,,Not applicable,Not available,Not available,HPV16|HPV18|HPV58
-SYNTH_01,DONOR_0088,,DIAG_0088,,,"{'day_interval': 273, 'month_interval': 8}",,8.03,,5.43,,61.66,,45.58,,,99.49,,Not applicable,,,Not available,Not available,Not applicable,Cannot be determined,
-SYNTH_01,DONOR_0089,,,TREATMENT_0177,,"{'day_interval': -5845, 'month_interval': -193}",,22.38,,56.27,,99.61,,93.38,,Not available,22.64,,Negative,,,Positive,Not applicable,Cannot be determined,Positive,HPV39|HPV45|HPV58
-SYNTH_01,DONOR_0090,,,,FOLLOW_UP_0090,"{'day_interval': 22962, 'month_interval': 754}",,14.01,,53.77,,9.73,,17.3,,,60.91,,Negative,,,Not applicable,Equivocal,Cannot be determined,Not available,HPV73|HPV51|HPV35
-SYNTH_01,DONOR_0091,,,,,"{'day_interval': -15423, 'month_interval': -507}",,,Not available,80.76,,92.02,,97.45,,,98.37,,Not applicable,,,,Positive,Not available,Not available,HPV18|HPV39|HPV59
-SYNTH_01,DONOR_0092,SPECIMEN_0092,,,,,Currently incomplete,30.59,,69.75,,,Currently incomplete,83.05,,Cannot be determined,,,Positive,68.02,,Positive,Positive,Not available,Not applicable,HPV56|HPV59|HPV52
-SYNTH_01,DONOR_0093,,DIAG_0093,,,"{'day_interval': -13318, 'month_interval': -438}",,39.78,,57.43,,31.12,,83.52,,Not available,43.61,,Not applicable,,,Negative,Not available,Positive,Cannot be determined,HPV45|HPV52|HPV16
-SYNTH_01,DONOR_0094,,,TREATMENT_0187,,"{'day_interval': -10975, 'month_interval': -361}",,36.16,,17.15,,13.22,,86.31,,Positive,6.16,,,49.98,,Positive,Cannot be determined,Not applicable,Negative,HPV33|HPV52|HPV45
-SYNTH_01,DONOR_0095,,,,FOLLOW_UP_0095,"{'day_interval': 8560, 'month_interval': 281}",,63.51,,,Currently incomplete,51.24,,32.66,,,57.71,,Positive,16.32,,Negative,Cannot be determined,Not available,Negative,HPV18|HPV51|HPV73
-SYNTH_01,DONOR_0096,,,,,"{'day_interval': -8089, 'month_interval': -266}",,22.51,,35.91,,85.56,,0.62,,Not available,32.12,,Cannot be determined,,,,,Negative,Not available,HPV18|HPV51|HPV16
-SYNTH_01,DONOR_0097,SPECIMEN_0097,,,,"{'day_interval': 29120, 'month_interval': 956}",,81.57,,83.61,,90.4,,12.0,,Not available,42.8,,Not available,91.41,,,,Cannot be determined,Not available,
-SYNTH_01,DONOR_0098,,DIAG_0098,,,"{'day_interval': 19214, 'month_interval': 631}",,88.36,,40.2,,9.39,,,Currently incomplete,Not available,51.02,,Not available,64.52,,,,Not applicable,Negative,
-SYNTH_01,DONOR_0099,,,TREATMENT_0197,,"{'day_interval': 2477, 'month_interval': 81}",,79.35,,94.14,,49.55,,64.15,,Positive,33.51,,,31.44,,Not applicable,Not available,Negative,Positive,
-SYNTH_01,DONOR_0100,,,,FOLLOW_UP_0100,"{'day_interval': -7914, 'month_interval': -261}",,67.22,,34.34,,2.39,,18.6,,Positive,33.45,,Negative,,,Not available,Negative,Cannot be determined,Cannot be determined,HPV66|HPV73|HPV51
-SYNTH_01,DONOR_0101,,,,,"{'day_interval': 31694, 'month_interval': 1041}",,82.45,,23.46,,16.0,,72.36,,Cannot be determined,,,,20.59,,Not available,,Positive,Cannot be determined,HPV33|HPV73|HPV58
-SYNTH_01,DONOR_0102,SPECIMEN_0102,,,,,Currently incomplete,16.68,,,Not available,4.42,,35.89,,Not applicable,,,,18.54,,,,Not available,Not available,HPV73|HPV58|HPV51
-SYNTH_01,DONOR_0103,,DIAG_0103,,,"{'day_interval': 18190, 'month_interval': 597}",,98.07,,38.84,,28.89,,98.99,,Positive,69.01,,Positive,17.25,,Negative,Negative,Negative,Positive,HPV73|HPV52|HPV45
-SYNTH_01,DONOR_0104,,,TREATMENT_0207,,"{'day_interval': -12314, 'month_interval': -405}",,1.05,,96.81,,95.13,,64.68,,Negative,,,,43.31,,Cannot be determined,,Negative,Negative,HPV18|HPV45|HPV51
-SYNTH_01,DONOR_0105,,,,FOLLOW_UP_0105,"{'day_interval': 9255, 'month_interval': 304}",,29.03,,6.83,,,Not available,69.67,,Cannot be determined,,,,16.13,,Not applicable,Not available,Not available,Cannot be determined,HPV33|HPV45|HPV35
-SYNTH_01,DONOR_0106,,,,,"{'day_interval': -5194, 'month_interval': -171}",,16.14,,68.47,,76.98,,28.72,,,6.86,,Negative,,,,,Not applicable,Not available,HPV16|HPV51|HPV59
-SYNTH_01,DONOR_0107,SPECIMEN_0107,,,,"{'day_interval': -4470, 'month_interval': -147}",,39.27,,66.21,,85.13,,30.36,,Not applicable,,,Positive,85.31,,,Not applicable,Negative,Positive,HPV66|HPV39|HPV59
-SYNTH_01,DONOR_0108,,DIAG_0108,,,,Not available,92.85,,67.13,,32.35,,93.73,,Cannot be determined,,,,47.93,,Not applicable,Positive,Not available,Positive,HPV66|HPV33|HPV35
-SYNTH_01,DONOR_0109,,,TREATMENT_0217,,"{'day_interval': -3766, 'month_interval': -124}",,94.29,,46.55,,19.77,,28.4,,Negative,,,Positive,49.05,,Positive,,Not available,Not applicable,HPV56|HPV73|HPV58
-SYNTH_01,DONOR_0110,,,,FOLLOW_UP_0110,,Not available,74.57,,31.2,,44.94,,53.06,,Cannot be determined,,,Negative,,,Not available,,Cannot be determined,Positive,HPV51|HPV33|HPV18
-SYNTH_01,DONOR_0111,,,,,,Currently incomplete,96.44,,15.16,,93.44,,91.68,,,13.74,,Cannot be determined,,,,,Not applicable,Cannot be determined,HPV16|HPV35|HPV59
-SYNTH_01,DONOR_0112,SPECIMEN_0112,,,,,Currently incomplete,12.1,,71.14,,18.72,,,Currently incomplete,,48.76,,,38.19,,Cannot be determined,,Positive,Negative,HPV73|HPV16|HPV45
-SYNTH_01,DONOR_0113,,DIAG_0113,,,"{'day_interval': 6992, 'month_interval': 229}",,1.01,,7.46,,13.73,,82.51,,Negative,,,Positive,52.52,,Not applicable,,Negative,Not available,HPV16|HPV18|HPV39
-SYNTH_01,DONOR_0114,,,TREATMENT_0227,,"{'day_interval': 6139, 'month_interval': 201}",,65.27,,48.19,,52.27,,16.96,,Positive,9.34,,Not available,48.16,,Positive,Equivocal,Not applicable,Not available,HPV66|HPV45|HPV52
-SYNTH_01,DONOR_0115,,,,FOLLOW_UP_0115,"{'day_interval': -3873, 'month_interval': -128}",,93.83,,29.86,,23.89,,22.1,,Not applicable,,,Negative,,,Cannot be determined,Not applicable,Cannot be determined,Cannot be determined,
-SYNTH_01,DONOR_0116,,,,,"{'day_interval': -12535, 'month_interval': -412}",,72.64,,55.12,,90.14,,72.46,,Cannot be determined,,,,24.88,,,Cannot be determined,Positive,Not applicable,HPV73|HPV31|HPV51
-SYNTH_01,DONOR_0117,SPECIMEN_0117,,,,,Not available,49.83,,88.98,,79.61,,12.79,,Negative,,,Positive,90.41,,Cannot be determined,,Cannot be determined,Cannot be determined,HPV35|HPV33|HPV18
-SYNTH_01,DONOR_0118,,DIAG_0118,,,"{'day_interval': -12280, 'month_interval': -404}",,41.3,,66.78,,24.0,,40.63,,Negative,,,Not applicable,,,Cannot be determined,Equivocal,Negative,Positive,HPV33|HPV66|HPV45
-SYNTH_01,DONOR_0119,,,TREATMENT_0237,,"{'day_interval': 4854, 'month_interval': 159}",,36.73,,47.89,,55.48,,67.89,,,62.58,,Cannot be determined,,,Positive,Positive,Negative,Negative,HPV16|HPV35|HPV56
-SYNTH_01,DONOR_0120,,,,FOLLOW_UP_0120,"{'day_interval': 7726, 'month_interval': 253}",,17.54,,74.25,,,Currently incomplete,24.61,,Cannot be determined,,,Cannot be determined,,,,,Cannot be determined,Not applicable,HPV59|HPV66|HPV58
-SYNTH_01,DONOR_0121,,,,,"{'day_interval': -11746, 'month_interval': -386}",,53.33,,51.44,,8.49,,,Not available,Cannot be determined,,,,50.9,,Equivocal,Cannot be determined,Not applicable,Negative,HPV73|HPV68|HPV33
-SYNTH_01,DONOR_0122,SPECIMEN_0122,,,,"{'day_interval': 11938, 'month_interval': 392}",,47.22,,53.18,,40.59,,27.71,,Not applicable,,,Cannot be determined,,,Negative,,Not available,Positive,HPV33|HPV73|HPV68
-SYNTH_01,DONOR_0123,,DIAG_0123,,,"{'day_interval': 2750, 'month_interval': 90}",,,Currently incomplete,53.85,,31.61,,0.61,,,10.71,,Negative,,,Not applicable,Negative,Not available,Negative,HPV58|HPV16|HPV33
-SYNTH_01,DONOR_0124,,,TREATMENT_0247,,"{'day_interval': -3105, 'month_interval': -103}",,9.51,,60.06,,1.38,,69.08,,Not available,5.29,,Positive,15.69,,Negative,,Not available,Positive,
-SYNTH_01,DONOR_0125,,,,FOLLOW_UP_0125,"{'day_interval': 19906, 'month_interval': 654}",,95.62,,65.4,,22.2,,15.4,,Negative,,,Cannot be determined,,,,,Cannot be determined,Positive,HPV45|HPV31|HPV66
-SYNTH_02,DONOR_0501,,,,,,Currently incomplete,89.65,,65.09,,98.54,,99.0,,Not applicable,,,Cannot be determined,,,Equivocal,Equivocal,Not available,Positive,HPV52|HPV16|HPV66
-SYNTH_02,DONOR_0502,SPECIMEN_0502,,,,"{'day_interval': 15497, 'month_interval': 509}",,37.69,,57.03,,64.83,,17.0,,Not applicable,,,Not available,84.44,,Positive,,Not available,Not available,HPV58|HPV33|HPV45
-SYNTH_02,DONOR_0503,,DIAG_0503,,,"{'day_interval': 16201, 'month_interval': 532}",,75.66,,,Not available,82.77,,72.57,,Not applicable,,,Not applicable,,,,Not applicable,Not applicable,Cannot be determined,HPV31|HPV39|HPV73
-SYNTH_02,DONOR_0504,,,TREATMENT_1007,,,Not available,25.59,,95.6,,62.28,,4.51,,Not applicable,,,Not available,36.79,,Not available,Negative,Negative,Not applicable,HPV66|HPV56|HPV16
-SYNTH_02,DONOR_0505,,,,FOLLOW_UP_0130,,Not available,41.37,,84.74,,,Not available,30.87,,Negative,,,Negative,,,,Negative,Positive,Not applicable,HPV16|HPV39|HPV68
-SYNTH_02,DONOR_0506,,,,,"{'day_interval': 9343, 'month_interval': 306}",,74.0,,,Not available,93.29,,30.88,,Cannot be determined,,,Positive,82.54,,Negative,Positive,Not available,Not applicable,HPV59|HPV68|HPV56
-SYNTH_02,DONOR_0507,SPECIMEN_0507,,,,"{'day_interval': -4985, 'month_interval': -164}",,7.04,,56.66,,96.89,,,Currently incomplete,Positive,54.86,,Negative,,,,Cannot be determined,Negative,Not applicable,HPV39|HPV68|HPV52
-SYNTH_02,DONOR_0508,,DIAG_0508,,,"{'day_interval': 8847, 'month_interval': 290}",,48.25,,13.2,,82.15,,23.64,,Cannot be determined,,,,47.06,,,Negative,Positive,Not applicable,HPV33|HPV68|HPV16
-SYNTH_02,DONOR_0509,,,TREATMENT_1017,,"{'day_interval': 636, 'month_interval': 20}",,96.48,,69.08,,64.78,,27.22,,Negative,,,Not available,33.08,,Cannot be determined,Equivocal,Not available,Not available,HPV56|HPV59|HPV58
-SYNTH_02,DONOR_0510,,,,FOLLOW_UP_0135,"{'day_interval': -3766, 'month_interval': -124}",,68.03,,29.17,,33.22,,93.22,,Cannot be determined,,,,47.48,,Cannot be determined,Not available,Not available,Not available,HPV73|HPV31|HPV68
-SYNTH_02,DONOR_0511,,,,,"{'day_interval': 1156, 'month_interval': 37}",,23.79,,57.27,,,Currently incomplete,43.27,,Cannot be determined,,,Positive,13.28,,Positive,Cannot be determined,Negative,Positive,HPV73|HPV39|HPV52
-SYNTH_02,DONOR_0512,SPECIMEN_0512,,,,"{'day_interval': 28902, 'month_interval': 949}",,79.97,,5.83,,37.69,,39.53,,,48.57,,Negative,,,,,Not applicable,Not applicable,HPV52|HPV18|HPV51
-SYNTH_02,DONOR_0513,,DIAG_0513,,,"{'day_interval': -7826, 'month_interval': -258}",,,Currently incomplete,56.96,,5.16,,61.6,,,87.25,,Cannot be determined,,,Cannot be determined,Not available,Negative,Not applicable,HPV58|HPV33|HPV35
-SYNTH_02,DONOR_0514,,,TREATMENT_1027,,,Currently incomplete,13.85,,70.46,,27.06,,46.02,,Cannot be determined,,,,96.33,,Not available,Equivocal,Positive,Not applicable,HPV52|HPV35|HPV66
-SYNTH_02,DONOR_0515,,,,FOLLOW_UP_0140,"{'day_interval': 26178, 'month_interval': 860}",,61.66,,89.34,,30.72,,29.31,,Cannot be determined,,,,67.47,,,Not available,Not applicable,Cannot be determined,HPV73|HPV33|HPV66
-SYNTH_02,DONOR_0516,,,,,"{'day_interval': 14765, 'month_interval': 485}",,28.67,,9.5,,35.73,,46.25,,Negative,,,,36.8,,Cannot be determined,Positive,Cannot be determined,Positive,HPV45|HPV68|HPV58
-SYNTH_02,DONOR_0517,SPECIMEN_0517,,,,,Currently incomplete,9.47,,57.47,,27.97,,74.77,,,75.84,,Cannot be determined,,,Not available,Not available,Not available,Not applicable,HPV58|HPV39|HPV18
-SYNTH_02,DONOR_0518,,DIAG_0518,,,"{'day_interval': -19127, 'month_interval': -629}",,86.09,,33.71,,82.94,,24.74,,Cannot be determined,,,,18.84,,Negative,Negative,Not available,Not available,HPV45|HPV35|HPV59
-SYNTH_02,DONOR_0519,,,TREATMENT_1037,,"{'day_interval': -1267, 'month_interval': -42}",,74.52,,53.08,,90.16,,10.38,,Not available,7.62,,Not available,59.0,,Not applicable,,Not applicable,Not available,
-SYNTH_02,DONOR_0520,,,,FOLLOW_UP_0145,"{'day_interval': 12111, 'month_interval': 397}",,68.07,,49.31,,8.13,,9.48,,Not available,16.13,,Not applicable,,,Cannot be determined,Positive,Cannot be determined,Not available,HPV56|HPV16|HPV33
-SYNTH_02,DONOR_0521,,,,,"{'day_interval': -6301, 'month_interval': -208}",,80.52,,,Not available,32.47,,89.01,,,70.89,,Not available,42.44,,Cannot be determined,Not available,Negative,Not applicable,HPV52|HPV51|HPV73
-SYNTH_02,DONOR_0522,SPECIMEN_0522,,,,"{'day_interval': 4083, 'month_interval': 134}",,74.82,,76.24,,9.46,,37.31,,Not applicable,,,Cannot be determined,,,Not applicable,Not available,Not applicable,Positive,HPV33|HPV59|HPV31
-SYNTH_02,DONOR_0523,,DIAG_0523,,,"{'day_interval': -6581, 'month_interval': -217}",,90.78,,80.37,,10.44,,25.47,,Cannot be determined,,,,36.76,,,Not applicable,Cannot be determined,Not applicable,
-SYNTH_02,DONOR_0524,,,TREATMENT_1047,,"{'day_interval': 945, 'month_interval': 31}",,87.74,,51.47,,30.9,,52.72,,Cannot be determined,,,Cannot be determined,,,Not applicable,Equivocal,Cannot be determined,Negative,HPV58|HPV56|HPV73
-SYNTH_02,DONOR_0525,,,,FOLLOW_UP_0150,"{'day_interval': -9474, 'month_interval': -312}",,30.86,,63.85,,,Not available,43.15,,,31.33,,Negative,,,Equivocal,Equivocal,Not applicable,Not applicable,HPV39|HPV56|HPV31
-SYNTH_02,DONOR_0526,,,,,"{'day_interval': 7392, 'month_interval': 242}",,64.13,,85.9,,37.84,,84.48,,Not available,70.72,,Not applicable,,,Positive,Equivocal,Positive,Negative,HPV33|HPV45|HPV66
-SYNTH_02,DONOR_0527,SPECIMEN_0527,,,,"{'day_interval': 11379, 'month_interval': 373}",,7.94,,2.57,,0.71,,78.72,,,89.37,,Not applicable,,,Equivocal,Not applicable,Cannot be determined,Positive,HPV51|HPV18|HPV52
-SYNTH_02,DONOR_0528,,DIAG_0528,,,"{'day_interval': 7600, 'month_interval': 249}",,69.11,,52.66,,94.51,,45.6,,Positive,31.94,,Negative,,,Not available,Negative,Not available,Not applicable,
-SYNTH_02,DONOR_0529,,,TREATMENT_1057,,"{'day_interval': 25061, 'month_interval': 823}",,29.36,,,Currently incomplete,61.47,,43.16,,Negative,,,Cannot be determined,,,Equivocal,Not available,Cannot be determined,Not available,HPV52|HPV45|HPV51
-SYNTH_02,DONOR_0530,,,,FOLLOW_UP_0155,"{'day_interval': 4229, 'month_interval': 138}",,3.31,,31.47,,31.72,,20.51,,Not applicable,,,Not applicable,,,,Cannot be determined,Negative,Not applicable,
-SYNTH_02,DONOR_0531,,,,,"{'day_interval': -11518, 'month_interval': -379}",,45.92,,,Currently incomplete,4.17,,45.11,,Cannot be determined,,,Positive,38.62,,Cannot be determined,Equivocal,Cannot be determined,Cannot be determined,HPV18|HPV39|HPV33
-SYNTH_02,DONOR_0532,SPECIMEN_0532,,,,"{'day_interval': -16498, 'month_interval': -543}",,87.85,,82.3,,6.17,,95.31,,,48.73,,,9.4,,Cannot be determined,Not available,Not available,Not available,HPV59|HPV56|HPV73
-SYNTH_02,DONOR_0533,,DIAG_0533,,,,Currently incomplete,25.81,,56.76,,72.84,,9.03,,Not available,39.34,,Positive,38.17,,Cannot be determined,Cannot be determined,Positive,Not applicable,HPV45|HPV66|HPV16
-SYNTH_02,DONOR_0534,,,TREATMENT_1067,,,Not available,58.51,,26.41,,55.41,,65.59,,Negative,,,,43.1,,Positive,Not applicable,Positive,Cannot be determined,HPV66|HPV31|HPV39
-SYNTH_02,DONOR_0535,,,,FOLLOW_UP_0160,"{'day_interval': 3403, 'month_interval': 111}",,15.56,,40.99,,57.9,,31.27,,Positive,93.24,,Positive,80.6,,,Cannot be determined,Negative,Not available,HPV73|HPV59|HPV52
-SYNTH_02,DONOR_0536,,,,,"{'day_interval': 4767, 'month_interval': 156}",,74.36,,6.06,,88.65,,19.88,,,51.75,,Negative,,,,Negative,Not applicable,Cannot be determined,HPV33|HPV68|HPV66
-SYNTH_02,DONOR_0537,SPECIMEN_0537,,,,"{'day_interval': 12935, 'month_interval': 424}",,94.45,,21.11,,37.16,,71.68,,Positive,15.54,,Not available,87.73,,Positive,Positive,Not available,Not available,HPV66|HPV16|HPV31
-SYNTH_02,DONOR_0538,,DIAG_0538,,,"{'day_interval': 26414, 'month_interval': 867}",,33.28,,3.15,,22.35,,41.69,,Not applicable,,,Negative,,,Not applicable,Not available,Cannot be determined,Negative,HPV31|HPV35|HPV56
-SYNTH_02,DONOR_0539,,,TREATMENT_1077,,"{'day_interval': 8231, 'month_interval': 270}",,86.38,,80.97,,52.58,,71.03,,Positive,59.63,,Cannot be determined,,,,Not applicable,Cannot be determined,Not available,HPV52|HPV73|HPV18
-SYNTH_02,DONOR_0540,,,,FOLLOW_UP_0165,"{'day_interval': 6358, 'month_interval': 208}",,40.85,,54.0,,10.32,,76.5,,Positive,96.34,,,0.86,,,Positive,Not applicable,Positive,HPV66|HPV45|HPV39
-SYNTH_02,DONOR_0541,,,,,"{'day_interval': 11860, 'month_interval': 389}",,23.01,,1.16,,10.63,,14.59,,Negative,,,,98.37,,,Not applicable,Negative,Not available,HPV59|HPV68|HPV35
-SYNTH_02,DONOR_0542,SPECIMEN_0542,,,,"{'day_interval': 18541, 'month_interval': 609}",,29.94,,59.05,,97.99,,97.07,,Negative,,,Not available,93.8,,,Not available,Not applicable,Cannot be determined,HPV39|HPV59|HPV45
-SYNTH_02,DONOR_0543,,DIAG_0543,,,"{'day_interval': 12970, 'month_interval': 426}",,89.25,,99.34,,,Not available,40.17,,Not applicable,,,Not available,65.81,,Negative,Cannot be determined,Negative,Positive,HPV68|HPV39|HPV31
-SYNTH_02,DONOR_0544,,,TREATMENT_1087,,"{'day_interval': 3092, 'month_interval': 101}",,21.21,,89.64,,32.99,,55.42,,,19.24,,Cannot be determined,,,Not available,Not available,Cannot be determined,Positive,HPV16|HPV51|HPV33
-SYNTH_02,DONOR_0545,,,,FOLLOW_UP_0170,"{'day_interval': 893, 'month_interval': 29}",,97.08,,77.89,,70.18,,30.57,,Positive,48.67,,Not available,29.56,,Not applicable,Positive,Not applicable,Not applicable,HPV51|HPV68|HPV56
-SYNTH_02,DONOR_0546,,,,,"{'day_interval': -2234, 'month_interval': -74}",,62.21,,0.93,,85.95,,84.93,,Cannot be determined,,,Positive,51.4,,Positive,Negative,Negative,Negative,HPV51|HPV45|HPV16
-SYNTH_02,DONOR_0547,SPECIMEN_0547,,,,"{'day_interval': 11822, 'month_interval': 388}",,82.29,,88.75,,55.55,,64.56,,Cannot be determined,,,Not applicable,,,,Not available,Negative,Not applicable,HPV59|HPV56|HPV31
-SYNTH_02,DONOR_0548,,DIAG_0548,,,"{'day_interval': -21837, 'month_interval': -718}",,39.32,,5.18,,62.7,,2.42,,Cannot be determined,,,Not applicable,,,Not available,Not available,Not applicable,Not available,HPV16|HPV59|HPV35
-SYNTH_02,DONOR_0549,,,TREATMENT_1097,,"{'day_interval': 21880, 'month_interval': 718}",,34.79,,98.7,,75.06,,50.37,,Positive,33.35,,Not applicable,,,Cannot be determined,Not available,Cannot be determined,Positive,HPV68|HPV59|HPV39
-SYNTH_02,DONOR_0550,,,,FOLLOW_UP_0175,"{'day_interval': 5042, 'month_interval': 165}",,50.66,,84.05,,77.96,,,Currently incomplete,Not applicable,,,,34.25,,,Positive,Cannot be determined,Positive,HPV31|HPV35|HPV16
-SYNTH_02,DONOR_0551,,,,,"{'day_interval': -7264, 'month_interval': -239}",,19.06,,61.63,,10.6,,,Currently incomplete,Not applicable,,,,57.24,,,Positive,Not available,Negative,
-SYNTH_02,DONOR_0552,SPECIMEN_0552,,,,"{'day_interval': 4511, 'month_interval': 148}",,6.2,,96.72,,99.22,,46.44,,Negative,,,Not available,2.5,,Positive,,Negative,Negative,HPV66|HPV68|HPV73
-SYNTH_02,DONOR_0553,,DIAG_0553,,,"{'day_interval': 29537, 'month_interval': 970}",,11.0,,8.7,,71.53,,99.57,,Negative,,,,9.87,,Not applicable,Not available,Negative,Not available,HPV18|HPV58|HPV66
-SYNTH_02,DONOR_0554,,,TREATMENT_1107,,"{'day_interval': 3812, 'month_interval': 125}",,57.14,,,Not available,,Currently incomplete,31.68,,Cannot be determined,,,Cannot be determined,,,Not available,Positive,Positive,Cannot be determined,
-SYNTH_02,DONOR_0555,,,,FOLLOW_UP_0180,"{'day_interval': 18593, 'month_interval': 610}",,37.43,,44.96,,53.76,,80.8,,Not applicable,,,,32.18,,Negative,Negative,Not available,Cannot be determined,HPV73|HPV18|HPV45
-SYNTH_02,DONOR_0556,,,,,"{'day_interval': 27101, 'month_interval': 890}",,10.9,,3.29,,18.82,,,Currently incomplete,Negative,,,,64.88,,Cannot be determined,Not available,Not applicable,Cannot be determined,HPV45|HPV68|HPV52
-SYNTH_02,DONOR_0557,SPECIMEN_0557,,,,"{'day_interval': -5772, 'month_interval': -190}",,6.3,,54.12,,51.11,,65.93,,Cannot be determined,,,Positive,5.94,,,Not available,Not available,Positive,HPV39|HPV16|HPV66
-SYNTH_02,DONOR_0558,,DIAG_0558,,,"{'day_interval': 28984, 'month_interval': 952}",,,Currently incomplete,86.77,,44.39,,,Not available,,6.72,,Cannot be determined,,,,Positive,Positive,Positive,HPV68|HPV18|HPV58
-SYNTH_02,DONOR_0559,,,TREATMENT_1117,,"{'day_interval': 22009, 'month_interval': 723}",,27.34,,,Currently incomplete,81.71,,63.19,,Not available,25.67,,Positive,42.07,,Positive,Equivocal,Positive,Negative,HPV58|HPV35|HPV18
-SYNTH_02,DONOR_0560,,,,FOLLOW_UP_0185,"{'day_interval': 1954, 'month_interval': 64}",,3.12,,9.02,,75.34,,,Currently incomplete,Positive,15.2,,Negative,,,Cannot be determined,Not applicable,Negative,Cannot be determined,HPV18|HPV33|HPV73
-SYNTH_02,DONOR_0561,,,,,"{'day_interval': -2053, 'month_interval': -68}",,93.37,,59.67,,47.4,,85.47,,Not applicable,,,Negative,,,Negative,,Not applicable,Not available,HPV73|HPV35|HPV45
-SYNTH_02,DONOR_0562,SPECIMEN_0562,,,,"{'day_interval': 4792, 'month_interval': 157}",,29.63,,43.72,,80.91,,46.31,,,36.24,,Not applicable,,,,Positive,Negative,Negative,
-SYNTH_02,DONOR_0563,,DIAG_0563,,,"{'day_interval': -6652, 'month_interval': -219}",,10.76,,,Currently incomplete,66.05,,51.6,,Negative,,,Not applicable,,,Positive,,Not applicable,Cannot be determined,HPV52|HPV18|HPV66
-SYNTH_02,DONOR_0564,,,TREATMENT_1127,,"{'day_interval': -16273, 'month_interval': -535}",,40.37,,33.63,,73.24,,,Currently incomplete,Not applicable,,,Not applicable,,,,Not applicable,Negative,Cannot be determined,HPV58|HPV73|HPV45
-SYNTH_02,DONOR_0565,,,,FOLLOW_UP_0190,"{'day_interval': -10244, 'month_interval': -337}",,61.27,,34.17,,8.16,,40.92,,Positive,77.15,,Not applicable,,,Not available,Not applicable,Positive,Not applicable,HPV51|HPV68|HPV18
-SYNTH_02,DONOR_0566,,,,,"{'day_interval': -4539, 'month_interval': -150}",,86.06,,94.07,,98.24,,54.54,,,17.06,,Positive,72.96,,Not available,Equivocal,Positive,Not available,HPV58|HPV31|HPV18
-SYNTH_02,DONOR_0567,SPECIMEN_0567,,,,"{'day_interval': 25141, 'month_interval': 826}",,49.31,,67.28,,,Currently incomplete,62.01,,,47.91,,,90.17,,Not applicable,,Positive,Positive,HPV66|HPV73|HPV18
-SYNTH_02,DONOR_0568,,DIAG_0568,,,"{'day_interval': 23487, 'month_interval': 771}",,12.64,,35.3,,77.5,,41.73,,Cannot be determined,,,Negative,,,Positive,Negative,Not applicable,Positive,HPV45|HPV35|HPV73
-SYNTH_02,DONOR_0569,,,TREATMENT_1137,,"{'day_interval': 27597, 'month_interval': 906}",,20.76,,79.79,,90.98,,,Currently incomplete,,50.53,,Cannot be determined,,,Positive,Equivocal,Not applicable,Negative,
-SYNTH_02,DONOR_0570,,,,FOLLOW_UP_0195,"{'day_interval': 24918, 'month_interval': 818}",,36.1,,8.74,,43.55,,87.4,,Cannot be determined,,,Negative,,,Positive,Negative,Not applicable,Not available,HPV59|HPV52|HPV16
-SYNTH_02,DONOR_0571,,,,,"{'day_interval': 7210, 'month_interval': 236}",,14.2,,20.73,,39.43,,,Not available,,18.49,,Negative,,,Not applicable,,Not applicable,Negative,HPV16|HPV51|HPV58
-SYNTH_02,DONOR_0572,SPECIMEN_0572,,,,"{'day_interval': -17324, 'month_interval': -570}",,57.54,,,Not available,63.37,,,Currently incomplete,Not available,82.58,,Negative,,,Negative,Cannot be determined,Not available,Negative,HPV56|HPV68|HPV58
-SYNTH_02,DONOR_0573,,DIAG_0573,,,,Not available,71.65,,33.69,,78.27,,23.9,,Not applicable,,,Positive,21.64,,Cannot be determined,Positive,Positive,Cannot be determined,
-SYNTH_02,DONOR_0574,,,TREATMENT_1147,,"{'day_interval': -16469, 'month_interval': -542}",,60.23,,55.06,,10.57,,58.37,,Not available,85.84,,,58.1,,Cannot be determined,,Positive,Negative,HPV16|HPV52|HPV33
-SYNTH_02,DONOR_0575,,,,FOLLOW_UP_0200,"{'day_interval': -10042, 'month_interval': -330}",,,Currently incomplete,37.66,,57.13,,53.27,,Negative,,,Negative,,,Cannot be determined,Negative,Not available,Positive,HPV73|HPV59|HPV39
-SYNTH_02,DONOR_0576,,,,,"{'day_interval': 2089, 'month_interval': 68}",,,Currently incomplete,,Not available,91.93,,90.2,,Negative,,,Not available,15.02,,,Cannot be determined,Not available,Negative,HPV16|HPV68|HPV58
-SYNTH_02,DONOR_0577,SPECIMEN_0577,,,,"{'day_interval': -4727, 'month_interval': -156}",,40.78,,65.2,,99.14,,65.99,,Not applicable,,,,11.54,,,Negative,Negative,Not available,HPV18|HPV51|HPV16
-SYNTH_02,DONOR_0578,,DIAG_0578,,,"{'day_interval': 14064, 'month_interval': 462}",,36.41,,73.49,,69.15,,80.05,,Not available,83.69,,,14.64,,Not applicable,Negative,Cannot be determined,Not applicable,
-SYNTH_02,DONOR_0579,,,TREATMENT_1157,,"{'day_interval': -5256, 'month_interval': -173}",,,Currently incomplete,10.03,,0.45,,92.23,,Negative,,,Not available,47.55,,Equivocal,Negative,Not applicable,Negative,HPV31|HPV39|HPV73
-SYNTH_02,DONOR_0580,,,,FOLLOW_UP_0205,,Currently incomplete,55.43,,60.85,,73.18,,17.01,,,12.9,,,60.02,,,Negative,Not available,Positive,HPV45|HPV16|HPV66
-SYNTH_02,DONOR_0581,,,,,"{'day_interval': 12428, 'month_interval': 408}",,37.18,,14.45,,20.4,,76.75,,Not available,51.34,,Negative,,,,Negative,Cannot be determined,Cannot be determined,
-SYNTH_02,DONOR_0582,SPECIMEN_0582,,,,"{'day_interval': 7127, 'month_interval': 234}",,84.07,,98.11,,85.38,,,Currently incomplete,,86.19,,,4.02,,,,Not applicable,Negative,HPV58|HPV68|HPV59
-SYNTH_02,DONOR_0583,,DIAG_0583,,,"{'day_interval': 15671, 'month_interval': 514}",,33.22,,96.96,,60.47,,10.57,,Negative,,,Negative,,,Positive,Negative,Positive,Not available,HPV16|HPV68|HPV45
-SYNTH_02,DONOR_0584,,,TREATMENT_1167,,"{'day_interval': 22364, 'month_interval': 734}",,66.18,,56.19,,78.26,,5.13,,Positive,76.9,,Negative,,,Not applicable,,Negative,Positive,HPV52|HPV73|HPV39
-SYNTH_02,DONOR_0585,,,,FOLLOW_UP_0210,"{'day_interval': 8458, 'month_interval': 277}",,26.49,,80.79,,88.41,,1.38,,Not applicable,,,Negative,,,Cannot be determined,,Not applicable,Not applicable,HPV59|HPV33|HPV45
-SYNTH_02,DONOR_0586,,,,,"{'day_interval': -18314, 'month_interval': -602}",,44.1,,1.32,,,Not available,81.53,,,94.16,,Not available,83.01,,,Not applicable,Not available,Cannot be determined,HPV73|HPV16|HPV33
-SYNTH_02,DONOR_0587,SPECIMEN_0587,,,,"{'day_interval': 29786, 'month_interval': 978}",,23.61,,13.43,,62.5,,65.49,,Negative,,,Not applicable,,,,Equivocal,Negative,Not available,HPV35|HPV59|HPV58
-SYNTH_02,DONOR_0588,,DIAG_0588,,,"{'day_interval': 12156, 'month_interval': 399}",,36.83,,5.17,,34.88,,8.61,,,24.5,,Negative,,,Not applicable,,Not available,Cannot be determined,HPV56|HPV51|HPV58
-SYNTH_02,DONOR_0589,,,TREATMENT_1177,,"{'day_interval': 20545, 'month_interval': 675}",,37.14,,35.75,,8.85,,22.65,,Not available,62.12,,Negative,,,Negative,Negative,Negative,Positive,
-SYNTH_02,DONOR_0590,,,,FOLLOW_UP_0215,"{'day_interval': 11981, 'month_interval': 393}",,39.33,,98.33,,25.89,,,Currently incomplete,Positive,65.13,,Not available,88.25,,Cannot be determined,,Not applicable,Negative,HPV33|HPV39|HPV66
-SYNTH_02,DONOR_0591,,,,,"{'day_interval': -10612, 'month_interval': -349}",,33.79,,86.89,,,Not available,24.22,,Positive,65.93,,Negative,,,Negative,Equivocal,Not applicable,Cannot be determined,HPV68|HPV52|HPV31
-SYNTH_02,DONOR_0592,SPECIMEN_0592,,,,"{'day_interval': -13357, 'month_interval': -439}",,19.33,,29.63,,99.51,,10.46,,Not available,53.6,,,13.08,,Negative,Cannot be determined,Not available,Positive,HPV39|HPV59|HPV58
-SYNTH_02,DONOR_0593,,DIAG_0593,,,,Not available,76.55,,68.85,,50.32,,16.22,,Cannot be determined,,,Negative,,,,Equivocal,Not applicable,Negative,
-SYNTH_02,DONOR_0594,,,TREATMENT_1187,,"{'day_interval': 2720, 'month_interval': 89}",,24.58,,,Currently incomplete,21.51,,87.77,,Positive,88.72,,Cannot be determined,,,Cannot be determined,,Not applicable,Negative,HPV52|HPV31|HPV18
-SYNTH_02,DONOR_0595,,,,FOLLOW_UP_0220,"{'day_interval': 2335, 'month_interval': 76}",,85.45,,19.54,,1.69,,44.01,,Negative,,,Not applicable,,,,Cannot be determined,Not applicable,Cannot be determined,HPV52|HPV33|HPV58
-SYNTH_02,DONOR_0596,,,,,"{'day_interval': 24967, 'month_interval': 820}",,49.7,,62.45,,,Not available,10.15,,Not applicable,,,Negative,,,Cannot be determined,Positive,Negative,Cannot be determined,HPV45|HPV56|HPV58
-SYNTH_02,DONOR_0597,SPECIMEN_0597,,,,"{'day_interval': 797, 'month_interval': 26}",,87.55,,34.52,,12.44,,66.01,,Positive,37.09,,Positive,88.66,,Not applicable,Not applicable,Positive,Negative,
-SYNTH_02,DONOR_0598,,DIAG_0598,,,"{'day_interval': -3381, 'month_interval': -112}",,49.84,,53.05,,94.55,,12.8,,,75.53,,,6.61,,Negative,,Negative,Cannot be determined,HPV51|HPV52|HPV35
-SYNTH_02,DONOR_0599,,,TREATMENT_1197,,"{'day_interval': 4930, 'month_interval': 161}",,16.85,,58.46,,92.49,,61.77,,Cannot be determined,,,Positive,31.9,,Positive,Not applicable,Negative,Cannot be determined,HPV18|HPV31|HPV56
-SYNTH_02,DONOR_0600,,,,FOLLOW_UP_0225,"{'day_interval': -6064, 'month_interval': -200}",,70.46,,55.63,,20.75,,22.51,,Cannot be determined,,,Positive,68.13,,Cannot be determined,,Negative,Not applicable,HPV39|HPV52|HPV33
-SYNTH_02,DONOR_0601,,,,,"{'day_interval': 17699, 'month_interval': 581}",,72.7,,43.9,,12.9,,73.23,,Not applicable,,,Not applicable,,,Negative,Cannot be determined,Not applicable,Negative,HPV59|HPV31|HPV16
-SYNTH_02,DONOR_0602,SPECIMEN_0602,,,,"{'day_interval': -2848, 'month_interval': -94}",,44.77,,80.16,,44.95,,,Not available,Not applicable,,,,87.08,,Not applicable,Not applicable,Not available,Not available,HPV73|HPV35|HPV56
-SYNTH_02,DONOR_0603,,DIAG_0603,,,"{'day_interval': -11016, 'month_interval': -362}",,63.85,,34.37,,47.93,,,Currently incomplete,Negative,,,Cannot be determined,,,,Not applicable,Not applicable,Cannot be determined,HPV39|HPV52|HPV68
-SYNTH_02,DONOR_0604,,,TREATMENT_1207,,"{'day_interval': 25976, 'month_interval': 853}",,39.88,,3.1,,84.28,,64.45,,,99.9,,,10.24,,Not applicable,Positive,Negative,Positive,HPV31|HPV59|HPV35
-SYNTH_02,DONOR_0605,,,,FOLLOW_UP_0230,"{'day_interval': 9307, 'month_interval': 305}",,77.71,,55.8,,98.23,,6.53,,Cannot be determined,,,Not available,6.94,,Positive,Cannot be determined,Negative,Negative,HPV33|HPV52|HPV73
-SYNTH_02,DONOR_0606,,,,,"{'day_interval': 86, 'month_interval': 2}",,43.08,,17.86,,80.89,,31.07,,Positive,79.21,,Cannot be determined,,,,Cannot be determined,Positive,Cannot be determined,HPV51|HPV45|HPV58
-SYNTH_02,DONOR_0607,SPECIMEN_0607,,,,"{'day_interval': 18820, 'month_interval': 618}",,16.62,,,Currently incomplete,57.88,,86.38,,Not available,31.07,,Not applicable,,,Not applicable,Not available,Negative,Not available,HPV18|HPV33|HPV31
-SYNTH_02,DONOR_0608,,DIAG_0608,,,"{'day_interval': -4737, 'month_interval': -156}",,59.29,,58.16,,72.71,,41.23,,,2.29,,Negative,,,Equivocal,Not available,Not applicable,Not applicable,HPV68|HPV56|HPV39
-SYNTH_02,DONOR_0609,,,TREATMENT_1217,,"{'day_interval': 3825, 'month_interval': 125}",,44.06,,96.67,,3.66,,47.47,,Not applicable,,,,26.01,,Positive,Not applicable,Negative,Not available,
-SYNTH_02,DONOR_0610,,,,FOLLOW_UP_0235,"{'day_interval': -10616, 'month_interval': -349}",,88.07,,90.91,,92.27,,81.71,,Not applicable,,,Not applicable,,,Not available,Cannot be determined,Not applicable,Cannot be determined,HPV33|HPV39|HPV73
-SYNTH_02,DONOR_0611,,,,,"{'day_interval': -15470, 'month_interval': -509}",,95.68,,68.29,,,Not available,3.44,,Negative,,,Positive,1.89,,Negative,Positive,Negative,Negative,HPV31|HPV68|HPV56
-SYNTH_02,DONOR_0612,SPECIMEN_0612,,,,"{'day_interval': -15725, 'month_interval': -517}",,92.67,,,Currently incomplete,84.63,,,Currently incomplete,Not applicable,,,,4.34,,Equivocal,,Cannot be determined,Not applicable,HPV58|HPV45|HPV39
-SYNTH_02,DONOR_0613,,DIAG_0613,,,"{'day_interval': -13591, 'month_interval': -447}",,4.1,,70.15,,20.83,,5.5,,Not applicable,,,,19.61,,Not available,Not applicable,Not available,Not applicable,HPV68|HPV33|HPV58
-SYNTH_02,DONOR_0614,,,TREATMENT_1227,,"{'day_interval': 557, 'month_interval': 18}",,60.27,,65.01,,41.23,,59.1,,,93.3,,Negative,,,Not available,Positive,Not available,Not available,
-SYNTH_02,DONOR_0615,,,,FOLLOW_UP_0240,"{'day_interval': 2483, 'month_interval': 81}",,22.77,,35.27,,88.77,,11.21,,Not applicable,,,,26.84,,Equivocal,Equivocal,Not available,Cannot be determined,HPV33|HPV35|HPV73
-SYNTH_02,DONOR_0616,,,,,"{'day_interval': -3469, 'month_interval': -114}",,66.67,,9.95,,95.58,,87.36,,Positive,69.96,,Not available,72.34,,Not available,Equivocal,Not available,Cannot be determined,HPV16|HPV33|HPV45
-SYNTH_02,DONOR_0617,SPECIMEN_0617,,,,,Not available,65.24,,11.52,,75.09,,28.12,,Not available,0.62,,Not available,85.5,,Equivocal,Not available,Cannot be determined,Not available,HPV66|HPV39|HPV16
-SYNTH_02,DONOR_0618,,DIAG_0618,,,"{'day_interval': 2507, 'month_interval': 82}",,83.89,,30.51,,89.06,,79.0,,Not applicable,,,Negative,,,Not applicable,Positive,Negative,Negative,HPV59|HPV73|HPV58
-SYNTH_02,DONOR_0619,,,TREATMENT_1237,,"{'day_interval': 6794, 'month_interval': 223}",,67.96,,3.33,,20.62,,57.13,,Cannot be determined,,,Negative,,,Equivocal,Not applicable,Cannot be determined,Not available,HPV59|HPV51|HPV45
-SYNTH_02,DONOR_0620,,,,FOLLOW_UP_0245,"{'day_interval': -5037, 'month_interval': -166}",,23.81,,,Currently incomplete,5.2,,10.96,,,15.69,,Not applicable,,,,Not applicable,Not available,Not applicable,HPV52|HPV18|HPV51
-SYNTH_02,DONOR_0621,,,,,"{'day_interval': 8583, 'month_interval': 281}",,50.03,,96.67,,94.41,,9.24,,,63.77,,Not available,19.79,,Not applicable,Cannot be determined,Positive,Not available,HPV45|HPV68|HPV66
-SYNTH_02,DONOR_0622,SPECIMEN_0622,,,,"{'day_interval': -16672, 'month_interval': -548}",,77.79,,69.32,,39.01,,71.2,,Cannot be determined,,,Positive,87.24,,Positive,Not available,Not available,Positive,HPV66|HPV31|HPV45
-SYNTH_02,DONOR_0623,,DIAG_0623,,,,Currently incomplete,35.85,,,Not available,4.34,,24.49,,Negative,,,Not available,37.38,,Cannot be determined,Positive,Negative,Negative,HPV16|HPV73|HPV35
-SYNTH_02,DONOR_0624,,,TREATMENT_1247,,"{'day_interval': 29073, 'month_interval': 955}",,,Not available,99.28,,,Currently incomplete,0.45,,Not available,32.07,,Negative,,,Not applicable,Negative,Positive,Not available,HPV18|HPV31|HPV66
-SYNTH_02,DONOR_0625,,,,FOLLOW_UP_0250,"{'day_interval': -225, 'month_interval': -8}",,29.67,,26.14,,35.51,,99.05,,Negative,,,Not applicable,,,Not applicable,Not applicable,Not available,Negative,HPV56|HPV35|HPV59
-SYNTH_03,DONOR_1001,,,,,"{'day_interval': 32214, 'month_interval': 1058}",,72.92,,8.93,,57.6,,66.52,,Positive,17.06,,Not available,42.06,,Cannot be determined,Cannot be determined,Negative,Not applicable,HPV35|HPV31|HPV16
-SYNTH_03,DONOR_1002,SPECIMEN_1002,,,,"{'day_interval': 8328, 'month_interval': 273}",,67.54,,48.27,,24.95,,52.33,,,51.08,,Not applicable,,,Cannot be determined,Cannot be determined,Cannot be determined,Not available,HPV59|HPV52|HPV39
-SYNTH_03,DONOR_1003,,DIAG_1003,,,,Currently incomplete,24.82,,17.19,,95.05,,91.14,,,49.02,,Not applicable,,,Not available,Not applicable,Negative,Negative,
-SYNTH_03,DONOR_1004,,,TREATMENT_2007,,"{'day_interval': -13037, 'month_interval': -429}",,60.58,,63.79,,65.79,,15.82,,Positive,58.8,,Cannot be determined,,,Not applicable,Negative,Not available,Cannot be determined,HPV18|HPV35|HPV45
-SYNTH_03,DONOR_1005,,,,FOLLOW_UP_0255,"{'day_interval': 21315, 'month_interval': 700}",,,Not available,11.11,,16.16,,57.49,,Not available,80.76,,Not available,48.59,,Cannot be determined,,Positive,Not applicable,HPV39|HPV58|HPV33
-SYNTH_03,DONOR_1006,,,,,"{'day_interval': 1094, 'month_interval': 35}",,30.71,,72.94,,69.0,,48.03,,,58.31,,,67.33,,Positive,Equivocal,Positive,Cannot be determined,
-SYNTH_03,DONOR_1007,SPECIMEN_1007,,,,"{'day_interval': 28632, 'month_interval': 940}",,47.35,,63.44,,60.94,,36.6,,Not applicable,,,Cannot be determined,,,Equivocal,Positive,Not applicable,Cannot be determined,HPV35|HPV33|HPV16
-SYNTH_03,DONOR_1008,,DIAG_1008,,,"{'day_interval': 1129, 'month_interval': 37}",,83.75,,68.23,,82.84,,21.55,,Not applicable,,,Not applicable,,,Not applicable,Not available,Positive,Not available,HPV59|HPV45|HPV39
-SYNTH_03,DONOR_1009,,,TREATMENT_2017,,"{'day_interval': -2402, 'month_interval': -79}",,85.4,,10.38,,88.81,,69.67,,Not applicable,,,Cannot be determined,,,Not applicable,Not applicable,Cannot be determined,Negative,HPV73|HPV59|HPV58
-SYNTH_03,DONOR_1010,,,,FOLLOW_UP_0260,"{'day_interval': -7342, 'month_interval': -242}",,82.63,,23.43,,73.81,,8.39,,Cannot be determined,,,Cannot be determined,,,Not applicable,,Not available,Cannot be determined,HPV68|HPV52|HPV33
-SYNTH_03,DONOR_1011,,,,,"{'day_interval': 8447, 'month_interval': 277}",,46.23,,59.55,,70.33,,13.84,,Cannot be determined,,,Negative,,,Not available,Positive,Not applicable,Negative,HPV16|HPV35|HPV51
-SYNTH_03,DONOR_1012,SPECIMEN_1012,,,,"{'day_interval': 27232, 'month_interval': 894}",,57.57,,27.18,,,Currently incomplete,89.91,,Not applicable,,,Negative,,,Cannot be determined,Positive,Not available,Negative,HPV68|HPV66|HPV16
-SYNTH_03,DONOR_1013,,DIAG_1013,,,"{'day_interval': 19645, 'month_interval': 645}",,9.46,,40.9,,93.96,,14.84,,Not available,63.22,,Not applicable,,,,Positive,Positive,Not available,
-SYNTH_03,DONOR_1014,,,TREATMENT_2027,,"{'day_interval': -1946, 'month_interval': -64}",,90.76,,71.42,,50.38,,53.54,,Not available,19.74,,,92.26,,Equivocal,Not applicable,Not applicable,Not available,HPV51|HPV31|HPV68
-SYNTH_03,DONOR_1015,,,,FOLLOW_UP_0265,"{'day_interval': -11048, 'month_interval': -363}",,84.55,,97.2,,69.97,,12.29,,,46.41,,,82.44,,,Equivocal,Positive,Cannot be determined,HPV18|HPV52|HPV56
-SYNTH_03,DONOR_1016,,,,,"{'day_interval': 4297, 'month_interval': 141}",,79.64,,40.82,,90.48,,46.36,,Cannot be determined,,,Negative,,,Not applicable,Cannot be determined,Positive,Not applicable,
-SYNTH_03,DONOR_1017,SPECIMEN_1017,,,,"{'day_interval': 8748, 'month_interval': 287}",,49.73,,55.21,,44.32,,75.86,,Not available,81.11,,,89.84,,Not available,,Not applicable,Positive,HPV45|HPV59|HPV52
-SYNTH_03,DONOR_1018,,DIAG_1018,,,"{'day_interval': -3797, 'month_interval': -125}",,93.62,,36.07,,61.25,,76.58,,,93.52,,Not available,72.42,,Negative,Cannot be determined,Positive,Positive,HPV31|HPV39|HPV56
-SYNTH_03,DONOR_1019,,,TREATMENT_2037,,"{'day_interval': -5829, 'month_interval': -192}",,61.26,,70.16,,88.98,,36.56,,Not available,9.96,,Not applicable,,,Negative,Not applicable,Not applicable,Not available,HPV73|HPV33|HPV18
-SYNTH_03,DONOR_1020,,,,FOLLOW_UP_0270,"{'day_interval': 31901, 'month_interval': 1048}",,3.68,,42.43,,20.05,,38.62,,Cannot be determined,,,Negative,,,,,Not available,Not available,HPV18|HPV73|HPV33
-SYNTH_03,DONOR_1021,,,,,,Currently incomplete,90.2,,75.05,,25.34,,66.85,,,2.98,,Positive,57.23,,Positive,Not available,Cannot be determined,Not available,
-SYNTH_03,DONOR_1022,SPECIMEN_1022,,,,"{'day_interval': 13609, 'month_interval': 447}",,62.26,,64.2,,78.44,,4.02,,Cannot be determined,,,,27.05,,,Equivocal,Negative,Cannot be determined,HPV58|HPV39|HPV73
-SYNTH_03,DONOR_1023,,DIAG_1023,,,"{'day_interval': 17584, 'month_interval': 577}",,18.2,,53.62,,20.13,,,Not available,Not applicable,,,Not applicable,,,,Equivocal,Positive,Negative,HPV73|HPV59|HPV16
-SYNTH_03,DONOR_1024,,,TREATMENT_2047,,"{'day_interval': 12197, 'month_interval': 400}",,16.27,,75.5,,96.77,,51.1,,Not applicable,,,Not available,26.44,,Negative,Positive,Not available,Positive,HPV51|HPV33|HPV45
-SYNTH_03,DONOR_1025,,,,FOLLOW_UP_0275,"{'day_interval': -17914, 'month_interval': -589}",,7.99,,6.28,,55.01,,99.24,,Negative,,,Negative,,,Equivocal,,Cannot be determined,Positive,HPV56|HPV68|HPV45
-SYNTH_03,DONOR_1026,,,,,"{'day_interval': 19291, 'month_interval': 633}",,57.2,,38.7,,51.87,,28.09,,Not applicable,,,Positive,18.63,,,,Negative,Cannot be determined,HPV45|HPV66|HPV68
-SYNTH_03,DONOR_1027,SPECIMEN_1027,,,,"{'day_interval': 28806, 'month_interval': 946}",,79.87,,80.9,,53.68,,16.8,,Not applicable,,,Not applicable,,,Positive,,Negative,Negative,HPV31|HPV56|HPV68
-SYNTH_03,DONOR_1028,,DIAG_1028,,,"{'day_interval': 5076, 'month_interval': 166}",,25.85,,26.98,,54.03,,49.01,,Not available,14.08,,Negative,,,,,Negative,Cannot be determined,HPV39|HPV73|HPV52
-SYNTH_03,DONOR_1029,,,TREATMENT_2057,,"{'day_interval': -8484, 'month_interval': -279}",,15.26,,12.36,,76.05,,34.37,,,21.11,,Negative,,,,Not available,Not applicable,Not available,HPV59|HPV73|HPV35
-SYNTH_03,DONOR_1030,,,,FOLLOW_UP_0280,"{'day_interval': 4148, 'month_interval': 136}",,59.07,,9.48,,,Currently incomplete,91.24,,,9.18,,Not applicable,,,Negative,Negative,Cannot be determined,Positive,
-SYNTH_03,DONOR_1031,,,,,"{'day_interval': -4313, 'month_interval': -142}",,97.14,,60.42,,18.27,,2.41,,Not applicable,,,Not available,11.6,,Equivocal,,Not applicable,Negative,
-SYNTH_03,DONOR_1032,SPECIMEN_1032,,,,,Currently incomplete,34.15,,7.5,,6.78,,87.38,,Positive,69.69,,,8.09,,Not available,,Negative,Positive,HPV31|HPV68|HPV39
-SYNTH_03,DONOR_1033,,DIAG_1033,,,"{'day_interval': -7900, 'month_interval': -260}",,76.18,,65.23,,32.76,,41.37,,Not available,4.3,,Cannot be determined,,,,Cannot be determined,Negative,Not available,HPV16|HPV35|HPV68
-SYNTH_03,DONOR_1034,,,TREATMENT_2067,,"{'day_interval': 28254, 'month_interval': 928}",,6.89,,,Currently incomplete,9.32,,34.62,,Not available,74.73,,Cannot be determined,,,,,Not available,Positive,HPV58|HPV18|HPV35
-SYNTH_03,DONOR_1035,,,,FOLLOW_UP_0285,"{'day_interval': 25544, 'month_interval': 839}",,4.09,,1.96,,87.51,,40.8,,Cannot be determined,,,Not available,43.49,,Cannot be determined,,Not available,Not applicable,HPV51|HPV56|HPV16
-SYNTH_03,DONOR_1036,,,,,"{'day_interval': 19152, 'month_interval': 629}",,27.42,,63.45,,,Currently incomplete,4.81,,Cannot be determined,,,Negative,,,Equivocal,Cannot be determined,Positive,Not available,HPV73|HPV45|HPV66
-SYNTH_03,DONOR_1037,SPECIMEN_1037,,,,"{'day_interval': -8056, 'month_interval': -265}",,87.14,,39.78,,47.32,,11.16,,Not available,76.81,,Not applicable,,,Cannot be determined,Negative,Positive,Not applicable,HPV59|HPV58|HPV56
-SYNTH_03,DONOR_1038,,DIAG_1038,,,"{'day_interval': -6383, 'month_interval': -210}",,41.15,,13.15,,17.9,,34.22,,Not applicable,,,Cannot be determined,,,Cannot be determined,Equivocal,Negative,Not applicable,
-SYNTH_03,DONOR_1039,,,TREATMENT_2077,,"{'day_interval': 10888, 'month_interval': 357}",,87.22,,34.12,,39.34,,4.94,,Negative,,,,8.16,,Negative,,Cannot be determined,Negative,HPV45|HPV73|HPV66
-SYNTH_03,DONOR_1040,,,,FOLLOW_UP_0290,"{'day_interval': 9069, 'month_interval': 297}",,73.22,,95.54,,77.81,,,Not available,Positive,31.42,,Not available,14.62,,,,Positive,Cannot be determined,HPV31|HPV51|HPV35
-SYNTH_03,DONOR_1041,,,,,"{'day_interval': -20904, 'month_interval': -687}",,82.25,,62.33,,60.37,,36.49,,,62.3,,Positive,5.33,,Not applicable,Equivocal,Cannot be determined,Negative,HPV33|HPV51|HPV39
-SYNTH_03,DONOR_1042,SPECIMEN_1042,,,,"{'day_interval': 1266, 'month_interval': 41}",,68.58,,45.63,,50.63,,25.46,,Not applicable,,,Negative,,,Equivocal,Not available,Positive,Cannot be determined,HPV66|HPV56|HPV31
-SYNTH_03,DONOR_1043,,DIAG_1043,,,"{'day_interval': 1567, 'month_interval': 51}",,29.36,,18.69,,62.21,,23.02,,Cannot be determined,,,,46.3,,Not applicable,,Not applicable,Positive,HPV66|HPV18|HPV16
-SYNTH_03,DONOR_1044,,,TREATMENT_2087,,"{'day_interval': -11170, 'month_interval': -367}",,44.67,,,Currently incomplete,58.3,,82.69,,Cannot be determined,,,Not available,63.85,,Equivocal,Negative,Negative,Cannot be determined,HPV18|HPV39|HPV31
-SYNTH_03,DONOR_1045,,,,FOLLOW_UP_0295,"{'day_interval': 26216, 'month_interval': 861}",,50.97,,83.97,,,Not available,94.57,,Not applicable,,,Negative,,,Equivocal,Negative,Not applicable,Negative,HPV52|HPV45|HPV73
-SYNTH_03,DONOR_1046,,,,,"{'day_interval': 3959, 'month_interval': 130}",,17.31,,13.28,,8.31,,,Currently incomplete,Cannot be determined,,,Cannot be determined,,,Cannot be determined,Cannot be determined,Positive,Negative,HPV66|HPV39|HPV35
-SYNTH_03,DONOR_1047,SPECIMEN_1047,,,,,Currently incomplete,96.23,,53.69,,88.03,,70.64,,Positive,5.68,,Not available,99.67,,Not applicable,Cannot be determined,Negative,Cannot be determined,HPV39|HPV45|HPV68
-SYNTH_03,DONOR_1048,,DIAG_1048,,,"{'day_interval': -12622, 'month_interval': -415}",,75.85,,14.14,,16.28,,52.21,,Negative,,,Positive,6.12,,,,Cannot be determined,Positive,
-SYNTH_03,DONOR_1049,,,TREATMENT_2097,,"{'day_interval': 14665, 'month_interval': 481}",,41.03,,78.57,,13.74,,61.9,,Cannot be determined,,,,73.56,,,,Negative,Negative,HPV52|HPV31|HPV66
-SYNTH_03,DONOR_1050,,,,FOLLOW_UP_0300,"{'day_interval': -2297, 'month_interval': -76}",,82.73,,41.5,,20.73,,16.47,,Positive,32.11,,Not applicable,,,,Not applicable,Not available,Cannot be determined,HPV73|HPV31|HPV51
-SYNTH_03,DONOR_1051,,,,,"{'day_interval': -16213, 'month_interval': -533}",,52.3,,15.88,,59.7,,35.26,,Positive,24.39,,Negative,,,,,Not available,Not available,HPV31|HPV56|HPV59
-SYNTH_03,DONOR_1052,SPECIMEN_1052,,,,,Not available,,Not available,23.92,,60.83,,23.04,,Cannot be determined,,,Positive,19.36,,Equivocal,,Not available,Negative,HPV45|HPV16|HPV35
-SYNTH_03,DONOR_1053,,DIAG_1053,,,"{'day_interval': 1012, 'month_interval': 33}",,78.7,,37.56,,75.43,,23.06,,,56.05,,Positive,7.51,,Not applicable,Negative,Not applicable,Cannot be determined,HPV68|HPV18|HPV39
-SYNTH_03,DONOR_1054,,,TREATMENT_2107,,"{'day_interval': 1932, 'month_interval': 63}",,30.25,,45.0,,70.48,,2.54,,Not available,20.87,,Positive,3.05,,Not applicable,Not applicable,Positive,Positive,HPV58|HPV52|HPV56
-SYNTH_03,DONOR_1055,,,,FOLLOW_UP_0305,"{'day_interval': -4656, 'month_interval': -153}",,,Not available,,Currently incomplete,30.14,,88.63,,Negative,,,Negative,,,,,Cannot be determined,Not available,HPV68|HPV58|HPV35
-SYNTH_03,DONOR_1056,,,,,"{'day_interval': 25770, 'month_interval': 846}",,78.18,,48.18,,64.84,,36.2,,Negative,,,,58.89,,Not available,Equivocal,Negative,Negative,HPV39|HPV18|HPV35
-SYNTH_03,DONOR_1057,SPECIMEN_1057,,,,"{'day_interval': -15941, 'month_interval': -524}",,36.43,,95.52,,52.64,,0.44,,Not available,40.79,,Not available,86.1,,Equivocal,Negative,Negative,Not applicable,HPV66|HPV56|HPV16
-SYNTH_03,DONOR_1058,,DIAG_1058,,,"{'day_interval': -5739, 'month_interval': -189}",,87.75,,14.05,,,Not available,,Not available,,21.55,,Cannot be determined,,,Not available,Positive,Not available,Not applicable,HPV16|HPV18|HPV58
-SYNTH_03,DONOR_1059,,,TREATMENT_2117,,"{'day_interval': -4727, 'month_interval': -156}",,83.19,,86.87,,5.23,,78.05,,Cannot be determined,,,Not available,3.75,,,Positive,Not available,Not applicable,HPV56|HPV16|HPV66
-SYNTH_03,DONOR_1060,,,,FOLLOW_UP_0310,"{'day_interval': -3780, 'month_interval': -125}",,72.56,,,Not available,30.1,,42.74,,Not available,82.7,,Not applicable,,,Cannot be determined,Equivocal,Negative,Positive,
-SYNTH_03,DONOR_1061,,,,,"{'day_interval': 9671, 'month_interval': 317}",,97.56,,3.17,,74.73,,6.37,,Not applicable,,,Negative,,,Cannot be determined,,Not available,Positive,HPV59|HPV18|HPV45
-SYNTH_03,DONOR_1062,SPECIMEN_1062,,,,"{'day_interval': -11866, 'month_interval': -390}",,36.85,,49.08,,62.14,,61.23,,Negative,,,Not applicable,,,,Positive,Not applicable,Negative,HPV59|HPV51|HPV66
-SYNTH_03,DONOR_1063,,DIAG_1063,,,,Not available,68.47,,40.84,,69.85,,17.24,,Not available,86.55,,Positive,98.74,,,,Not applicable,Positive,HPV59|HPV45|HPV52
-SYNTH_03,DONOR_1064,,,TREATMENT_2127,,"{'day_interval': 6105, 'month_interval': 200}",,89.92,,49.06,,55.49,,19.32,,Negative,,,Not available,81.23,,Positive,Not available,Negative,Cannot be determined,HPV39|HPV16|HPV18
-SYNTH_03,DONOR_1065,,,,FOLLOW_UP_0315,"{'day_interval': -7417, 'month_interval': -244}",,94.03,,33.98,,56.9,,,Not available,,34.65,,,50.29,,Positive,Cannot be determined,Not available,Not applicable,HPV45|HPV52|HPV51
-SYNTH_03,DONOR_1066,,,,,"{'day_interval': 24291, 'month_interval': 798}",,62.46,,72.35,,72.45,,2.81,,Negative,,,,65.59,,Equivocal,,Negative,Positive,HPV39|HPV59|HPV18
-SYNTH_03,DONOR_1067,SPECIMEN_1067,,,,,Not available,60.44,,28.15,,4.19,,26.49,,Negative,,,Not available,29.46,,Positive,,Not available,Not available,HPV73|HPV52|HPV16
-SYNTH_03,DONOR_1068,,DIAG_1068,,,"{'day_interval': -4289, 'month_interval': -141}",,23.75,,,Currently incomplete,72.3,,22.63,,Negative,,,Negative,,,Equivocal,,Cannot be determined,Negative,HPV45|HPV16|HPV66
-SYNTH_03,DONOR_1069,,,TREATMENT_2137,,"{'day_interval': 13537, 'month_interval': 444}",,35.11,,45.45,,2.5,,97.46,,Not available,58.95,,,18.43,,,,Not applicable,Cannot be determined,HPV58|HPV18|HPV52
-SYNTH_03,DONOR_1070,,,,FOLLOW_UP_0320,"{'day_interval': -6008, 'month_interval': -198}",,,Currently incomplete,56.94,,8.91,,63.64,,Not applicable,,,Not available,36.26,,Negative,Negative,Negative,Positive,HPV45|HPV52|HPV59
-SYNTH_03,DONOR_1071,,,,,"{'day_interval': -13312, 'month_interval': -438}",,98.89,,20.15,,13.29,,19.6,,Cannot be determined,,,Not available,55.03,,Equivocal,Negative,Cannot be determined,Negative,
-SYNTH_03,DONOR_1072,SPECIMEN_1072,,,,,Currently incomplete,72.52,,3.7,,45.01,,76.51,,Cannot be determined,,,Cannot be determined,,,,Not available,Not available,Not applicable,HPV68|HPV16|HPV18
-SYNTH_03,DONOR_1073,,DIAG_1073,,,"{'day_interval': -12277, 'month_interval': -404}",,36.36,,13.64,,27.84,,34.08,,Not applicable,,,Not available,37.69,,Cannot be determined,Cannot be determined,Cannot be determined,Negative,HPV59|HPV16|HPV45
-SYNTH_03,DONOR_1074,,,TREATMENT_2147,,"{'day_interval': 22943, 'month_interval': 753}",,26.46,,31.01,,,Not available,94.28,,Negative,,,Not available,69.91,,Negative,,Not applicable,Positive,HPV35|HPV33|HPV58
-SYNTH_03,DONOR_1075,,,,FOLLOW_UP_0325,"{'day_interval': 20066, 'month_interval': 659}",,0.87,,37.42,,67.42,,21.85,,Positive,0.17,,Not available,15.0,,Cannot be determined,,Not applicable,Not available,HPV66|HPV58|HPV31
-SYNTH_03,DONOR_1076,,,,,,Currently incomplete,11.88,,59.85,,70.02,,70.65,,Not available,78.8,,Cannot be determined,,,Not available,Positive,Positive,Not applicable,HPV45|HPV39|HPV73
-SYNTH_03,DONOR_1077,SPECIMEN_1077,,,,"{'day_interval': 3602, 'month_interval': 118}",,67.62,,88.47,,76.49,,15.25,,Positive,8.27,,Not applicable,,,Not applicable,,Not available,Not applicable,HPV66|HPV68|HPV73
-SYNTH_03,DONOR_1078,,DIAG_1078,,,,Not available,53.23,,33.34,,42.49,,21.08,,Negative,,,Not available,50.48,,Cannot be determined,,Positive,Not applicable,HPV18|HPV58|HPV56
-SYNTH_03,DONOR_1079,,,TREATMENT_2157,,"{'day_interval': 26040, 'month_interval': 855}",,64.57,,37.28,,77.95,,,Not available,Positive,75.46,,,19.12,,Cannot be determined,,Not applicable,Positive,HPV16|HPV33|HPV18
-SYNTH_03,DONOR_1080,,,,FOLLOW_UP_0330,"{'day_interval': 8262, 'month_interval': 271}",,88.31,,32.13,,73.74,,49.22,,,54.67,,,71.62,,,Cannot be determined,Positive,Positive,HPV56|HPV66|HPV73
-SYNTH_03,DONOR_1081,,,,,"{'day_interval': 32256, 'month_interval': 1059}",,29.27,,92.27,,22.97,,,Not available,Not applicable,,,,14.45,,Equivocal,,Not available,Negative,
-SYNTH_03,DONOR_1082,SPECIMEN_1082,,,,"{'day_interval': -6166, 'month_interval': -203}",,,Currently incomplete,33.94,,71.15,,86.71,,Not applicable,,,Not applicable,,,,Positive,Negative,Negative,HPV18|HPV73|HPV35
-SYNTH_03,DONOR_1083,,DIAG_1083,,,"{'day_interval': 15470, 'month_interval': 508}",,12.61,,83.11,,22.26,,,Currently incomplete,,58.68,,Not available,45.51,,Not applicable,Equivocal,Cannot be determined,Positive,HPV35|HPV68|HPV73
-SYNTH_03,DONOR_1084,,,TREATMENT_2167,,,Not available,89.3,,83.96,,95.38,,60.63,,Positive,68.92,,Negative,,,,Positive,Not available,Not available,HPV35|HPV51|HPV18
-SYNTH_03,DONOR_1085,,,,FOLLOW_UP_0335,"{'day_interval': 31267, 'month_interval': 1027}",,,Currently incomplete,,Not available,98.29,,25.4,,Negative,,,Positive,86.27,,Negative,,Not applicable,Not applicable,HPV73|HPV31|HPV39
-SYNTH_03,DONOR_1086,,,,,"{'day_interval': 12384, 'month_interval': 406}",,24.87,,57.47,,28.12,,,Not available,,81.02,,Positive,98.68,,,,Positive,Negative,HPV33|HPV31|HPV45
-SYNTH_03,DONOR_1087,SPECIMEN_1087,,,,"{'day_interval': -8159, 'month_interval': -269}",,32.24,,15.68,,32.18,,20.57,,Negative,,,Not applicable,,,Not available,Negative,Not available,Negative,HPV58|HPV16|HPV66
-SYNTH_03,DONOR_1088,,DIAG_1088,,,"{'day_interval': 13755, 'month_interval': 451}",,15.29,,,Currently incomplete,1.9,,54.34,,Not available,34.31,,Not available,61.54,,Not applicable,,Not available,Positive,HPV59|HPV51|HPV52
-SYNTH_03,DONOR_1089,,,TREATMENT_2177,,"{'day_interval': 14708, 'month_interval': 483}",,20.14,,61.85,,39.82,,,Currently incomplete,Positive,79.07,,Positive,12.23,,Not available,Cannot be determined,Not applicable,Negative,
-SYNTH_03,DONOR_1090,,,,FOLLOW_UP_0340,"{'day_interval': 24446, 'month_interval': 803}",,7.84,,,Not available,13.22,,15.26,,Not available,84.92,,Not applicable,,,Positive,Not applicable,Not available,Not applicable,HPV66|HPV45|HPV39
-SYNTH_03,DONOR_1091,,,,,"{'day_interval': 3213, 'month_interval': 105}",,80.79,,66.37,,7.07,,58.48,,Cannot be determined,,,Not available,65.28,,,Not available,Cannot be determined,Positive,HPV39|HPV58|HPV35
-SYNTH_03,DONOR_1092,SPECIMEN_1092,,,,"{'day_interval': 12930, 'month_interval': 424}",,78.33,,8.26,,72.84,,59.5,,Cannot be determined,,,Positive,70.16,,Positive,Equivocal,Not applicable,Cannot be determined,HPV39|HPV68|HPV66
-SYNTH_03,DONOR_1093,,DIAG_1093,,,"{'day_interval': 24810, 'month_interval': 815}",,12.73,,17.1,,90.83,,11.74,,Not available,96.89,,Positive,24.33,,,Not available,Negative,Not applicable,HPV39|HPV52|HPV18
-SYNTH_03,DONOR_1094,,,TREATMENT_2187,,,Not available,89.16,,45.11,,73.07,,48.58,,Negative,,,Negative,,,Not applicable,,Cannot be determined,Not applicable,HPV66|HPV18|HPV39
-SYNTH_03,DONOR_1095,,,,FOLLOW_UP_0345,"{'day_interval': -2682, 'month_interval': -89}",,,Currently incomplete,97.91,,2.67,,14.21,,Not applicable,,,Not available,28.91,,Negative,Not available,Cannot be determined,Positive,HPV45|HPV39|HPV59
-SYNTH_03,DONOR_1096,,,,,"{'day_interval': 7244, 'month_interval': 238}",,,Currently incomplete,23.34,,,Not available,28.56,,Not available,70.23,,Not applicable,,,Negative,Negative,Negative,Not available,HPV18|HPV31|HPV56
-SYNTH_03,DONOR_1097,SPECIMEN_1097,,,,"{'day_interval': -1218, 'month_interval': -41}",,15.97,,47.7,,10.56,,55.05,,Positive,14.27,,Positive,57.98,,Not applicable,Not available,Not applicable,Not available,HPV31|HPV58|HPV73
-SYNTH_03,DONOR_1098,,DIAG_1098,,,"{'day_interval': -2565, 'month_interval': -85}",,17.55,,53.8,,87.27,,78.93,,Negative,,,Not applicable,,,,Negative,Negative,Cannot be determined,
-SYNTH_03,DONOR_1099,,,TREATMENT_2197,,"{'day_interval': 675, 'month_interval': 22}",,96.78,,65.23,,88.4,,,Currently incomplete,,65.22,,Not applicable,,,,Negative,Positive,Negative,HPV58|HPV16|HPV45
-SYNTH_03,DONOR_1100,,,,FOLLOW_UP_0350,"{'day_interval': 11647, 'month_interval': 382}",,69.43,,28.86,,60.51,,,Not available,Negative,,,Not applicable,,,,,Not available,Cannot be determined,HPV45|HPV56|HPV59
-SYNTH_03,DONOR_1101,,,,,,Not available,27.79,,96.89,,29.78,,,Not available,Cannot be determined,,,Cannot be determined,,,Negative,,Positive,Cannot be determined,HPV73|HPV56|HPV16
-SYNTH_03,DONOR_1102,SPECIMEN_1102,,,,,Not available,34.3,,,Not available,,Not available,18.62,,Not available,81.19,,Not available,96.6,,Equivocal,,Negative,Cannot be determined,
-SYNTH_03,DONOR_1103,,DIAG_1103,,,"{'day_interval': -16354, 'month_interval': -538}",,13.68,,18.05,,82.66,,19.13,,Positive,33.97,,Cannot be determined,,,Equivocal,Positive,Cannot be determined,Not available,HPV66|HPV31|HPV39
-SYNTH_03,DONOR_1104,,,TREATMENT_2207,,"{'day_interval': -18288, 'month_interval': -601}",,4.71,,10.81,,85.44,,62.38,,Cannot be determined,,,Positive,57.86,,Positive,Positive,Not available,Not applicable,HPV33|HPV45|HPV59
-SYNTH_03,DONOR_1105,,,,FOLLOW_UP_0355,"{'day_interval': -13344, 'month_interval': -439}",,19.32,,46.26,,94.12,,40.08,,Cannot be determined,,,Negative,,,Negative,,Negative,Not available,HPV51|HPV66|HPV18
-SYNTH_03,DONOR_1106,,,,,"{'day_interval': 20805, 'month_interval': 683}",,98.84,,52.0,,,Not available,64.92,,Cannot be determined,,,Cannot be determined,,,,Equivocal,Negative,Negative,HPV58|HPV73|HPV18
-SYNTH_03,DONOR_1107,SPECIMEN_1107,,,,"{'day_interval': 10038, 'month_interval': 329}",,6.43,,79.95,,41.42,,20.85,,Negative,,,Negative,,,Equivocal,Positive,Positive,Not applicable,HPV33|HPV68|HPV18
-SYNTH_03,DONOR_1108,,DIAG_1108,,,,Currently incomplete,58.5,,,Currently incomplete,46.71,,27.42,,Negative,,,,29.84,,,Equivocal,Negative,Positive,HPV31|HPV51|HPV39
-SYNTH_03,DONOR_1109,,,TREATMENT_2217,,"{'day_interval': -15050, 'month_interval': -495}",,58.75,,49.84,,17.11,,25.41,,Not available,95.79,,Not applicable,,,,Positive,Not applicable,Negative,HPV52|HPV16|HPV68
-SYNTH_03,DONOR_1110,,,,FOLLOW_UP_0360,"{'day_interval': 7724, 'month_interval': 253}",,27.97,,93.55,,51.78,,24.49,,Not available,8.81,,,94.21,,Equivocal,Not applicable,Not applicable,Negative,HPV52|HPV18|HPV51
-SYNTH_03,DONOR_1111,,,,,"{'day_interval': 7845, 'month_interval': 257}",,10.68,,65.87,,55.94,,33.71,,,8.7,,,15.78,,Not available,Not applicable,Positive,Cannot be determined,HPV56|HPV58|HPV39
-SYNTH_03,DONOR_1112,SPECIMEN_1112,,,,"{'day_interval': 7264, 'month_interval': 238}",,,Not available,94.56,,44.5,,52.04,,Not available,41.04,,Not applicable,,,,,Not applicable,Not available,HPV16|HPV35|HPV58
-SYNTH_03,DONOR_1113,,DIAG_1113,,,"{'day_interval': 8135, 'month_interval': 267}",,96.1,,37.97,,87.78,,89.16,,Positive,48.66,,Not available,24.94,,,Not available,Negative,Negative,HPV59|HPV33|HPV35
-SYNTH_03,DONOR_1114,,,TREATMENT_2227,,,Not available,40.26,,81.14,,89.7,,,Not available,Not available,69.61,,Positive,28.9,,Not applicable,Equivocal,Positive,Positive,HPV39|HPV68|HPV31
-SYNTH_03,DONOR_1115,,,,FOLLOW_UP_0365,,Not available,17.66,,9.21,,16.9,,90.35,,Positive,48.71,,Negative,,,,Not applicable,Not available,Cannot be determined,HPV58|HPV66|HPV31
-SYNTH_03,DONOR_1116,,,,,"{'day_interval': 13425, 'month_interval': 441}",,57.95,,66.26,,83.3,,9.11,,Positive,38.63,,Cannot be determined,,,Positive,Positive,Not applicable,Not available,HPV16|HPV31|HPV35
-SYNTH_03,DONOR_1117,SPECIMEN_1117,,,,,Currently incomplete,48.26,,45.82,,15.84,,23.86,,Not available,89.97,,,56.37,,Not available,,Not applicable,Positive,HPV35|HPV52|HPV31
-SYNTH_03,DONOR_1118,,DIAG_1118,,,"{'day_interval': 16431, 'month_interval': 539}",,30.78,,45.32,,48.39,,41.16,,Positive,88.19,,Negative,,,Negative,Cannot be determined,Positive,Positive,HPV31|HPV18|HPV66
-SYNTH_03,DONOR_1119,,,TREATMENT_2237,,"{'day_interval': 29442, 'month_interval': 967}",,,Currently incomplete,74.82,,10.62,,5.1,,,81.99,,Cannot be determined,,,Not applicable,Equivocal,Positive,Not available,HPV73|HPV58|HPV56
-SYNTH_03,DONOR_1120,,,,FOLLOW_UP_0370,"{'day_interval': 29897, 'month_interval': 982}",,83.18,,13.92,,2.36,,95.03,,Positive,83.39,,Positive,15.99,,Equivocal,,Not applicable,Not available,HPV73|HPV39|HPV33
-SYNTH_03,DONOR_1121,,,,,"{'day_interval': 27390, 'month_interval': 899}",,57.84,,90.53,,,Not available,93.37,,Negative,,,Cannot be determined,,,Cannot be determined,,Positive,Cannot be determined,HPV16|HPV45|HPV68
-SYNTH_03,DONOR_1122,SPECIMEN_1122,,,,,Currently incomplete,42.83,,46.36,,5.38,,38.38,,Not available,36.74,,Positive,11.57,,Equivocal,Negative,Negative,Not applicable,
-SYNTH_03,DONOR_1123,,DIAG_1123,,,,Currently incomplete,65.14,,20.02,,68.14,,74.53,,Negative,,,Positive,34.75,,Not applicable,Positive,Positive,Not available,HPV56|HPV59|HPV31
-SYNTH_03,DONOR_1124,,,TREATMENT_2247,,"{'day_interval': -16488, 'month_interval': -542}",,55.74,,,Currently incomplete,38.87,,21.6,,Not applicable,,,,34.43,,Negative,Equivocal,Positive,Cannot be determined,HPV52|HPV31|HPV33
-SYNTH_03,DONOR_1125,,,,FOLLOW_UP_0375,"{'day_interval': 9922, 'month_interval': 325}",,80.13,,,Currently incomplete,50.0,,54.05,,Cannot be determined,,,Negative,,,Not available,,Positive,Not applicable,HPV31|HPV35|HPV58
-SYNTH_04,DONOR_1501,,,,,"{'day_interval': 760, 'month_interval': 24}",,9.82,,48.1,,40.55,,32.88,,Negative,,,Positive,17.94,,Equivocal,Not available,Negative,Positive,HPV59|HPV66|HPV39
-SYNTH_04,DONOR_1502,SPECIMEN_1502,,,,"{'day_interval': -8384, 'month_interval': -276}",,41.09,,,Currently incomplete,85.69,,53.65,,,34.1,,Positive,82.77,,Positive,Not applicable,Cannot be determined,Cannot be determined,HPV66|HPV35|HPV56
-SYNTH_04,DONOR_1503,,DIAG_1503,,,"{'day_interval': 6141, 'month_interval': 201}",,48.56,,75.69,,74.02,,92.86,,Not applicable,,,Not applicable,,,Cannot be determined,Negative,Negative,Cannot be determined,HPV68|HPV31|HPV18
-SYNTH_04,DONOR_1504,,,TREATMENT_3007,,"{'day_interval': 7612, 'month_interval': 250}",,6.18,,2.55,,23.59,,58.95,,Cannot be determined,,,Not available,53.91,,Equivocal,Negative,Negative,Not applicable,HPV35|HPV31|HPV51
-SYNTH_04,DONOR_1505,,,,FOLLOW_UP_0380,"{'day_interval': -5125, 'month_interval': -169}",,73.93,,73.06,,49.3,,88.11,,Negative,,,,79.72,,Negative,Negative,Not available,Not applicable,HPV33|HPV18|HPV16
-SYNTH_04,DONOR_1506,,,,,"{'day_interval': -2000, 'month_interval': -66}",,14.42,,9.2,,16.25,,29.51,,,66.84,,Not applicable,,,Negative,Equivocal,Not available,Not applicable,
-SYNTH_04,DONOR_1507,SPECIMEN_1507,,,,"{'day_interval': 20848, 'month_interval': 684}",,4.2,,51.2,,,Currently incomplete,91.9,,Cannot be determined,,,Negative,,,Positive,Not available,Positive,Not applicable,HPV66|HPV16|HPV58
-SYNTH_04,DONOR_1508,,DIAG_1508,,,"{'day_interval': 9051, 'month_interval': 297}",,60.66,,52.26,,78.84,,86.83,,Cannot be determined,,,Positive,39.24,,Negative,Positive,Positive,Not available,HPV31|HPV35|HPV52
-SYNTH_04,DONOR_1509,,,TREATMENT_3017,,"{'day_interval': -3110, 'month_interval': -103}",,,Not available,20.55,,15.31,,,Not available,,1.24,,,31.13,,Not applicable,,Negative,Negative,HPV59|HPV73|HPV56
-SYNTH_04,DONOR_1510,,,,FOLLOW_UP_0385,"{'day_interval': -6263, 'month_interval': -206}",,85.59,,83.59,,93.25,,17.46,,Not available,49.8,,,98.65,,Equivocal,,Positive,Positive,HPV45|HPV52|HPV68
-SYNTH_04,DONOR_1511,,,,,"{'day_interval': 5972, 'month_interval': 196}",,45.91,,58.18,,13.98,,29.53,,Negative,,,,53.47,,Negative,Positive,Positive,Not available,HPV16|HPV33|HPV56
-SYNTH_04,DONOR_1512,SPECIMEN_1512,,,,"{'day_interval': -3338, 'month_interval': -110}",,35.0,,23.69,,98.55,,67.87,,,65.88,,Cannot be determined,,,Not available,Positive,Negative,Not available,HPV39|HPV31|HPV73
-SYNTH_04,DONOR_1513,,DIAG_1513,,,"{'day_interval': 918, 'month_interval': 30}",,,Not available,49.41,,70.66,,48.48,,Not applicable,,,Positive,76.87,,Not available,Cannot be determined,Positive,Positive,HPV45|HPV51|HPV31
-SYNTH_04,DONOR_1514,,,TREATMENT_3027,,"{'day_interval': 22753, 'month_interval': 747}",,2.08,,10.7,,30.34,,23.34,,,76.04,,Cannot be determined,,,,,Positive,Not applicable,HPV58|HPV18|HPV16
-SYNTH_04,DONOR_1515,,,,FOLLOW_UP_0390,"{'day_interval': 1637, 'month_interval': 53}",,5.72,,96.6,,2.14,,94.83,,Cannot be determined,,,,75.33,,Not applicable,Cannot be determined,Positive,Not available,HPV66|HPV18|HPV33
-SYNTH_04,DONOR_1516,,,,,"{'day_interval': -12696, 'month_interval': -418}",,19.36,,,Not available,71.65,,81.63,,Cannot be determined,,,Not available,45.01,,,Not applicable,Negative,Not applicable,HPV18|HPV68|HPV66
-SYNTH_04,DONOR_1517,SPECIMEN_1517,,,,"{'day_interval': 9771, 'month_interval': 321}",,96.45,,21.55,,91.87,,39.03,,Not available,94.82,,Not available,46.63,,Not available,Not applicable,Positive,Cannot be determined,HPV73|HPV52|HPV68
-SYNTH_04,DONOR_1518,,DIAG_1518,,,"{'day_interval': 30277, 'month_interval': 994}",,9.53,,34.38,,33.25,,13.32,,Cannot be determined,,,Cannot be determined,,,Not available,Not available,Positive,Positive,HPV58|HPV39|HPV73
-SYNTH_04,DONOR_1519,,,TREATMENT_3037,,"{'day_interval': -14635, 'month_interval': -481}",,91.76,,15.38,,,Currently incomplete,51.73,,Not applicable,,,Cannot be determined,,,,Equivocal,Not applicable,Cannot be determined,HPV73|HPV31|HPV59
-SYNTH_04,DONOR_1520,,,,FOLLOW_UP_0395,"{'day_interval': 25399, 'month_interval': 834}",,69.56,,1.09,,96.41,,,Not available,Cannot be determined,,,Not available,89.27,,,Not available,Cannot be determined,Not applicable,HPV18|HPV31|HPV39
-SYNTH_04,DONOR_1521,,,,,"{'day_interval': -4647, 'month_interval': -153}",,58.22,,,Not available,37.19,,15.83,,Not available,11.12,,Cannot be determined,,,,Not applicable,Not available,Cannot be determined,HPV52|HPV66|HPV56
-SYNTH_04,DONOR_1522,SPECIMEN_1522,,,,"{'day_interval': 16522, 'month_interval': 542}",,89.86,,60.23,,,Currently incomplete,23.04,,Not applicable,,,Negative,,,Positive,Equivocal,Not applicable,Negative,HPV52|HPV33|HPV16
-SYNTH_04,DONOR_1523,,DIAG_1523,,,"{'day_interval': -11253, 'month_interval': -370}",,83.5,,24.16,,10.75,,,Not available,Not applicable,,,Not applicable,,,Cannot be determined,Equivocal,Negative,Positive,HPV45|HPV16|HPV18
-SYNTH_04,DONOR_1524,,,TREATMENT_3047,,"{'day_interval': 13849, 'month_interval': 455}",,39.03,,97.1,,91.96,,89.61,,,98.7,,Negative,,,Not available,Equivocal,Not available,Positive,HPV33|HPV16|HPV35
-SYNTH_04,DONOR_1525,,,,FOLLOW_UP_0400,"{'day_interval': -5695, 'month_interval': -188}",,93.58,,62.63,,0.61,,7.28,,,53.84,,Negative,,,,Negative,Not applicable,Cannot be determined,HPV35|HPV73|HPV66
-SYNTH_04,DONOR_1526,,,,,,Not available,0.67,,22.66,,22.82,,36.11,,Not available,13.25,,Not applicable,,,Equivocal,,Positive,Not applicable,HPV56|HPV45|HPV16
-SYNTH_04,DONOR_1527,SPECIMEN_1527,,,,"{'day_interval': 13500, 'month_interval': 443}",,92.0,,,Currently incomplete,63.49,,68.12,,Positive,0.68,,Positive,83.88,,Not available,Equivocal,Not available,Not applicable,HPV73|HPV39|HPV35
-SYNTH_04,DONOR_1528,,DIAG_1528,,,"{'day_interval': 464, 'month_interval': 15}",,85.43,,65.45,,40.57,,80.39,,Cannot be determined,,,Cannot be determined,,,Positive,Not available,Cannot be determined,Not applicable,HPV31|HPV52|HPV68
-SYNTH_04,DONOR_1529,,,TREATMENT_3057,,,Not available,81.33,,54.63,,42.97,,90.23,,Positive,23.22,,,93.6,,Not applicable,Positive,Cannot be determined,Negative,HPV31|HPV68|HPV51
-SYNTH_04,DONOR_1530,,,,FOLLOW_UP_0405,"{'day_interval': -5907, 'month_interval': -195}",,33.85,,19.35,,4.78,,3.69,,Negative,,,Not available,92.01,,Equivocal,Not applicable,Not available,Cannot be determined,HPV31|HPV52|HPV73
-SYNTH_04,DONOR_1531,,,,,,Currently incomplete,93.47,,80.74,,,Currently incomplete,25.68,,Cannot be determined,,,Not applicable,,,,Not available,Positive,Not applicable,HPV39|HPV66|HPV51
-SYNTH_04,DONOR_1532,SPECIMEN_1532,,,,"{'day_interval': 14416, 'month_interval': 473}",,56.73,,80.09,,79.7,,81.55,,Not available,69.59,,Negative,,,Not applicable,Cannot be determined,Not applicable,Positive,HPV45|HPV59|HPV68
-SYNTH_04,DONOR_1533,,DIAG_1533,,,"{'day_interval': 2781, 'month_interval': 91}",,90.15,,16.26,,2.97,,96.12,,Positive,57.78,,Positive,6.71,,Not applicable,Not applicable,Negative,Not available,HPV56|HPV16|HPV59
-SYNTH_04,DONOR_1534,,,TREATMENT_3067,,"{'day_interval': 28876, 'month_interval': 948}",,18.13,,73.94,,44.66,,36.39,,,45.62,,Cannot be determined,,,Positive,Cannot be determined,Not applicable,Negative,HPV31|HPV66|HPV59
-SYNTH_04,DONOR_1535,,,,FOLLOW_UP_0410,"{'day_interval': 25445, 'month_interval': 835}",,48.19,,99.57,,52.02,,,Currently incomplete,Not available,64.09,,Cannot be determined,,,,Cannot be determined,Negative,Cannot be determined,HPV16|HPV66|HPV18
-SYNTH_04,DONOR_1536,,,,,"{'day_interval': 30349, 'month_interval': 997}",,94.06,,83.47,,14.13,,45.98,,Positive,26.14,,Not available,90.28,,Cannot be determined,Not available,Cannot be determined,Negative,HPV56|HPV68|HPV39
-SYNTH_04,DONOR_1537,SPECIMEN_1537,,,,"{'day_interval': -13657, 'month_interval': -449}",,6.63,,,Not available,31.94,,61.62,,,41.47,,Not applicable,,,Cannot be determined,Positive,Positive,Negative,HPV31|HPV73|HPV35
-SYNTH_04,DONOR_1538,,DIAG_1538,,,"{'day_interval': -2147, 'month_interval': -71}",,17.92,,64.96,,86.17,,1.52,,,68.9,,Cannot be determined,,,,Cannot be determined,Negative,Not applicable,HPV59|HPV52|HPV58
-SYNTH_04,DONOR_1539,,,TREATMENT_3077,,"{'day_interval': -8970, 'month_interval': -295}",,73.2,,52.98,,46.59,,2.29,,Positive,2.48,,Cannot be determined,,,Not available,Not available,Positive,Not applicable,HPV16|HPV35|HPV66
-SYNTH_04,DONOR_1540,,,,FOLLOW_UP_0415,"{'day_interval': 7551, 'month_interval': 248}",,5.35,,38.76,,82.04,,90.09,,Not applicable,,,Positive,67.4,,Not applicable,Equivocal,Not applicable,Positive,HPV51|HPV35|HPV68
-SYNTH_04,DONOR_1541,,,,,"{'day_interval': -2335, 'month_interval': -77}",,83.67,,65.6,,9.87,,18.8,,Positive,71.05,,Negative,,,Positive,Equivocal,Cannot be determined,Positive,HPV33|HPV51|HPV58
-SYNTH_04,DONOR_1542,SPECIMEN_1542,,,,"{'day_interval': -2681, 'month_interval': -89}",,32.27,,92.87,,19.21,,61.21,,Positive,61.39,,Negative,,,Cannot be determined,Negative,Not available,Cannot be determined,HPV66|HPV73|HPV56
-SYNTH_04,DONOR_1543,,DIAG_1543,,,"{'day_interval': 13458, 'month_interval': 442}",,14.7,,95.3,,,Not available,96.45,,Negative,,,Positive,37.26,,Positive,Negative,Positive,Not applicable,HPV68|HPV35|HPV51
-SYNTH_04,DONOR_1544,,,TREATMENT_3087,,"{'day_interval': -8242, 'month_interval': -271}",,22.4,,,Not available,32.87,,5.58,,Cannot be determined,,,Positive,18.29,,,Negative,Positive,Positive,HPV56|HPV66|HPV16
-SYNTH_04,DONOR_1545,,,,FOLLOW_UP_0420,"{'day_interval': 15477, 'month_interval': 508}",,62.35,,,Not available,45.78,,85.64,,Not available,67.38,,,67.19,,Negative,Not available,Negative,Positive,HPV35|HPV51|HPV73
-SYNTH_04,DONOR_1546,,,,,"{'day_interval': -6659, 'month_interval': -219}",,16.28,,95.24,,46.34,,4.09,,Not applicable,,,,34.37,,,,Cannot be determined,Cannot be determined,
-SYNTH_04,DONOR_1547,SPECIMEN_1547,,,,"{'day_interval': 32833, 'month_interval': 1078}",,45.04,,88.77,,,Currently incomplete,89.3,,Negative,,,Positive,9.61,,Not available,Not applicable,Positive,Not available,HPV51|HPV59|HPV35
-SYNTH_04,DONOR_1548,,DIAG_1548,,,"{'day_interval': -11596, 'month_interval': -381}",,,Not available,6.12,,57.12,,24.2,,Not applicable,,,Cannot be determined,,,,,Cannot be determined,Negative,HPV45|HPV68|HPV52
-SYNTH_04,DONOR_1549,,,TREATMENT_3097,,"{'day_interval': -12751, 'month_interval': -419}",,30.55,,62.69,,93.45,,89.12,,Not available,34.96,,,24.66,,Positive,,Not available,Positive,
-SYNTH_04,DONOR_1550,,,,FOLLOW_UP_0425,"{'day_interval': 6906, 'month_interval': 226}",,31.87,,72.69,,9.22,,,Currently incomplete,Cannot be determined,,,Cannot be determined,,,Positive,Positive,Negative,Positive,
-SYNTH_04,DONOR_1551,,,,,"{'day_interval': 18138, 'month_interval': 595}",,17.38,,37.83,,23.98,,66.7,,Positive,12.72,,,47.0,,,,Positive,Not available,HPV16|HPV56|HPV66
-SYNTH_04,DONOR_1552,SPECIMEN_1552,,,,"{'day_interval': 4262, 'month_interval': 140}",,69.92,,22.05,,16.66,,47.44,,,53.98,,Not available,80.24,,Equivocal,Cannot be determined,Positive,Positive,HPV66|HPV58|HPV33
-SYNTH_04,DONOR_1553,,DIAG_1553,,,"{'day_interval': -9670, 'month_interval': -318}",,20.41,,18.72,,15.63,,36.81,,Not applicable,,,Not available,6.13,,Not available,Equivocal,Positive,Not applicable,
-SYNTH_04,DONOR_1554,,,TREATMENT_3107,,,Not available,50.41,,,Currently incomplete,83.26,,97.55,,Not available,61.92,,,19.16,,Not applicable,Negative,Negative,Cannot be determined,HPV35|HPV31|HPV66
-SYNTH_04,DONOR_1555,,,,FOLLOW_UP_0430,,Currently incomplete,54.15,,,Not available,,Not available,96.55,,Positive,60.1,,Not applicable,,,Not available,Cannot be determined,Not available,Not available,HPV35|HPV33|HPV68
-SYNTH_04,DONOR_1556,,,,,"{'day_interval': -992, 'month_interval': -33}",,55.26,,69.0,,93.82,,64.75,,Cannot be determined,,,Cannot be determined,,,Negative,,Not available,Positive,HPV66|HPV52|HPV68
-SYNTH_04,DONOR_1557,SPECIMEN_1557,,,,"{'day_interval': 17381, 'month_interval': 571}",,,Not available,27.13,,11.43,,24.63,,Not applicable,,,Not applicable,,,,Negative,Positive,Positive,HPV33|HPV68|HPV45
-SYNTH_04,DONOR_1558,,DIAG_1558,,,"{'day_interval': -11514, 'month_interval': -379}",,23.07,,94.04,,48.98,,,Not available,Positive,4.41,,Cannot be determined,,,Not available,Not applicable,Not available,Positive,HPV51|HPV68|HPV58
-SYNTH_04,DONOR_1559,,,TREATMENT_3117,,"{'day_interval': 10444, 'month_interval': 343}",,40.06,,0.73,,94.62,,68.81,,Not applicable,,,Positive,69.0,,Negative,Positive,Cannot be determined,Cannot be determined,HPV35|HPV59|HPV73
-SYNTH_04,DONOR_1560,,,,FOLLOW_UP_0435,"{'day_interval': 28659, 'month_interval': 941}",,,Currently incomplete,97.26,,57.64,,14.67,,,25.72,,Negative,,,Not available,Positive,Positive,Negative,HPV33|HPV45|HPV18
-SYNTH_04,DONOR_1561,,,,,"{'day_interval': 19585, 'month_interval': 643}",,14.01,,67.29,,65.58,,68.95,,,27.08,,Cannot be determined,,,Negative,Cannot be determined,Not applicable,Cannot be determined,HPV73|HPV52|HPV68
-SYNTH_04,DONOR_1562,SPECIMEN_1562,,,,"{'day_interval': 21820, 'month_interval': 716}",,4.39,,58.63,,4.34,,74.65,,Cannot be determined,,,Not applicable,,,Not available,,Cannot be determined,Not applicable,HPV18|HPV45|HPV31
-SYNTH_04,DONOR_1563,,DIAG_1563,,,"{'day_interval': -3762, 'month_interval': -124}",,59.61,,52.27,,29.41,,78.39,,,52.47,,Not applicable,,,,Cannot be determined,Positive,Cannot be determined,HPV52|HPV31|HPV73
-SYNTH_04,DONOR_1564,,,TREATMENT_3127,,"{'day_interval': -5679, 'month_interval': -187}",,61.97,,58.58,,59.85,,,Not available,Negative,,,Not applicable,,,Negative,,Cannot be determined,Not applicable,HPV18|HPV73|HPV56
-SYNTH_04,DONOR_1565,,,,FOLLOW_UP_0440,"{'day_interval': -7147, 'month_interval': -235}",,24.94,,86.68,,29.73,,49.59,,,12.51,,Cannot be determined,,,Equivocal,Negative,Negative,Positive,
-SYNTH_04,DONOR_1566,,,,,"{'day_interval': 11112, 'month_interval': 365}",,76.09,,29.5,,46.18,,3.3,,Cannot be determined,,,Positive,75.19,,Not available,Equivocal,Not applicable,Cannot be determined,
-SYNTH_04,DONOR_1567,SPECIMEN_1567,,,,,Currently incomplete,47.01,,29.06,,10.8,,64.62,,Not applicable,,,Not applicable,,,Positive,,Negative,Not available,HPV58|HPV35|HPV66
-SYNTH_04,DONOR_1568,,DIAG_1568,,,"{'day_interval': 20314, 'month_interval': 667}",,96.21,,95.58,,35.38,,91.58,,Negative,,,Cannot be determined,,,Positive,Positive,Cannot be determined,Not available,HPV35|HPV58|HPV18
-SYNTH_04,DONOR_1569,,,TREATMENT_3137,,"{'day_interval': 30679, 'month_interval': 1007}",,82.2,,66.89,,96.55,,83.28,,Positive,80.65,,Positive,25.29,,,Cannot be determined,Negative,Not available,HPV73|HPV51|HPV45
-SYNTH_04,DONOR_1570,,,,FOLLOW_UP_0445,,Currently incomplete,68.33,,41.89,,,Currently incomplete,,Not available,Positive,45.29,,Cannot be determined,,,,,Positive,Positive,HPV16|HPV51|HPV45
-SYNTH_04,DONOR_1571,,,,,"{'day_interval': 11874, 'month_interval': 390}",,55.27,,35.14,,16.23,,5.83,,Cannot be determined,,,Not applicable,,,Positive,Cannot be determined,Negative,Negative,HPV45|HPV56|HPV66
-SYNTH_04,DONOR_1572,SPECIMEN_1572,,,,"{'day_interval': 23828, 'month_interval': 782}",,80.18,,6.42,,46.07,,84.26,,Positive,51.32,,Negative,,,Not applicable,Cannot be determined,Cannot be determined,Not available,
-SYNTH_04,DONOR_1573,,DIAG_1573,,,"{'day_interval': 28062, 'month_interval': 921}",,74.51,,6.88,,34.54,,93.57,,Not applicable,,,Not available,22.78,,Negative,Positive,Cannot be determined,Negative,HPV51|HPV52|HPV33
-SYNTH_04,DONOR_1574,,,TREATMENT_3147,,"{'day_interval': -12859, 'month_interval': -423}",,74.24,,2.62,,90.72,,70.07,,Not applicable,,,,74.57,,,,Cannot be determined,Positive,HPV39|HPV31|HPV58
-SYNTH_04,DONOR_1575,,,,FOLLOW_UP_0450,"{'day_interval': -6459, 'month_interval': -213}",,44.4,,5.24,,,Not available,62.9,,Negative,,,Not applicable,,,Cannot be determined,,Positive,Cannot be determined,HPV66|HPV51|HPV52
-SYNTH_04,DONOR_1576,,,,,,Currently incomplete,27.84,,9.16,,96.86,,26.97,,Not applicable,,,Negative,,,Equivocal,Cannot be determined,Not available,Negative,HPV56|HPV52|HPV35
-SYNTH_04,DONOR_1577,SPECIMEN_1577,,,,"{'day_interval': 32642, 'month_interval': 1072}",,60.01,,2.94,,,Not available,46.07,,Not applicable,,,Positive,11.79,,Not applicable,,Not applicable,Positive,HPV45|HPV39|HPV31
-SYNTH_04,DONOR_1578,,DIAG_1578,,,"{'day_interval': 8192, 'month_interval': 269}",,14.23,,,Not available,48.36,,2.65,,Negative,,,,64.64,,Not applicable,Positive,Negative,Not available,HPV16|HPV66|HPV68
-SYNTH_04,DONOR_1579,,,TREATMENT_3157,,"{'day_interval': -10027, 'month_interval': -330}",,8.36,,67.01,,46.06,,84.19,,Negative,,,,93.41,,,,Not applicable,Not applicable,HPV33|HPV45|HPV66
-SYNTH_04,DONOR_1580,,,,FOLLOW_UP_0455,"{'day_interval': 3309, 'month_interval': 108}",,67.18,,12.38,,61.3,,14.71,,Cannot be determined,,,Not applicable,,,,Negative,Negative,Positive,HPV51|HPV16|HPV35
-SYNTH_04,DONOR_1581,,,,,"{'day_interval': 25884, 'month_interval': 850}",,31.83,,15.24,,,Not available,10.86,,Cannot be determined,,,,45.82,,Negative,,Negative,Positive,HPV51|HPV58|HPV52
-SYNTH_04,DONOR_1582,SPECIMEN_1582,,,,,Currently incomplete,10.13,,1.58,,39.91,,97.47,,Not available,24.35,,Negative,,,Cannot be determined,Equivocal,Not applicable,Cannot be determined,HPV52|HPV16|HPV58
-SYNTH_04,DONOR_1583,,DIAG_1583,,,"{'day_interval': -14557, 'month_interval': -479}",,49.85,,64.46,,33.14,,85.73,,Cannot be determined,,,Cannot be determined,,,,Not available,Not applicable,Positive,HPV18|HPV35|HPV16
-SYNTH_04,DONOR_1584,,,TREATMENT_3167,,,Currently incomplete,56.74,,99.7,,71.78,,76.01,,Positive,93.34,,Negative,,,,,Negative,Positive,HPV59|HPV39|HPV16
-SYNTH_04,DONOR_1585,,,,FOLLOW_UP_0460,"{'day_interval': -15188, 'month_interval': -500}",,46.48,,97.57,,42.85,,40.21,,Cannot be determined,,,,90.93,,,Positive,Not available,Not available,
-SYNTH_04,DONOR_1586,,,,,"{'day_interval': 8525, 'month_interval': 280}",,33.72,,75.26,,79.04,,81.65,,Not available,68.97,,Not available,56.33,,Positive,Negative,Positive,Not applicable,HPV58|HPV52|HPV35
-SYNTH_04,DONOR_1587,SPECIMEN_1587,,,,"{'day_interval': 12184, 'month_interval': 400}",,52.17,,64.71,,94.66,,88.34,,Not available,94.88,,Not available,50.51,,,Negative,Not available,Negative,HPV16|HPV58|HPV56
-SYNTH_04,DONOR_1588,,DIAG_1588,,,"{'day_interval': 10986, 'month_interval': 360}",,16.39,,23.0,,9.15,,71.19,,Not applicable,,,Not applicable,,,Positive,Not available,Negative,Not available,HPV59|HPV68|HPV73
-SYNTH_04,DONOR_1589,,,TREATMENT_3177,,"{'day_interval': -11627, 'month_interval': -383}",,67.46,,55.86,,,Not available,15.9,,Positive,32.8,,Not applicable,,,Equivocal,,Not applicable,Not available,HPV58|HPV66|HPV59
-SYNTH_04,DONOR_1590,,,,FOLLOW_UP_0465,"{'day_interval': 14739, 'month_interval': 484}",,31.32,,2.25,,,Currently incomplete,4.5,,Cannot be determined,,,Negative,,,,Not available,Positive,Not applicable,HPV73|HPV16|HPV45
-SYNTH_04,DONOR_1591,,,,,"{'day_interval': -15937, 'month_interval': -524}",,43.15,,90.63,,9.58,,29.55,,Positive,10.27,,Positive,56.12,,,,Positive,Not applicable,HPV51|HPV59|HPV56
-SYNTH_04,DONOR_1592,SPECIMEN_1592,,,,"{'day_interval': 6214, 'month_interval': 204}",,50.63,,86.88,,33.13,,20.41,,,69.48,,,66.33,,Cannot be determined,Not applicable,Negative,Cannot be determined,HPV52|HPV33|HPV68
-SYNTH_04,DONOR_1593,,DIAG_1593,,,"{'day_interval': 27567, 'month_interval': 905}",,27.82,,,Currently incomplete,86.48,,15.98,,Not available,27.57,,,55.98,,Not applicable,Positive,Not available,Not applicable,HPV33|HPV59|HPV16
-SYNTH_04,DONOR_1594,,,TREATMENT_3187,,"{'day_interval': -5745, 'month_interval': -189}",,87.28,,78.98,,87.67,,49.97,,Positive,63.88,,,11.99,,Not applicable,Negative,Negative,Negative,HPV52|HPV73|HPV39
-SYNTH_04,DONOR_1595,,,,FOLLOW_UP_0470,"{'day_interval': 24254, 'month_interval': 796}",,58.45,,77.18,,9.98,,77.58,,Cannot be determined,,,Not applicable,,,Positive,Negative,Not applicable,Not applicable,HPV33|HPV18|HPV52
-SYNTH_04,DONOR_1596,,,,,"{'day_interval': 30500, 'month_interval': 1002}",,76.1,,8.31,,29.97,,14.86,,Not applicable,,,Not applicable,,,Positive,,Not available,Not applicable,HPV45|HPV68|HPV51
-SYNTH_04,DONOR_1597,SPECIMEN_1597,,,,"{'day_interval': 29170, 'month_interval': 958}",,61.07,,66.85,,56.17,,38.92,,Positive,4.48,,Not applicable,,,Not applicable,,Not applicable,Positive,HPV35|HPV45|HPV59
-SYNTH_04,DONOR_1598,,DIAG_1598,,,"{'day_interval': 7451, 'month_interval': 244}",,56.86,,11.69,,82.22,,45.26,,Negative,,,,10.48,,,Positive,Cannot be determined,Not applicable,HPV56|HPV16|HPV18
-SYNTH_04,DONOR_1599,,,TREATMENT_3197,,"{'day_interval': 13396, 'month_interval': 440}",,27.4,,69.53,,23.04,,61.68,,Not applicable,,,Positive,56.93,,Positive,Equivocal,Negative,Cannot be determined,HPV73|HPV52|HPV39
-SYNTH_04,DONOR_1600,,,,FOLLOW_UP_0475,,Currently incomplete,,Not available,80.42,,33.47,,55.33,,Not applicable,,,Not applicable,,,Negative,Cannot be determined,Positive,Not available,
-SYNTH_04,DONOR_1601,,,,,,Currently incomplete,36.47,,95.85,,43.43,,8.25,,Negative,,,Cannot be determined,,,,Equivocal,Not applicable,Not applicable,
-SYNTH_04,DONOR_1602,SPECIMEN_1602,,,,"{'day_interval': -2504, 'month_interval': -83}",,18.73,,9.06,,51.47,,24.52,,Positive,31.17,,Not applicable,,,Equivocal,Equivocal,Cannot be determined,Not applicable,HPV45|HPV31|HPV33
-SYNTH_04,DONOR_1603,,DIAG_1603,,,"{'day_interval': 12094, 'month_interval': 397}",,81.99,,,Not available,,Not available,36.65,,Positive,69.23,,Cannot be determined,,,Not available,Negative,Positive,Positive,HPV59|HPV39|HPV33
-SYNTH_04,DONOR_1604,,,TREATMENT_3207,,"{'day_interval': 2022, 'month_interval': 66}",,85.19,,90.3,,74.12,,94.42,,,38.88,,Negative,,,Positive,,Negative,Cannot be determined,HPV31|HPV33|HPV68
-SYNTH_04,DONOR_1605,,,,FOLLOW_UP_0480,"{'day_interval': -12159, 'month_interval': -400}",,82.35,,42.28,,20.63,,31.37,,Not available,41.51,,Positive,50.83,,Equivocal,Not available,Not applicable,Not available,HPV31|HPV68|HPV45
-SYNTH_04,DONOR_1606,,,,,"{'day_interval': 17395, 'month_interval': 571}",,20.51,,89.37,,60.91,,95.85,,Not available,73.98,,Negative,,,,,Not available,Not applicable,HPV16|HPV58|HPV31
-SYNTH_04,DONOR_1607,SPECIMEN_1607,,,,"{'day_interval': -12875, 'month_interval': -424}",,25.85,,16.9,,92.55,,47.93,,Not available,60.32,,Negative,,,Equivocal,Positive,Not applicable,Cannot be determined,HPV51|HPV31|HPV45
-SYNTH_04,DONOR_1608,,DIAG_1608,,,,Currently incomplete,51.92,,70.2,,81.72,,65.93,,Negative,,,,18.86,,Not available,Not available,Negative,Negative,HPV58|HPV66|HPV52
-SYNTH_04,DONOR_1609,,,TREATMENT_3217,,"{'day_interval': 10011, 'month_interval': 328}",,34.94,,,Currently incomplete,18.1,,56.16,,Cannot be determined,,,Not applicable,,,Cannot be determined,Not applicable,Not applicable,Cannot be determined,HPV73|HPV52|HPV59
-SYNTH_04,DONOR_1610,,,,FOLLOW_UP_0485,"{'day_interval': -8288, 'month_interval': -273}",,,Currently incomplete,66.85,,,Not available,54.81,,,20.38,,,39.63,,Not applicable,,Positive,Positive,HPV33|HPV31|HPV51
-SYNTH_04,DONOR_1611,,,,,,Not available,35.13,,24.68,,75.25,,68.63,,Negative,,,Negative,,,Cannot be determined,Not available,Not available,Negative,HPV18|HPV59|HPV58
-SYNTH_04,DONOR_1612,SPECIMEN_1612,,,,"{'day_interval': -9598, 'month_interval': -316}",,17.26,,40.31,,19.73,,56.91,,Negative,,,Cannot be determined,,,Not available,Not applicable,Positive,Negative,
-SYNTH_04,DONOR_1613,,DIAG_1613,,,"{'day_interval': -4986, 'month_interval': -164}",,70.69,,31.6,,32.04,,4.28,,Positive,90.75,,Positive,88.17,,Equivocal,Not applicable,Cannot be determined,Cannot be determined,HPV33|HPV35|HPV52
-SYNTH_04,DONOR_1614,,,TREATMENT_3227,,"{'day_interval': -1969, 'month_interval': -65}",,75.45,,82.25,,,Not available,54.26,,Not available,60.28,,Positive,92.3,,Negative,,Not applicable,Not applicable,HPV68|HPV39|HPV33
-SYNTH_04,DONOR_1615,,,,FOLLOW_UP_0490,"{'day_interval': 1681, 'month_interval': 55}",,85.44,,80.55,,98.09,,59.23,,,82.54,,,89.02,,Cannot be determined,Not applicable,Cannot be determined,Negative,HPV73|HPV68|HPV66
-SYNTH_04,DONOR_1616,,,,,"{'day_interval': 31125, 'month_interval': 1022}",,22.56,,39.76,,42.89,,,Currently incomplete,,68.83,,Negative,,,Positive,Not applicable,Negative,Not applicable,HPV16|HPV39|HPV45
-SYNTH_04,DONOR_1617,SPECIMEN_1617,,,,"{'day_interval': -4253, 'month_interval': -140}",,30.92,,58.86,,67.81,,18.6,,,31.12,,Positive,55.37,,Cannot be determined,Not applicable,Not available,Not available,HPV51|HPV56|HPV59
-SYNTH_04,DONOR_1618,,DIAG_1618,,,"{'day_interval': 7200, 'month_interval': 236}",,32.51,,36.79,,62.7,,,Currently incomplete,Positive,40.96,,Not applicable,,,Equivocal,Cannot be determined,Positive,Positive,HPV31|HPV68|HPV56
-SYNTH_04,DONOR_1619,,,TREATMENT_3237,,"{'day_interval': 29466, 'month_interval': 968}",,10.88,,53.67,,,Currently incomplete,55.78,,Not available,41.78,,Not available,27.15,,Equivocal,Not available,Cannot be determined,Positive,HPV45|HPV16|HPV18
-SYNTH_04,DONOR_1620,,,,FOLLOW_UP_0495,"{'day_interval': 13599, 'month_interval': 446}",,93.25,,24.26,,90.62,,70.6,,Not available,37.55,,Positive,85.06,,,Equivocal,Not applicable,Not available,HPV51|HPV52|HPV39
-SYNTH_04,DONOR_1621,,,,,,Currently incomplete,54.45,,66.16,,37.77,,39.09,,,87.7,,Negative,,,,Positive,Not available,Positive,HPV59|HPV51|HPV39
-SYNTH_04,DONOR_1622,SPECIMEN_1622,,,,"{'day_interval': -8255, 'month_interval': -272}",,83.95,,65.16,,42.58,,7.45,,Positive,43.32,,Cannot be determined,,,,Not available,Cannot be determined,Not available,
-SYNTH_04,DONOR_1623,,DIAG_1623,,,"{'day_interval': 5352, 'month_interval': 175}",,36.91,,71.26,,65.39,,42.43,,Not applicable,,,Cannot be determined,,,Cannot be determined,Positive,Not available,Positive,HPV68|HPV66|HPV16
-SYNTH_04,DONOR_1624,,,TREATMENT_3247,,"{'day_interval': 31742, 'month_interval': 1042}",,12.31,,,Currently incomplete,,Currently incomplete,89.72,,Negative,,,,31.26,,Cannot be determined,,Not applicable,Cannot be determined,
-SYNTH_04,DONOR_1625,,,,FOLLOW_UP_0500,,Currently incomplete,3.0,,79.1,,39.98,,32.79,,Cannot be determined,,,Positive,44.65,,Equivocal,Negative,Not available,Negative,HPV35|HPV18|HPV39
+SYNTH_01,DONOR_0001,,,,,1980-01-04,,45.13,,78.98,,85.62,,68.15,,Cannot be determined,,,Cannot be determined,,,Negative,,Not applicable,Positive,HPV52|HPV58|HPV68
+SYNTH_01,DONOR_0002,SPECIMEN_0002,,,,2015-02-23,,,Not available,62.38,,6.24,,61.99,,,68.08,,Not applicable,,,Cannot be determined,Not available,Cannot be determined,Cannot be determined,HPV58|HPV16|HPV31
+SYNTH_01,DONOR_0003,,DIAG_0003,,,2034-12-15,,76.2,,43.91,,25.05,,70.56,,Positive,31.97,,Not available,68.15,,Not available,Cannot be determined,Cannot be determined,Negative,
+SYNTH_01,DONOR_0004,,,TREATMENT_0007,,2008-03-25,,37.31,,17.92,,13.03,,4.24,,,34.4,,Negative,,,,Negative,Negative,Not applicable,HPV73|HPV66|HPV51
+SYNTH_01,DONOR_0005,,,,FOLLOW_UP_0005,1947-03-30,,29.44,,,Not available,41.81,,86.8,,Positive,29.12,,Cannot be determined,,,Not applicable,Equivocal,Not applicable,Positive,
+SYNTH_01,DONOR_0006,,,,,1968-11-01,,94.44,,98.38,,63.91,,84.61,,Cannot be determined,,,Not available,72.64,,Negative,Not available,Not available,Positive,HPV66|HPV33|HPV45
+SYNTH_01,DONOR_0007,SPECIMEN_0007,,,,1977-03-08,,33.65,,,Not available,77.49,,14.87,,Not available,75.45,,Negative,,,Positive,Positive,Not applicable,Not applicable,HPV68|HPV16|HPV35
+SYNTH_01,DONOR_0008,,DIAG_0008,,,,Not available,64.98,,27.28,,,Not available,69.66,,Positive,7.3,,Cannot be determined,,,Not available,Not applicable,Negative,Not applicable,HPV66|HPV51|HPV16
+SYNTH_01,DONOR_0009,,,TREATMENT_0017,,,Currently incomplete,17.29,,8.13,,76.93,,,Not available,Not available,87.49,,Not available,88.29,,Negative,,Negative,Cannot be determined,HPV35|HPV45|HPV68
+SYNTH_01,DONOR_0010,,,,FOLLOW_UP_0010,1954-10-08,,47.84,,14.11,,36.79,,81.59,,Negative,,,Not applicable,,,Positive,Equivocal,Not available,Not applicable,
+SYNTH_01,DONOR_0011,,,,,2061-03-09,,19.87,,64.34,,92.28,,53.01,,Not available,48.01,,Positive,95.61,,Equivocal,Not applicable,Cannot be determined,Positive,HPV73|HPV18|HPV39
+SYNTH_01,DONOR_0012,SPECIMEN_0012,,,,,Not available,96.39,,47.47,,18.62,,6.92,,Cannot be determined,,,Cannot be determined,,,Negative,,Negative,Negative,HPV16|HPV73|HPV56
+SYNTH_01,DONOR_0013,,DIAG_0013,,,2024-03-16,,40.22,,,Currently incomplete,26.6,,,Currently incomplete,Negative,,,Not available,77.94,,Equivocal,Positive,Not available,Not available,HPV31|HPV52|HPV58
+SYNTH_01,DONOR_0014,,,TREATMENT_0027,,1944-08-13,,35.42,,9.48,,17.5,,69.58,,Positive,95.78,,Not available,15.63,,Not applicable,Not available,Not applicable,Cannot be determined,
+SYNTH_01,DONOR_0015,,,,FOLLOW_UP_0015,2001-04-06,,47.49,,52.82,,39.83,,70.03,,Not available,55.58,,Not available,46.0,,Not available,Positive,Positive,Not available,HPV35|HPV52|HPV56
+SYNTH_01,DONOR_0016,,,,,1938-08-06,,86.29,,97.67,,38.13,,2.77,,Not applicable,,,Cannot be determined,,,Positive,Equivocal,Positive,Not applicable,HPV16|HPV18|HPV45
+SYNTH_01,DONOR_0017,SPECIMEN_0017,,,,,Currently incomplete,,Not available,54.14,,42.03,,2.93,,Positive,29.63,,Positive,65.52,,Cannot be determined,,Negative,Not available,
+SYNTH_01,DONOR_0018,,DIAG_0018,,,1936-02-17,,83.58,,,Currently incomplete,20.63,,53.08,,Not applicable,,,Cannot be determined,,,Positive,Not available,Not applicable,Not available,HPV56|HPV51|HPV68
+SYNTH_01,DONOR_0019,,,TREATMENT_0037,,1975-03-19,,88.94,,47.39,,82.61,,91.76,,Not available,83.92,,Positive,36.78,,,Negative,Positive,Cannot be determined,HPV68|HPV52|HPV56
+SYNTH_01,DONOR_0020,,,,FOLLOW_UP_0020,2059-12-08,,8.49,,94.21,,6.46,,27.33,,Positive,6.3,,Positive,81.5,,Not available,,Cannot be determined,Negative,
+SYNTH_01,DONOR_0021,,,,,2012-01-25,,35.44,,4.37,,49.01,,67.41,,Not available,91.89,,Not applicable,,,Cannot be determined,Not applicable,Not available,Not applicable,HPV35|HPV56|HPV66
+SYNTH_01,DONOR_0022,SPECIMEN_0022,,,,2053-11-24,,,Not available,1.39,,80.88,,57.5,,Cannot be determined,,,Not available,28.56,,Negative,,Not applicable,Not applicable,HPV59|HPV73|HPV33
+SYNTH_01,DONOR_0023,,DIAG_0023,,,,Currently incomplete,26.43,,21.2,,,Not available,56.45,,Negative,,,,25.45,,,Positive,Cannot be determined,Positive,HPV51|HPV45|HPV58
+SYNTH_01,DONOR_0024,,,TREATMENT_0047,,,Not available,18.33,,30.97,,,Currently incomplete,82.72,,Not applicable,,,Negative,,,Cannot be determined,Cannot be determined,Negative,Not available,
+SYNTH_01,DONOR_0025,,,,FOLLOW_UP_0025,1959-12-26,,83.98,,92.18,,82.08,,71.16,,,66.96,,Cannot be determined,,,,Positive,Not available,Not available,HPV18|HPV58|HPV56
+SYNTH_01,DONOR_0026,,,,,2009-07-04,,25.47,,44.54,,52.6,,91.08,,Positive,47.71,,Positive,38.1,,Positive,Positive,Cannot be determined,Not available,HPV66|HPV59|HPV35
+SYNTH_01,DONOR_0027,SPECIMEN_0027,,,,1964-10-11,,33.24,,59.52,,93.0,,52.35,,Not available,43.44,,,78.72,,Equivocal,Negative,Not applicable,Positive,HPV58|HPV68|HPV73
+SYNTH_01,DONOR_0028,,DIAG_0028,,,2059-02-13,,12.44,,62.98,,24.51,,,Not available,Cannot be determined,,,Positive,44.81,,Cannot be determined,,Cannot be determined,Negative,HPV31|HPV39|HPV45
+SYNTH_01,DONOR_0029,,,TREATMENT_0057,,1944-02-19,,56.2,,85.58,,97.23,,10.61,,Not available,61.89,,Cannot be determined,,,Cannot be determined,Positive,Not applicable,Not available,HPV35|HPV16|HPV66
+SYNTH_01,DONOR_0030,,,,FOLLOW_UP_0030,2029-10-19,,72.49,,,Currently incomplete,71.56,,43.28,,Cannot be determined,,,,66.53,,Equivocal,Cannot be determined,Negative,Cannot be determined,HPV68|HPV35|HPV18
+SYNTH_01,DONOR_0031,,,,,2009-11-16,,31.18,,17.01,,21.13,,39.9,,,12.51,,Cannot be determined,,,Not applicable,Negative,Negative,Not available,HPV45|HPV16|HPV31
+SYNTH_01,DONOR_0032,SPECIMEN_0032,,,,,Currently incomplete,82.44,,9.79,,52.68,,67.19,,Positive,6.76,,Negative,,,Equivocal,Not applicable,Not available,Not available,
+SYNTH_01,DONOR_0033,,DIAG_0033,,,2029-11-14,,7.32,,40.6,,71.53,,36.11,,,17.92,,Positive,51.9,,,Cannot be determined,Not available,Negative,HPV59|HPV51|HPV58
+SYNTH_01,DONOR_0034,,,TREATMENT_0067,,1955-09-25,,,Not available,77.71,,38.81,,5.71,,Positive,71.81,,,20.16,,Positive,Positive,Negative,Not available,HPV33|HPV18|HPV16
+SYNTH_01,DONOR_0035,,,,FOLLOW_UP_0035,1928-10-17,,73.71,,23.28,,82.65,,72.97,,,31.81,,Not applicable,,,Cannot be determined,Not available,Not available,Positive,HPV56|HPV39|HPV73
+SYNTH_01,DONOR_0036,,,,,1952-02-23,,32.07,,23.88,,9.12,,65.46,,Positive,26.47,,Not applicable,,,Not applicable,,Not available,Not applicable,HPV52|HPV31|HPV56
+SYNTH_01,DONOR_0037,SPECIMEN_0037,,,,1939-01-23,,54.01,,10.51,,68.15,,82.26,,Not available,79.91,,Not applicable,,,Equivocal,Negative,Not applicable,Cannot be determined,HPV33|HPV16|HPV59
+SYNTH_01,DONOR_0038,,DIAG_0038,,,1950-01-23,,0.98,,61.51,,22.14,,79.02,,Cannot be determined,,,,85.88,,Cannot be determined,Not applicable,Not available,Not applicable,HPV33|HPV51|HPV52
+SYNTH_01,DONOR_0039,,,TREATMENT_0077,,,Currently incomplete,44.69,,88.97,,60.76,,78.32,,Not available,61.35,,Not applicable,,,Not available,Not available,Not available,Positive,HPV45|HPV35|HPV16
+SYNTH_01,DONOR_0040,,,,FOLLOW_UP_0040,1953-04-12,,7.82,,21.51,,96.27,,81.1,,Not applicable,,,Not available,23.44,,Not available,,Not available,Not available,HPV18|HPV16|HPV58
+SYNTH_01,DONOR_0041,,,,,1990-01-05,,90.24,,13.03,,83.29,,19.83,,Negative,,,Not applicable,,,,Negative,Not applicable,Positive,HPV18|HPV45|HPV51
+SYNTH_01,DONOR_0042,SPECIMEN_0042,,,,1972-03-08,,,Currently incomplete,42.31,,53.41,,56.47,,,96.29,,Positive,20.65,,,Not available,Negative,Not applicable,HPV51|HPV18|HPV68
+SYNTH_01,DONOR_0043,,DIAG_0043,,,1976-06-11,,69.88,,,Currently incomplete,44.55,,12.31,,,30.2,,Negative,,,Negative,Equivocal,Not available,Positive,HPV59|HPV33|HPV56
+SYNTH_01,DONOR_0044,,,TREATMENT_0087,,2066-12-13,,46.01,,40.87,,70.48,,0.8,,Not applicable,,,Cannot be determined,,,Positive,Not available,Cannot be determined,Negative,HPV39|HPV18|HPV58
+SYNTH_01,DONOR_0045,,,,FOLLOW_UP_0045,2014-04-10,,88.99,,30.7,,,Currently incomplete,65.07,,Not applicable,,,,73.3,,Not available,,Negative,Not applicable,HPV33|HPV56|HPV59
+SYNTH_01,DONOR_0046,,,,,1977-09-15,,83.01,,,Currently incomplete,86.18,,0.4,,Negative,,,Cannot be determined,,,Not applicable,Negative,Positive,Cannot be determined,HPV35|HPV58|HPV18
+SYNTH_01,DONOR_0047,SPECIMEN_0047,,,,1972-06-14,,,Currently incomplete,78.39,,38.4,,49.8,,Positive,59.38,,Not available,57.62,,Negative,Equivocal,Negative,Negative,HPV73|HPV39|HPV68
+SYNTH_01,DONOR_0048,,DIAG_0048,,,2027-01-24,,57.15,,3.57,,75.55,,78.19,,Not available,59.04,,Negative,,,Negative,Not available,Cannot be determined,Negative,HPV59|HPV16|HPV39
+SYNTH_01,DONOR_0049,,,TREATMENT_0097,,1961-11-17,,66.15,,22.12,,,Currently incomplete,87.62,,Positive,18.57,,Not applicable,,,,Positive,Negative,Not applicable,HPV31|HPV45|HPV66
+SYNTH_01,DONOR_0050,,,,FOLLOW_UP_0050,1986-05-19,,57.67,,99.26,,26.28,,25.21,,Positive,92.58,,Not available,48.45,,,,Positive,Cannot be determined,HPV45|HPV35|HPV68
+SYNTH_01,DONOR_0051,,,,,2024-07-27,,67.12,,38.42,,70.99,,26.49,,Not available,71.1,,,61.03,,Not applicable,Positive,Cannot be determined,Cannot be determined,HPV56|HPV68|HPV18
+SYNTH_01,DONOR_0052,SPECIMEN_0052,,,,1967-09-29,,17.17,,11.03,,93.51,,12.32,,Not applicable,,,Positive,73.29,,Equivocal,,Positive,Not available,HPV18|HPV52|HPV66
+SYNTH_01,DONOR_0053,,DIAG_0053,,,1963-11-21,,76.3,,84.51,,97.0,,94.99,,Cannot be determined,,,Cannot be determined,,,,,Cannot be determined,Not available,HPV56|HPV16|HPV45
+SYNTH_01,DONOR_0054,,,TREATMENT_0107,,1989-12-07,,29.84,,,Currently incomplete,28.87,,46.78,,Positive,65.51,,Negative,,,Equivocal,Not available,Not available,Not applicable,HPV58|HPV66|HPV52
+SYNTH_01,DONOR_0055,,,,FOLLOW_UP_0055,,Not available,77.92,,77.88,,15.72,,17.67,,Negative,,,Not available,33.14,,Not applicable,Cannot be determined,Not applicable,Negative,HPV45|HPV39|HPV52
+SYNTH_01,DONOR_0056,,,,,1928-12-19,,40.58,,21.04,,24.28,,32.87,,Not available,99.36,,Cannot be determined,,,,Equivocal,Positive,Not available,
+SYNTH_01,DONOR_0057,SPECIMEN_0057,,,,2014-05-29,,89.52,,70.57,,19.92,,54.45,,Positive,95.57,,Negative,,,,Equivocal,Negative,Positive,HPV51|HPV35|HPV39
+SYNTH_01,DONOR_0058,,DIAG_0058,,,1972-02-25,,,Currently incomplete,69.25,,42.71,,61.08,,Negative,,,Negative,,,Cannot be determined,Cannot be determined,Cannot be determined,Not available,HPV52|HPV51|HPV35
+SYNTH_01,DONOR_0059,,,TREATMENT_0117,,1945-12-02,,,Not available,,Not available,83.55,,71.13,,Cannot be determined,,,Cannot be determined,,,Cannot be determined,Cannot be determined,Cannot be determined,Positive,HPV68|HPV66|HPV39
+SYNTH_01,DONOR_0060,,,,FOLLOW_UP_0060,2021-02-20,,,Not available,53.09,,17.88,,97.77,,Negative,,,,34.12,,Not applicable,Negative,Not applicable,Positive,HPV39|HPV58|HPV35
+SYNTH_01,DONOR_0061,,,,,,Not available,74.31,,13.38,,4.32,,35.66,,Not applicable,,,Not available,94.71,,Not applicable,Positive,Negative,Negative,HPV59|HPV66|HPV18
+SYNTH_01,DONOR_0062,SPECIMEN_0062,,,,,Currently incomplete,49.53,,45.92,,63.89,,62.04,,Cannot be determined,,,Not applicable,,,Negative,,Cannot be determined,Not available,
+SYNTH_01,DONOR_0063,,DIAG_0063,,,2047-03-28,,,Not available,65.77,,27.32,,4.12,,Not applicable,,,Negative,,,Positive,Positive,Not applicable,Negative,HPV35|HPV51|HPV56
+SYNTH_01,DONOR_0064,,,TREATMENT_0127,,1937-05-25,,53.85,,34.01,,73.03,,,Not available,Not available,52.14,,Negative,,,Negative,,Negative,Positive,HPV66|HPV56|HPV51
+SYNTH_01,DONOR_0065,,,,FOLLOW_UP_0065,,Currently incomplete,36.77,,62.53,,37.91,,7.3,,Not available,14.12,,Cannot be determined,,,Cannot be determined,Cannot be determined,Positive,Negative,
+SYNTH_01,DONOR_0066,,,,,1972-05-17,,,Not available,7.21,,97.43,,17.42,,,58.79,,Positive,48.68,,Cannot be determined,Equivocal,Cannot be determined,Positive,HPV59|HPV51|HPV33
+SYNTH_01,DONOR_0067,SPECIMEN_0067,,,,2018-07-29,,,Not available,64.87,,99.53,,84.21,,Positive,16.64,,Cannot be determined,,,Negative,Not available,Negative,Not available,HPV16|HPV35|HPV51
+SYNTH_01,DONOR_0068,,DIAG_0068,,,1979-05-19,,49.33,,19.85,,27.87,,1.98,,Positive,22.38,,Cannot be determined,,,,Equivocal,Negative,Positive,HPV39|HPV51|HPV18
+SYNTH_01,DONOR_0069,,,TREATMENT_0137,,2035-11-04,,23.84,,84.98,,22.7,,52.26,,Not applicable,,,Positive,73.24,,Positive,,Cannot be determined,Not applicable,HPV45|HPV73|HPV31
+SYNTH_01,DONOR_0070,,,,FOLLOW_UP_0070,2005-12-04,,91.62,,33.43,,78.05,,56.65,,Negative,,,Negative,,,Equivocal,Cannot be determined,Not applicable,Not available,HPV31|HPV56|HPV39
+SYNTH_01,DONOR_0071,,,,,2045-06-07,,57.33,,64.82,,10.16,,5.33,,Cannot be determined,,,Positive,71.76,,Cannot be determined,Positive,Not applicable,Not available,
+SYNTH_01,DONOR_0072,SPECIMEN_0072,,,,1963-09-21,,99.7,,,Currently incomplete,6.35,,43.16,,Not applicable,,,Positive,80.95,,Negative,Not applicable,Negative,Not available,HPV56|HPV18|HPV45
+SYNTH_01,DONOR_0073,,DIAG_0073,,,2032-07-02,,95.52,,64.64,,21.86,,25.19,,Not available,31.73,,Negative,,,Positive,,Cannot be determined,Cannot be determined,HPV33|HPV18|HPV16
+SYNTH_01,DONOR_0074,,,TREATMENT_0147,,2052-11-27,,3.18,,18.6,,86.38,,76.86,,Not available,83.49,,Cannot be determined,,,Cannot be determined,Negative,Negative,Positive,HPV33|HPV31|HPV51
+SYNTH_01,DONOR_0075,,,,FOLLOW_UP_0075,1972-07-01,,22.56,,3.73,,47.14,,38.53,,Not applicable,,,Negative,,,Cannot be determined,,Not applicable,Positive,HPV56|HPV45|HPV66
+SYNTH_01,DONOR_0076,,,,,2013-08-25,,,Not available,41.0,,,Currently incomplete,15.62,,,58.68,,Negative,,,Not applicable,Negative,Cannot be determined,Positive,HPV51|HPV31|HPV59
+SYNTH_01,DONOR_0077,SPECIMEN_0077,,,,1990-06-27,,24.88,,18.37,,81.12,,65.67,,Not available,99.83,,Negative,,,,Not applicable,Not available,Cannot be determined,HPV45|HPV58|HPV39
+SYNTH_01,DONOR_0078,,DIAG_0078,,,1960-01-29,,62.18,,85.08,,66.8,,59.03,,Not available,78.7,,Negative,,,Not applicable,Equivocal,Not available,Not applicable,HPV73|HPV59|HPV16
+SYNTH_01,DONOR_0079,,,TREATMENT_0157,,2042-06-16,,94.78,,52.75,,55.62,,24.05,,,33.94,,Positive,69.23,,Positive,Not applicable,Not applicable,Not applicable,HPV33|HPV52|HPV51
+SYNTH_01,DONOR_0080,,,,FOLLOW_UP_0080,1945-04-29,,11.87,,86.82,,50.05,,21.19,,Not available,59.07,,,14.64,,Equivocal,,Negative,Positive,HPV16|HPV52|HPV31
+SYNTH_01,DONOR_0081,,,,,1980-04-03,,35.63,,21.85,,98.13,,31.56,,,58.76,,,95.7,,Negative,,Negative,Cannot be determined,
+SYNTH_01,DONOR_0082,SPECIMEN_0082,,,,,Not available,81.61,,91.72,,33.69,,34.17,,Not applicable,,,Positive,13.76,,Negative,Negative,Negative,Cannot be determined,
+SYNTH_01,DONOR_0083,,DIAG_0083,,,2067-01-08,,19.78,,27.44,,24.58,,47.9,,Cannot be determined,,,,71.43,,,Positive,Negative,Negative,HPV56|HPV73|HPV66
+SYNTH_01,DONOR_0084,,,TREATMENT_0167,,2027-08-02,,62.01,,2.79,,4.41,,51.69,,,5.01,,Not applicable,,,Not available,,Not applicable,Cannot be determined,HPV39|HPV45|HPV18
+SYNTH_01,DONOR_0085,,,,FOLLOW_UP_0085,1971-11-25,,36.96,,50.5,,97.82,,84.43,,Cannot be determined,,,Not applicable,,,Not available,Not available,Not applicable,Positive,HPV31|HPV66|HPV45
+SYNTH_01,DONOR_0086,,,,,,Currently incomplete,21.7,,,Currently incomplete,78.02,,53.07,,Cannot be determined,,,,98.99,,Equivocal,Cannot be determined,Cannot be determined,Not applicable,HPV58|HPV35|HPV18
+SYNTH_01,DONOR_0087,SPECIMEN_0087,,,,2032-12-14,,34.62,,,Currently incomplete,56.06,,86.54,,Positive,35.32,,Negative,,,Not applicable,Positive,Not available,Not available,HPV18|HPV73|HPV56
+SYNTH_01,DONOR_0088,,DIAG_0088,,,1960-05-08,,80.91,,37.28,,2.73,,3.42,,Positive,58.86,,Negative,,,Not applicable,Equivocal,Not available,Cannot be determined,HPV18|HPV39|HPV58
+SYNTH_01,DONOR_0089,,,TREATMENT_0177,,2061-09-30,,94.29,,80.47,,74.94,,9.78,,Negative,,,Negative,,,Positive,Negative,Not available,Positive,HPV33|HPV59|HPV52
+SYNTH_01,DONOR_0090,,,,FOLLOW_UP_0090,1998-07-24,,91.44,,9.28,,,Not available,,Not available,Negative,,,Not applicable,,,Cannot be determined,,Positive,Not applicable,HPV56|HPV45|HPV51
+SYNTH_01,DONOR_0091,,,,,1984-08-14,,88.56,,86.94,,5.18,,66.91,,,58.66,,Not applicable,,,Positive,,Not applicable,Negative,HPV73|HPV18|HPV51
+SYNTH_01,DONOR_0092,SPECIMEN_0092,,,,2055-09-25,,75.4,,4.76,,64.58,,61.45,,Cannot be determined,,,Not applicable,,,Cannot be determined,Positive,Not available,Positive,HPV58|HPV66|HPV35
+SYNTH_01,DONOR_0093,,DIAG_0093,,,,Currently incomplete,0.45,,7.26,,67.9,,44.34,,,27.93,,Not applicable,,,,Not applicable,Negative,Positive,HPV39|HPV16|HPV51
+SYNTH_01,DONOR_0094,,,TREATMENT_0187,,1941-02-25,,56.43,,61.84,,82.81,,,Not available,Cannot be determined,,,,26.73,,Equivocal,,Not applicable,Not available,HPV59|HPV33|HPV18
+SYNTH_01,DONOR_0095,,,,FOLLOW_UP_0095,,Not available,49.44,,21.19,,71.82,,85.59,,Not available,12.51,,Positive,33.91,,Positive,Equivocal,Not applicable,Not available,HPV56|HPV66|HPV73
+SYNTH_01,DONOR_0096,,,,,1955-11-26,,,Not available,,Currently incomplete,81.55,,61.34,,Not applicable,,,,5.58,,,Positive,Cannot be determined,Not available,
+SYNTH_01,DONOR_0097,SPECIMEN_0097,,,,2030-05-07,,60.23,,52.82,,90.56,,38.24,,Positive,20.66,,,88.93,,Equivocal,,Negative,Not available,HPV51|HPV59|HPV58
+SYNTH_01,DONOR_0098,,DIAG_0098,,,2029-10-22,,31.59,,15.38,,51.01,,71.79,,,61.95,,Negative,,,,Not applicable,Not available,Not available,HPV56|HPV52|HPV39
+SYNTH_01,DONOR_0099,,,TREATMENT_0197,,2007-10-08,,46.73,,,Currently incomplete,68.28,,78.71,,Positive,90.05,,Cannot be determined,,,Positive,Not available,Negative,Positive,HPV59|HPV66|HPV18
+SYNTH_01,DONOR_0100,,,,FOLLOW_UP_0100,,Not available,86.3,,61.54,,73.4,,20.87,,,77.0,,Cannot be determined,,,Equivocal,Cannot be determined,Negative,Not available,
+SYNTH_01,DONOR_0101,,,,,,Not available,74.04,,47.43,,89.26,,19.36,,Not applicable,,,Negative,,,Negative,Not applicable,Not applicable,Cannot be determined,HPV39|HPV68|HPV66
+SYNTH_01,DONOR_0102,SPECIMEN_0102,,,,2021-08-18,,84.89,,35.23,,,Currently incomplete,46.66,,Not applicable,,,Negative,,,Negative,Negative,Not available,Negative,HPV73|HPV35|HPV66
+SYNTH_01,DONOR_0103,,DIAG_0103,,,1952-02-19,,4.83,,81.42,,55.54,,49.81,,Not applicable,,,Negative,,,Equivocal,Not available,Not available,Positive,HPV33|HPV73|HPV52
+SYNTH_01,DONOR_0104,,,TREATMENT_0207,,1982-02-26,,32.81,,80.86,,81.16,,65.73,,Not applicable,,,Not applicable,,,,,Not available,Cannot be determined,HPV59|HPV39|HPV73
+SYNTH_01,DONOR_0105,,,,FOLLOW_UP_0105,1956-05-20,,77.95,,69.1,,31.72,,34.55,,Not applicable,,,Cannot be determined,,,,,Positive,Cannot be determined,HPV66|HPV45|HPV51
+SYNTH_01,DONOR_0106,,,,,,Currently incomplete,94.77,,39.3,,90.01,,96.86,,Cannot be determined,,,Negative,,,Positive,,Cannot be determined,Negative,HPV58|HPV39|HPV33
+SYNTH_01,DONOR_0107,SPECIMEN_0107,,,,2046-02-20,,15.43,,73.77,,24.28,,72.21,,Negative,,,Positive,55.6,,Negative,Not available,Cannot be determined,Positive,HPV59|HPV68|HPV39
+SYNTH_01,DONOR_0108,,DIAG_0108,,,2057-08-30,,81.09,,96.74,,45.04,,23.48,,Cannot be determined,,,Not available,77.93,,Cannot be determined,Positive,Negative,Positive,HPV56|HPV35|HPV73
+SYNTH_01,DONOR_0109,,,TREATMENT_0217,,1941-06-16,,71.13,,28.73,,,Not available,84.84,,Not available,12.75,,Cannot be determined,,,Negative,,Not applicable,Positive,HPV59|HPV73|HPV16
+SYNTH_01,DONOR_0110,,,,FOLLOW_UP_0110,1942-05-31,,96.14,,98.11,,46.14,,71.44,,Negative,,,,22.63,,Cannot be determined,Not applicable,Positive,Positive,
+SYNTH_01,DONOR_0111,,,,,1997-03-27,,0.93,,27.04,,40.73,,92.6,,,8.06,,Positive,64.43,,Cannot be determined,Not available,Negative,Not applicable,
+SYNTH_01,DONOR_0112,SPECIMEN_0112,,,,,Currently incomplete,80.68,,88.74,,10.81,,54.69,,Not applicable,,,Cannot be determined,,,,,Not applicable,Not applicable,
+SYNTH_01,DONOR_0113,,DIAG_0113,,,1950-02-06,,71.34,,93.44,,59.54,,83.71,,,22.53,,Cannot be determined,,,Negative,Equivocal,Not available,Positive,HPV59|HPV16|HPV73
+SYNTH_01,DONOR_0114,,,TREATMENT_0227,,1989-07-31,,50.89,,32.68,,91.09,,47.77,,Not available,53.14,,,16.52,,Equivocal,Not available,Not available,Not available,HPV52|HPV39|HPV56
+SYNTH_01,DONOR_0115,,,,FOLLOW_UP_0115,,Not available,69.43,,42.4,,75.52,,9.83,,Negative,,,Negative,,,Equivocal,,Positive,Not applicable,HPV33|HPV58|HPV45
+SYNTH_01,DONOR_0116,,,,,1950-08-11,,74.35,,46.49,,47.61,,1.43,,Not available,15.61,,Cannot be determined,,,Not available,Positive,Cannot be determined,Cannot be determined,HPV39|HPV51|HPV56
+SYNTH_01,DONOR_0117,SPECIMEN_0117,,,,1994-03-31,,70.42,,,Not available,54.42,,0.04,,Negative,,,,91.62,,Negative,,Not applicable,Negative,HPV18|HPV59|HPV33
+SYNTH_01,DONOR_0118,,DIAG_0118,,,1975-09-24,,97.68,,87.77,,7.75,,85.57,,Not available,14.78,,Negative,,,Cannot be determined,Negative,Positive,Positive,HPV59|HPV68|HPV39
+SYNTH_01,DONOR_0119,,,TREATMENT_0237,,1954-04-29,,71.64,,0.32,,63.09,,50.55,,Not available,15.5,,Not available,87.51,,,Positive,Not available,Not applicable,HPV56|HPV33|HPV52
+SYNTH_01,DONOR_0120,,,,FOLLOW_UP_0120,1934-10-08,,37.43,,68.9,,69.58,,77.78,,Cannot be determined,,,,46.95,,Cannot be determined,Equivocal,Negative,Not available,HPV18|HPV73|HPV58
+SYNTH_01,DONOR_0121,,,,,1998-07-06,,56.33,,2.4,,91.2,,52.13,,Not available,76.26,,,1.14,,Equivocal,,Cannot be determined,Not applicable,HPV73|HPV66|HPV59
+SYNTH_01,DONOR_0122,SPECIMEN_0122,,,,1974-04-22,,42.74,,84.7,,34.73,,8.98,,Cannot be determined,,,Positive,84.98,,Equivocal,,Not applicable,Not available,
+SYNTH_01,DONOR_0123,,DIAG_0123,,,2060-04-07,,85.77,,78.33,,91.88,,,Currently incomplete,,38.12,,Not available,18.28,,Equivocal,Negative,Positive,Not available,HPV66|HPV45|HPV59
+SYNTH_01,DONOR_0124,,,TREATMENT_0247,,1971-03-09,,43.62,,30.52,,25.42,,54.5,,Not available,38.92,,Cannot be determined,,,Positive,,Positive,Cannot be determined,
+SYNTH_01,DONOR_0125,,,,FOLLOW_UP_0125,,Currently incomplete,41.26,,36.24,,91.08,,30.84,,Not applicable,,,Cannot be determined,,,Negative,Not applicable,Not available,Negative,
+SYNTH_02,DONOR_0501,,,,,2042-04-20,,34.97,,10.42,,86.93,,2.85,,Negative,,,Cannot be determined,,,Cannot be determined,Equivocal,Not applicable,Negative,HPV58|HPV66|HPV35
+SYNTH_02,DONOR_0502,SPECIMEN_0502,,,,1976-03-19,,69.66,,25.94,,63.69,,,Not available,Cannot be determined,,,Positive,78.38,,Equivocal,Cannot be determined,Not available,Negative,HPV56|HPV31|HPV73
+SYNTH_02,DONOR_0503,,DIAG_0503,,,1946-06-04,,89.3,,75.76,,4.92,,3.52,,Not applicable,,,Negative,,,Cannot be determined,Not available,Not applicable,Negative,HPV39|HPV35|HPV18
+SYNTH_02,DONOR_0504,,,TREATMENT_1007,,2040-02-29,,69.98,,83.37,,56.12,,56.88,,Negative,,,Not applicable,,,Negative,Not applicable,Negative,Not applicable,
+SYNTH_02,DONOR_0505,,,,FOLLOW_UP_0130,1947-12-12,,31.34,,63.17,,64.38,,74.36,,Positive,93.19,,Negative,,,Positive,Positive,Cannot be determined,Cannot be determined,HPV58|HPV31|HPV68
+SYNTH_02,DONOR_0506,,,,,2015-01-01,,59.19,,69.8,,65.64,,4.47,,Positive,96.32,,Negative,,,,Negative,Negative,Positive,
+SYNTH_02,DONOR_0507,SPECIMEN_0507,,,,1934-05-16,,4.62,,65.14,,0.07,,6.07,,,65.03,,Negative,,,,Cannot be determined,Not available,Positive,
+SYNTH_02,DONOR_0508,,DIAG_0508,,,2045-07-30,,85.26,,62.09,,56.02,,,Currently incomplete,Negative,,,Cannot be determined,,,Positive,Not applicable,Negative,Cannot be determined,HPV73|HPV16|HPV51
+SYNTH_02,DONOR_0509,,,TREATMENT_1017,,1976-01-01,,0.34,,68.97,,,Currently incomplete,41.95,,Not available,81.38,,Not applicable,,,Equivocal,Negative,Cannot be determined,Cannot be determined,HPV66|HPV51|HPV58
+SYNTH_02,DONOR_0510,,,,FOLLOW_UP_0135,1934-11-23,,47.43,,21.43,,0.8,,,Currently incomplete,Cannot be determined,,,Negative,,,Positive,Positive,Positive,Positive,HPV39|HPV18|HPV31
+SYNTH_02,DONOR_0511,,,,,1957-07-16,,97.84,,45.03,,25.42,,,Not available,Not available,71.69,,Not applicable,,,Negative,Negative,Positive,Negative,HPV52|HPV33|HPV45
+SYNTH_02,DONOR_0512,SPECIMEN_0512,,,,2020-12-20,,15.55,,35.78,,94.04,,35.08,,Cannot be determined,,,Cannot be determined,,,Positive,Cannot be determined,Positive,Positive,HPV51|HPV31|HPV39
+SYNTH_02,DONOR_0513,,DIAG_0513,,,1941-07-19,,78.25,,44.59,,17.38,,47.5,,Not applicable,,,Cannot be determined,,,,,Negative,Negative,HPV58|HPV56|HPV35
+SYNTH_02,DONOR_0514,,,TREATMENT_1027,,1991-09-13,,,Currently incomplete,82.94,,67.23,,48.01,,Not applicable,,,Cannot be determined,,,Not available,,Not applicable,Negative,HPV51|HPV56|HPV39
+SYNTH_02,DONOR_0515,,,,FOLLOW_UP_0140,1944-06-22,,61.13,,26.23,,23.32,,46.89,,,38.14,,Not available,97.11,,,Not available,Positive,Positive,HPV33|HPV73|HPV31
+SYNTH_02,DONOR_0516,,,,,2003-04-01,,18.35,,86.17,,41.2,,75.08,,Cannot be determined,,,Negative,,,Not applicable,Equivocal,Not applicable,Not applicable,HPV56|HPV33|HPV59
+SYNTH_02,DONOR_0517,SPECIMEN_0517,,,,,Not available,53.71,,51.48,,26.59,,11.14,,Not applicable,,,Negative,,,,Not available,Cannot be determined,Positive,HPV45|HPV35|HPV58
+SYNTH_02,DONOR_0518,,DIAG_0518,,,2062-12-19,,36.99,,0.75,,87.51,,62.14,,Cannot be determined,,,Positive,14.08,,Cannot be determined,,Not available,Negative,HPV66|HPV45|HPV33
+SYNTH_02,DONOR_0519,,,TREATMENT_1037,,1965-10-18,,82.97,,82.78,,58.86,,11.69,,Not available,13.45,,Positive,34.52,,Cannot be determined,Positive,Not available,Not applicable,
+SYNTH_02,DONOR_0520,,,,FOLLOW_UP_0145,2009-01-23,,16.75,,10.83,,6.23,,,Not available,Positive,18.73,,Positive,77.07,,Cannot be determined,Not applicable,Not applicable,Not available,HPV31|HPV73|HPV58
+SYNTH_02,DONOR_0521,,,,,1981-03-05,,74.46,,34.59,,18.42,,94.56,,Positive,66.09,,Cannot be determined,,,Not applicable,,Cannot be determined,Negative,HPV45|HPV18|HPV56
+SYNTH_02,DONOR_0522,SPECIMEN_0522,,,,1964-11-18,,79.98,,64.86,,3.62,,85.87,,Not available,44.65,,Not applicable,,,Positive,,Not applicable,Not applicable,
+SYNTH_02,DONOR_0523,,DIAG_0523,,,1947-07-20,,8.53,,34.91,,62.34,,11.17,,Negative,,,Not applicable,,,,Positive,Not available,Cannot be determined,HPV59|HPV35|HPV68
+SYNTH_02,DONOR_0524,,,TREATMENT_1047,,2044-05-24,,2.44,,24.23,,13.15,,49.39,,Not available,10.53,,Positive,52.39,,Cannot be determined,Equivocal,Not applicable,Not applicable,HPV66|HPV51|HPV33
+SYNTH_02,DONOR_0525,,,,FOLLOW_UP_0150,1985-12-23,,38.99,,15.36,,86.37,,3.59,,Positive,16.79,,Not applicable,,,Negative,,Not applicable,Cannot be determined,HPV39|HPV35|HPV58
+SYNTH_02,DONOR_0526,,,,,2004-01-20,,29.16,,,Not available,55.06,,43.88,,,69.66,,,85.07,,Cannot be determined,Cannot be determined,Not available,Cannot be determined,
+SYNTH_02,DONOR_0527,SPECIMEN_0527,,,,1965-04-18,,38.03,,,Not available,50.03,,41.02,,Cannot be determined,,,Cannot be determined,,,,Positive,Negative,Positive,HPV33|HPV18|HPV66
+SYNTH_02,DONOR_0528,,DIAG_0528,,,1952-10-30,,24.68,,77.73,,63.44,,65.27,,Negative,,,Positive,37.47,,Not available,Not available,Not available,Cannot be determined,HPV45|HPV16|HPV33
+SYNTH_02,DONOR_0529,,,TREATMENT_1057,,2033-06-15,,84.49,,57.19,,10.03,,,Not available,Not applicable,,,Cannot be determined,,,Not applicable,,Not applicable,Not available,HPV52|HPV16|HPV66
+SYNTH_02,DONOR_0530,,,,FOLLOW_UP_0155,2005-01-18,,15.9,,29.86,,6.33,,32.57,,Positive,0.91,,Positive,69.13,,Positive,Not applicable,Not applicable,Negative,HPV18|HPV45|HPV31
+SYNTH_02,DONOR_0531,,,,,1921-08-23,,59.55,,72.71,,68.38,,41.51,,Positive,14.76,,Not applicable,,,Equivocal,Not available,Positive,Cannot be determined,
+SYNTH_02,DONOR_0532,SPECIMEN_0532,,,,2006-11-26,,64.33,,57.38,,,Currently incomplete,84.88,,Cannot be determined,,,Not available,6.52,,Not applicable,Equivocal,Positive,Positive,HPV18|HPV52|HPV16
+SYNTH_02,DONOR_0533,,DIAG_0533,,,2037-03-06,,,Not available,51.16,,67.26,,52.4,,Not available,5.66,,,91.03,,Equivocal,Positive,Negative,Positive,
+SYNTH_02,DONOR_0534,,,TREATMENT_1067,,2022-01-01,,35.29,,81.38,,84.19,,44.16,,Not available,14.99,,Not available,46.85,,,Cannot be determined,Not applicable,Negative,HPV51|HPV45|HPV33
+SYNTH_02,DONOR_0535,,,,FOLLOW_UP_0160,1988-10-19,,3.82,,64.01,,53.96,,33.24,,,48.18,,,26.11,,,Negative,Not applicable,Negative,HPV68|HPV33|HPV56
+SYNTH_02,DONOR_0536,,,,,2002-08-17,,97.79,,63.2,,,Currently incomplete,15.13,,Positive,22.13,,Not available,35.2,,,Cannot be determined,Cannot be determined,Positive,HPV33|HPV39|HPV51
+SYNTH_02,DONOR_0537,SPECIMEN_0537,,,,,Not available,29.69,,,Not available,34.33,,83.15,,Not applicable,,,Not available,64.49,,Negative,Cannot be determined,Not applicable,Not applicable,HPV51|HPV73|HPV35
+SYNTH_02,DONOR_0538,,DIAG_0538,,,2051-03-22,,,Currently incomplete,84.29,,7.18,,21.92,,Cannot be determined,,,Cannot be determined,,,,,Not available,Negative,HPV73|HPV39|HPV51
+SYNTH_02,DONOR_0539,,,TREATMENT_1077,,1927-03-09,,84.42,,16.76,,17.07,,,Not available,Not applicable,,,Positive,59.25,,Not available,Negative,Cannot be determined,Negative,HPV68|HPV35|HPV33
+SYNTH_02,DONOR_0540,,,,FOLLOW_UP_0165,1975-10-02,,41.71,,86.65,,28.19,,74.48,,Positive,43.24,,Not applicable,,,Not applicable,Not applicable,Not available,Not applicable,HPV56|HPV39|HPV31
+SYNTH_02,DONOR_0541,,,,,2028-01-25,,35.02,,97.86,,29.28,,34.2,,Positive,52.66,,Not available,59.51,,Not available,,Not available,Negative,HPV35|HPV16|HPV33
+SYNTH_02,DONOR_0542,SPECIMEN_0542,,,,1950-12-25,,1.25,,44.46,,57.66,,60.26,,Cannot be determined,,,Positive,12.38,,,Positive,Negative,Negative,HPV56|HPV68|HPV52
+SYNTH_02,DONOR_0543,,DIAG_0543,,,1996-01-22,,47.63,,49.56,,73.61,,29.61,,Not available,81.57,,Negative,,,Positive,,Not applicable,Negative,
+SYNTH_02,DONOR_0544,,,TREATMENT_1087,,1943-02-23,,44.84,,94.9,,61.06,,44.02,,Negative,,,Not available,21.37,,Positive,Equivocal,Not applicable,Not available,HPV35|HPV68|HPV73
+SYNTH_02,DONOR_0545,,,,FOLLOW_UP_0170,1949-07-20,,4.52,,78.24,,99.51,,30.51,,,12.89,,Positive,86.65,,Cannot be determined,,Positive,Negative,HPV59|HPV73|HPV18
+SYNTH_02,DONOR_0546,,,,,2045-11-03,,73.14,,9.34,,15.9,,90.17,,,73.16,,,94.73,,Not applicable,Positive,Not applicable,Cannot be determined,HPV16|HPV58|HPV35
+SYNTH_02,DONOR_0547,SPECIMEN_0547,,,,2043-01-15,,80.9,,67.7,,25.28,,29.13,,Not available,91.37,,,27.01,,Equivocal,Not available,Not available,Not available,HPV68|HPV56|HPV16
+SYNTH_02,DONOR_0548,,DIAG_0548,,,,Currently incomplete,72.72,,26.32,,20.82,,58.19,,Positive,47.02,,Not available,85.33,,Cannot be determined,Negative,Positive,Positive,HPV66|HPV51|HPV56
+SYNTH_02,DONOR_0549,,,TREATMENT_1097,,1929-12-15,,,Not available,,Not available,57.49,,80.52,,,76.36,,,52.28,,Cannot be determined,Not available,Not available,Positive,HPV59|HPV31|HPV35
+SYNTH_02,DONOR_0550,,,,FOLLOW_UP_0175,,Currently incomplete,3.8,,97.28,,,Currently incomplete,94.76,,,61.87,,Negative,,,,Not available,Not applicable,Not applicable,HPV51|HPV16|HPV33
+SYNTH_02,DONOR_0551,,,,,1939-10-13,,19.82,,56.26,,78.88,,32.44,,Positive,9.46,,Negative,,,Equivocal,Not available,Not available,Not available,HPV45|HPV52|HPV39
+SYNTH_02,DONOR_0552,SPECIMEN_0552,,,,2059-10-05,,9.25,,34.5,,67.72,,39.44,,Positive,39.05,,Cannot be determined,,,Not available,Not applicable,Positive,Not applicable,
+SYNTH_02,DONOR_0553,,DIAG_0553,,,2018-09-26,,18.45,,26.12,,81.88,,53.74,,Positive,55.65,,Not applicable,,,Not available,Not available,Not applicable,Negative,HPV45|HPV59|HPV58
+SYNTH_02,DONOR_0554,,,TREATMENT_1107,,2051-02-22,,37.27,,6.36,,25.98,,53.96,,,58.64,,,73.77,,Cannot be determined,Not available,Cannot be determined,Positive,HPV68|HPV59|HPV39
+SYNTH_02,DONOR_0555,,,,FOLLOW_UP_0180,1933-12-18,,11.21,,4.45,,45.11,,31.23,,Not applicable,,,Not available,20.93,,Not available,,Negative,Cannot be determined,HPV68|HPV51|HPV31
+SYNTH_02,DONOR_0556,,,,,1990-11-14,,90.82,,50.87,,90.9,,91.64,,,38.32,,Positive,76.67,,Cannot be determined,,Positive,Positive,HPV39|HPV52|HPV18
+SYNTH_02,DONOR_0557,SPECIMEN_0557,,,,1970-06-12,,97.29,,37.3,,63.76,,74.93,,Not applicable,,,Not applicable,,,,Positive,Positive,Negative,HPV33|HPV66|HPV68
+SYNTH_02,DONOR_0558,,DIAG_0558,,,1994-08-09,,27.86,,58.51,,88.21,,67.44,,Cannot be determined,,,Not available,56.68,,Not applicable,Not applicable,Not available,Not available,
+SYNTH_02,DONOR_0559,,,TREATMENT_1117,,,Currently incomplete,82.45,,,Currently incomplete,,Currently incomplete,,Currently incomplete,Negative,,,Cannot be determined,,,Not available,Positive,Positive,Cannot be determined,HPV52|HPV16|HPV56
+SYNTH_02,DONOR_0560,,,,FOLLOW_UP_0185,2061-08-07,,1.99,,18.44,,41.92,,76.25,,Not applicable,,,,29.32,,Negative,Negative,Not available,Cannot be determined,HPV73|HPV18|HPV45
+SYNTH_02,DONOR_0561,,,,,1999-12-18,,68.49,,28.3,,25.79,,35.66,,Cannot be determined,,,Not available,91.48,,Not available,Cannot be determined,Not applicable,Not applicable,HPV16|HPV45|HPV52
+SYNTH_02,DONOR_0562,SPECIMEN_0562,,,,2045-03-23,,72.19,,52.54,,9.8,,47.74,,Negative,,,,91.19,,,,Not applicable,Not available,HPV45|HPV39|HPV16
+SYNTH_02,DONOR_0563,,DIAG_0563,,,2045-07-13,,18.86,,22.3,,60.46,,84.93,,Cannot be determined,,,Not applicable,,,,Positive,Positive,Positive,HPV68|HPV18|HPV58
+SYNTH_02,DONOR_0564,,,TREATMENT_1127,,,Currently incomplete,48.2,,51.12,,97.11,,79.73,,Negative,,,Cannot be determined,,,Positive,Equivocal,Positive,Negative,HPV58|HPV35|HPV18
+SYNTH_02,DONOR_0565,,,,FOLLOW_UP_0190,1998-03-29,,73.79,,84.83,,96.28,,,Currently incomplete,Negative,,,Positive,98.77,,Positive,Cannot be determined,Not applicable,Negative,HPV59|HPV16|HPV18
+SYNTH_02,DONOR_0566,,,,,,Currently incomplete,61.35,,21.96,,12.56,,46.12,,Positive,9.61,,Not applicable,,,Positive,,Negative,Not available,
+SYNTH_02,DONOR_0567,SPECIMEN_0567,,,,1993-12-16,,44.96,,38.62,,74.66,,54.16,,Negative,,,Cannot be determined,,,Equivocal,Equivocal,Cannot be determined,Not applicable,HPV18|HPV56|HPV59
+SYNTH_02,DONOR_0568,,DIAG_0568,,,2050-04-04,,27.98,,21.46,,39.73,,70.57,,Positive,53.5,,Positive,33.73,,Cannot be determined,Positive,Negative,Not available,HPV18|HPV58|HPV73
+SYNTH_02,DONOR_0569,,,TREATMENT_1137,,1996-06-25,,58.35,,78.64,,62.47,,58.48,,Not applicable,,,,14.62,,Equivocal,,Not applicable,Not available,
+SYNTH_02,DONOR_0570,,,,FOLLOW_UP_0195,2026-10-18,,,Currently incomplete,16.94,,,Currently incomplete,85.0,,Not available,24.74,,Not available,8.3,,,Negative,Positive,Not available,HPV56|HPV35|HPV68
+SYNTH_02,DONOR_0571,,,,,2050-06-07,,,Not available,65.03,,43.82,,34.38,,Negative,,,Negative,,,Negative,Not available,Not available,Positive,HPV18|HPV73|HPV35
+SYNTH_02,DONOR_0572,SPECIMEN_0572,,,,1979-02-17,,82.36,,73.27,,25.21,,15.83,,Cannot be determined,,,Positive,27.38,,Equivocal,Cannot be determined,Not available,Negative,HPV45|HPV51|HPV58
+SYNTH_02,DONOR_0573,,DIAG_0573,,,2038-02-18,,17.72,,,Not available,54.72,,80.27,,Not applicable,,,Positive,61.53,,Positive,Negative,Cannot be determined,Not available,HPV39|HPV59|HPV73
+SYNTH_02,DONOR_0574,,,TREATMENT_1147,,2002-03-28,,81.36,,43.77,,60.24,,44.68,,Negative,,,Cannot be determined,,,Not available,Not available,Not available,Not applicable,HPV31|HPV66|HPV45
+SYNTH_02,DONOR_0575,,,,FOLLOW_UP_0200,1967-12-19,,90.16,,,Not available,32.38,,63.41,,Not applicable,,,Cannot be determined,,,Not applicable,,Negative,Cannot be determined,HPV18|HPV52|HPV59
+SYNTH_02,DONOR_0576,,,,,2009-01-14,,,Currently incomplete,18.12,,48.52,,50.43,,Cannot be determined,,,Positive,79.22,,Negative,,Negative,Positive,
+SYNTH_02,DONOR_0577,SPECIMEN_0577,,,,,Not available,36.11,,59.5,,40.27,,48.52,,Positive,5.41,,,98.47,,Cannot be determined,Not applicable,Cannot be determined,Negative,HPV33|HPV52|HPV68
+SYNTH_02,DONOR_0578,,DIAG_0578,,,1943-09-27,,51.91,,25.61,,67.07,,97.96,,Negative,,,Negative,,,,,Negative,Not applicable,HPV52|HPV16|HPV56
+SYNTH_02,DONOR_0579,,,TREATMENT_1157,,2025-12-06,,29.81,,49.74,,,Currently incomplete,88.97,,Not available,21.32,,Not applicable,,,Equivocal,Negative,Negative,Not applicable,HPV58|HPV68|HPV73
+SYNTH_02,DONOR_0580,,,,FOLLOW_UP_0205,2044-06-05,,41.94,,56.74,,27.1,,33.5,,Not applicable,,,Cannot be determined,,,Not applicable,,Positive,Not available,HPV39|HPV56|HPV66
+SYNTH_02,DONOR_0581,,,,,1952-07-04,,,Not available,89.81,,39.51,,43.85,,Negative,,,Positive,39.34,,Not applicable,Equivocal,Cannot be determined,Not available,HPV16|HPV68|HPV45
+SYNTH_02,DONOR_0582,SPECIMEN_0582,,,,1986-11-21,,22.43,,83.18,,37.58,,59.79,,,52.07,,Not applicable,,,Not available,Equivocal,Cannot be determined,Not available,
+SYNTH_02,DONOR_0583,,DIAG_0583,,,1978-07-19,,24.39,,66.8,,44.41,,90.32,,Negative,,,Positive,11.35,,Not available,Negative,Positive,Positive,HPV58|HPV31|HPV35
+SYNTH_02,DONOR_0584,,,TREATMENT_1167,,1996-01-23,,,Currently incomplete,28.49,,10.46,,38.64,,Positive,41.95,,,60.94,,Not available,Positive,Positive,Negative,HPV68|HPV59|HPV35
+SYNTH_02,DONOR_0585,,,,FOLLOW_UP_0210,,Not available,74.49,,30.97,,79.84,,,Currently incomplete,Cannot be determined,,,Cannot be determined,,,Cannot be determined,Not available,Positive,Positive,HPV59|HPV73|HPV16
+SYNTH_02,DONOR_0586,,,,,2060-11-15,,33.85,,88.91,,32.68,,,Not available,Not available,98.42,,,25.12,,,Not available,Negative,Not available,HPV31|HPV45|HPV56
+SYNTH_02,DONOR_0587,SPECIMEN_0587,,,,,Not available,85.76,,83.91,,27.37,,20.71,,Positive,87.35,,Cannot be determined,,,,,Cannot be determined,Cannot be determined,HPV35|HPV33|HPV31
+SYNTH_02,DONOR_0588,,DIAG_0588,,,1935-05-26,,13.61,,93.07,,46.44,,,Not available,Not applicable,,,Positive,21.0,,Cannot be determined,Not available,Positive,Cannot be determined,HPV16|HPV66|HPV18
+SYNTH_02,DONOR_0589,,,TREATMENT_1177,,1941-03-30,,22.64,,49.87,,66.39,,88.64,,Not applicable,,,Not applicable,,,Cannot be determined,Positive,Not available,Not available,HPV52|HPV58|HPV73
+SYNTH_02,DONOR_0590,,,,FOLLOW_UP_0215,1968-04-28,,1.6,,44.06,,40.85,,25.81,,Negative,,,Positive,22.84,,,Not applicable,Not applicable,Positive,
+SYNTH_02,DONOR_0591,,,,,1980-05-23,,36.87,,79.36,,96.48,,1.84,,Not applicable,,,Not applicable,,,Cannot be determined,Not available,Positive,Not available,HPV51|HPV18|HPV35
+SYNTH_02,DONOR_0592,SPECIMEN_0592,,,,1937-08-05,,51.42,,42.76,,85.56,,78.1,,Cannot be determined,,,Not available,77.23,,Not applicable,Positive,Positive,Negative,HPV45|HPV56|HPV33
+SYNTH_02,DONOR_0593,,DIAG_0593,,,2041-03-22,,,Currently incomplete,22.85,,20.28,,99.54,,Positive,22.77,,,5.18,,Not available,Not applicable,Positive,Negative,HPV31|HPV35|HPV73
+SYNTH_02,DONOR_0594,,,TREATMENT_1187,,,Not available,,Not available,65.56,,19.81,,42.66,,Not applicable,,,Positive,75.98,,Not applicable,Positive,Negative,Negative,HPV68|HPV73|HPV31
+SYNTH_02,DONOR_0595,,,,FOLLOW_UP_0220,1974-01-17,,45.89,,50.79,,,Currently incomplete,52.98,,Not available,98.79,,Not available,45.17,,Equivocal,,Positive,Not applicable,HPV68|HPV59|HPV35
+SYNTH_02,DONOR_0596,,,,,2031-01-10,,,Currently incomplete,81.31,,34.39,,13.59,,Not applicable,,,Negative,,,Negative,,Not applicable,Positive,HPV66|HPV18|HPV35
+SYNTH_02,DONOR_0597,SPECIMEN_0597,,,,1962-10-05,,,Currently incomplete,59.92,,,Not available,91.3,,Not applicable,,,,62.51,,,Positive,Not applicable,Negative,HPV33|HPV39|HPV52
+SYNTH_02,DONOR_0598,,DIAG_0598,,,2056-06-26,,80.02,,87.86,,23.79,,11.26,,Not available,86.85,,Cannot be determined,,,Cannot be determined,Equivocal,Negative,Positive,HPV16|HPV52|HPV66
+SYNTH_02,DONOR_0599,,,TREATMENT_1197,,1977-04-29,,89.31,,23.14,,61.42,,95.46,,Not available,20.55,,Positive,83.92,,Not applicable,Positive,Negative,Not applicable,HPV66|HPV33|HPV45
+SYNTH_02,DONOR_0600,,,,FOLLOW_UP_0225,,Not available,55.8,,11.64,,64.66,,50.0,,Negative,,,Negative,,,Positive,Equivocal,Not applicable,Not applicable,HPV39|HPV16|HPV51
+SYNTH_02,DONOR_0601,,,,,1963-01-14,,93.33,,46.34,,61.99,,69.21,,Not available,3.27,,Cannot be determined,,,Not applicable,,Positive,Negative,HPV45|HPV56|HPV51
+SYNTH_02,DONOR_0602,SPECIMEN_0602,,,,1950-05-30,,35.84,,34.52,,62.14,,34.77,,Not applicable,,,Not available,60.24,,Negative,Positive,Cannot be determined,Not applicable,HPV52|HPV68|HPV18
+SYNTH_02,DONOR_0603,,DIAG_0603,,,2000-08-26,,28.41,,63.12,,18.27,,54.1,,Not available,21.27,,Negative,,,Cannot be determined,Positive,Not applicable,Negative,HPV52|HPV35|HPV45
+SYNTH_02,DONOR_0604,,,TREATMENT_1207,,1966-11-02,,38.33,,93.79,,15.73,,91.93,,Not applicable,,,Negative,,,Equivocal,Negative,Cannot be determined,Cannot be determined,HPV39|HPV52|HPV33
+SYNTH_02,DONOR_0605,,,,FOLLOW_UP_0230,1976-07-28,,88.24,,4.72,,74.79,,,Currently incomplete,Not available,81.09,,,13.32,,,Not applicable,Not available,Positive,HPV56|HPV35|HPV58
+SYNTH_02,DONOR_0606,,,,,2016-02-05,,18.68,,84.97,,60.71,,84.48,,Positive,84.62,,,58.19,,,Not applicable,Not available,Negative,HPV35|HPV56|HPV58
+SYNTH_02,DONOR_0607,SPECIMEN_0607,,,,2027-06-02,,29.21,,64.07,,88.32,,88.58,,Not available,40.67,,Not available,64.87,,Negative,Positive,Cannot be determined,Negative,HPV39|HPV18|HPV31
+SYNTH_02,DONOR_0608,,DIAG_0608,,,1930-11-08,,12.13,,61.34,,91.54,,72.55,,Negative,,,Negative,,,,Cannot be determined,Not applicable,Negative,
+SYNTH_02,DONOR_0609,,,TREATMENT_1217,,2032-11-14,,,Currently incomplete,34.5,,90.85,,78.69,,Negative,,,Not applicable,,,,Positive,Negative,Negative,HPV52|HPV45|HPV66
+SYNTH_02,DONOR_0610,,,,FOLLOW_UP_0235,1991-12-25,,51.38,,,Currently incomplete,60.19,,72.45,,Not applicable,,,Cannot be determined,,,Cannot be determined,Not available,Negative,Cannot be determined,HPV51|HPV68|HPV18
+SYNTH_02,DONOR_0611,,,,,1990-05-20,,57.46,,65.27,,74.98,,65.14,,Cannot be determined,,,Not available,5.09,,Not available,,Not available,Positive,HPV56|HPV16|HPV52
+SYNTH_02,DONOR_0612,SPECIMEN_0612,,,,2060-12-14,,71.35,,80.94,,,Currently incomplete,14.45,,Cannot be determined,,,Cannot be determined,,,,,Negative,Cannot be determined,HPV68|HPV18|HPV16
+SYNTH_02,DONOR_0613,,DIAG_0613,,,2033-03-23,,50.66,,98.24,,60.43,,27.97,,Positive,66.76,,Not available,95.41,,Equivocal,Negative,Positive,Cannot be determined,
+SYNTH_02,DONOR_0614,,,TREATMENT_1227,,1945-12-25,,27.44,,3.74,,78.99,,96.94,,Negative,,,Not available,75.45,,Not applicable,Negative,Not applicable,Negative,
+SYNTH_02,DONOR_0615,,,,FOLLOW_UP_0240,,Not available,42.29,,85.96,,23.16,,,Not available,,59.97,,Cannot be determined,,,Not available,,Cannot be determined,Not available,
+SYNTH_02,DONOR_0616,,,,,2020-11-23,,3.13,,55.84,,,Not available,66.46,,,87.68,,Positive,49.94,,Negative,,Cannot be determined,Not available,HPV35|HPV56|HPV18
+SYNTH_02,DONOR_0617,SPECIMEN_0617,,,,2015-07-12,,81.51,,48.22,,79.43,,13.57,,Not available,71.79,,Cannot be determined,,,Not applicable,Positive,Negative,Negative,HPV73|HPV33|HPV51
+SYNTH_02,DONOR_0618,,DIAG_0618,,,,Not available,97.81,,8.59,,24.42,,76.14,,Positive,3.03,,Not applicable,,,Not available,,Positive,Negative,HPV56|HPV68|HPV31
+SYNTH_02,DONOR_0619,,,TREATMENT_1237,,2049-05-28,,66.33,,95.55,,87.46,,70.26,,Positive,60.72,,Negative,,,Not applicable,,Not applicable,Not available,HPV66|HPV35|HPV73
+SYNTH_02,DONOR_0620,,,,FOLLOW_UP_0245,1999-10-16,,42.02,,44.02,,59.33,,61.37,,Positive,32.1,,,84.05,,Positive,,Not applicable,Not applicable,
+SYNTH_02,DONOR_0621,,,,,1992-04-15,,7.53,,92.43,,69.68,,,Currently incomplete,,78.05,,,29.82,,Positive,Not available,Positive,Negative,
+SYNTH_02,DONOR_0622,SPECIMEN_0622,,,,,Not available,67.46,,69.98,,26.38,,90.09,,Negative,,,Not available,31.84,,,Negative,Not available,Not available,HPV58|HPV31|HPV16
+SYNTH_02,DONOR_0623,,DIAG_0623,,,1965-06-11,,7.92,,63.54,,70.8,,78.58,,,67.06,,Not applicable,,,Negative,Cannot be determined,Not applicable,Cannot be determined,HPV18|HPV73|HPV52
+SYNTH_02,DONOR_0624,,,TREATMENT_1247,,1976-03-04,,59.91,,25.68,,55.87,,80.99,,Not available,85.43,,Cannot be determined,,,Negative,Not available,Not applicable,Positive,HPV68|HPV39|HPV52
+SYNTH_02,DONOR_0625,,,,FOLLOW_UP_0250,2032-06-18,,21.74,,13.86,,41.88,,40.38,,Cannot be determined,,,Not applicable,,,,Cannot be determined,Negative,Cannot be determined,
+SYNTH_03,DONOR_1001,,,,,1979-04-12,,90.06,,79.27,,2.73,,30.12,,Not applicable,,,Negative,,,Not applicable,Negative,Not available,Cannot be determined,
+SYNTH_03,DONOR_1002,SPECIMEN_1002,,,,1946-04-29,,28.54,,52.72,,95.47,,,Currently incomplete,Cannot be determined,,,Cannot be determined,,,Not applicable,Cannot be determined,Negative,Not applicable,HPV18|HPV58|HPV39
+SYNTH_03,DONOR_1003,,DIAG_1003,,,2037-10-31,,93.59,,53.07,,,Currently incomplete,89.57,,Positive,21.96,,Not available,50.88,,Negative,Not available,Not available,Not applicable,HPV68|HPV66|HPV59
+SYNTH_03,DONOR_1004,,,TREATMENT_2007,,2047-09-11,,,Not available,70.09,,25.96,,97.69,,Positive,78.84,,,85.37,,Equivocal,Not available,Not applicable,Cannot be determined,HPV58|HPV56|HPV39
+SYNTH_03,DONOR_1005,,,,FOLLOW_UP_0255,,Not available,67.24,,65.01,,26.74,,90.18,,Cannot be determined,,,,53.39,,Cannot be determined,Positive,Not available,Not applicable,HPV33|HPV52|HPV56
+SYNTH_03,DONOR_1006,,,,,2029-08-23,,36.79,,75.67,,9.58,,83.08,,Not applicable,,,Not available,6.04,,,,Not available,Not applicable,HPV39|HPV56|HPV16
+SYNTH_03,DONOR_1007,SPECIMEN_1007,,,,1973-10-21,,97.05,,18.37,,19.34,,32.0,,Not available,97.98,,Negative,,,Positive,Positive,Cannot be determined,Cannot be determined,HPV51|HPV52|HPV59
+SYNTH_03,DONOR_1008,,DIAG_1008,,,1971-12-22,,0.25,,35.46,,1.47,,84.02,,,7.76,,Positive,31.17,,Not applicable,,Not applicable,Cannot be determined,HPV16|HPV35|HPV39
+SYNTH_03,DONOR_1009,,,TREATMENT_2017,,1979-06-11,,68.02,,74.4,,99.2,,63.24,,Not applicable,,,Not available,10.19,,Cannot be determined,Cannot be determined,Negative,Not applicable,HPV31|HPV39|HPV35
+SYNTH_03,DONOR_1010,,,,FOLLOW_UP_0260,1992-08-19,,85.62,,94.76,,8.47,,69.79,,Not available,22.3,,Cannot be determined,,,Negative,Positive,Positive,Not available,HPV45|HPV18|HPV33
+SYNTH_03,DONOR_1011,,,,,2035-09-07,,62.64,,8.31,,47.27,,97.87,,Positive,64.26,,Cannot be determined,,,Not available,,Positive,Negative,HPV68|HPV39|HPV66
+SYNTH_03,DONOR_1012,SPECIMEN_1012,,,,2026-10-15,,34.9,,92.08,,18.75,,77.57,,Negative,,,,0.94,,Positive,Equivocal,Positive,Not applicable,HPV68|HPV59|HPV45
+SYNTH_03,DONOR_1013,,DIAG_1013,,,1935-03-04,,,Not available,35.59,,54.7,,72.27,,Cannot be determined,,,Negative,,,Cannot be determined,Negative,Not available,Cannot be determined,HPV45|HPV16|HPV59
+SYNTH_03,DONOR_1014,,,TREATMENT_2027,,1951-10-28,,16.49,,80.42,,24.23,,57.03,,Positive,10.61,,Not available,85.06,,Not applicable,Not available,Negative,Cannot be determined,HPV58|HPV51|HPV39
+SYNTH_03,DONOR_1015,,,,FOLLOW_UP_0265,2056-08-31,,,Not available,69.54,,61.78,,64.37,,Positive,31.81,,,45.97,,Not applicable,,Not available,Positive,HPV31|HPV73|HPV68
+SYNTH_03,DONOR_1016,,,,,1947-10-25,,80.43,,87.5,,44.72,,99.54,,,23.93,,Not available,40.61,,Cannot be determined,,Negative,Positive,HPV73|HPV18|HPV56
+SYNTH_03,DONOR_1017,SPECIMEN_1017,,,,2062-03-29,,42.27,,66.8,,59.68,,94.25,,Positive,83.36,,Not available,43.12,,Not applicable,Not applicable,Not available,Positive,HPV31|HPV68|HPV73
+SYNTH_03,DONOR_1018,,DIAG_1018,,,2036-08-24,,53.02,,9.85,,42.79,,70.29,,,99.6,,,31.64,,Positive,,Cannot be determined,Positive,HPV16|HPV18|HPV52
+SYNTH_03,DONOR_1019,,,TREATMENT_2037,,2006-04-21,,19.14,,60.97,,87.9,,1.11,,Not applicable,,,Cannot be determined,,,Not applicable,Not applicable,Positive,Negative,HPV31|HPV66|HPV52
+SYNTH_03,DONOR_1020,,,,FOLLOW_UP_0270,2018-01-19,,85.98,,9.24,,33.11,,45.62,,Not available,54.51,,Negative,,,Negative,Positive,Not applicable,Not available,
+SYNTH_03,DONOR_1021,,,,,1972-01-13,,83.88,,57.45,,,Currently incomplete,22.74,,,4.33,,Not available,20.34,,Equivocal,Negative,Not available,Cannot be determined,HPV52|HPV73|HPV66
+SYNTH_03,DONOR_1022,SPECIMEN_1022,,,,2048-08-18,,41.54,,86.43,,98.7,,48.8,,Positive,37.04,,Not applicable,,,Positive,Equivocal,Not available,Cannot be determined,HPV73|HPV52|HPV33
+SYNTH_03,DONOR_1023,,DIAG_1023,,,1971-09-26,,46.21,,87.72,,85.34,,82.92,,Positive,80.31,,Cannot be determined,,,Negative,Cannot be determined,Cannot be determined,Negative,HPV68|HPV18|HPV31
+SYNTH_03,DONOR_1024,,,TREATMENT_2047,,2028-09-27,,85.75,,32.12,,64.65,,84.78,,Not available,60.14,,Positive,40.75,,,Not applicable,Not applicable,Negative,HPV39|HPV31|HPV56
+SYNTH_03,DONOR_1025,,,,FOLLOW_UP_0275,1984-03-05,,63.07,,83.14,,88.65,,24.34,,Negative,,,,42.77,,Negative,Cannot be determined,Positive,Cannot be determined,HPV33|HPV68|HPV73
+SYNTH_03,DONOR_1026,,,,,2020-02-09,,99.93,,70.0,,24.43,,94.93,,Not applicable,,,Negative,,,,Positive,Positive,Negative,
+SYNTH_03,DONOR_1027,SPECIMEN_1027,,,,2023-06-01,,88.99,,97.41,,,Not available,55.69,,Cannot be determined,,,,18.83,,Equivocal,Positive,Positive,Positive,HPV56|HPV35|HPV33
+SYNTH_03,DONOR_1028,,DIAG_1028,,,1952-06-02,,6.84,,78.31,,51.05,,26.18,,Negative,,,,24.29,,Not applicable,Cannot be determined,Cannot be determined,Not available,HPV73|HPV39|HPV68
+SYNTH_03,DONOR_1029,,,TREATMENT_2057,,1997-09-30,,91.2,,80.22,,2.68,,,Currently incomplete,Not applicable,,,,76.67,,Negative,Not available,Not applicable,Negative,HPV45|HPV68|HPV31
+SYNTH_03,DONOR_1030,,,,FOLLOW_UP_0280,1961-11-22,,90.07,,61.84,,79.34,,13.04,,Cannot be determined,,,Not applicable,,,Not applicable,Not available,Cannot be determined,Not available,HPV33|HPV52|HPV45
+SYNTH_03,DONOR_1031,,,,,1975-06-13,,89.44,,,Currently incomplete,46.17,,11.63,,,0.14,,,29.01,,Not available,Equivocal,Not available,Positive,HPV52|HPV68|HPV59
+SYNTH_03,DONOR_1032,SPECIMEN_1032,,,,2012-08-01,,90.81,,,Currently incomplete,75.0,,26.89,,Not applicable,,,Negative,,,Equivocal,Positive,Not applicable,Negative,HPV68|HPV56|HPV58
+SYNTH_03,DONOR_1033,,DIAG_1033,,,2009-10-02,,18.24,,18.41,,53.02,,72.01,,Not available,37.47,,Cannot be determined,,,Not available,Not applicable,Positive,Not available,HPV58|HPV18|HPV51
+SYNTH_03,DONOR_1034,,,TREATMENT_2067,,1949-08-15,,93.75,,96.28,,7.0,,91.64,,Not applicable,,,Positive,85.1,,Positive,Equivocal,Positive,Not applicable,HPV56|HPV31|HPV73
+SYNTH_03,DONOR_1035,,,,FOLLOW_UP_0285,2010-09-24,,36.91,,79.23,,65.75,,88.64,,Not applicable,,,Not applicable,,,Not applicable,Equivocal,Not applicable,Negative,HPV18|HPV52|HPV39
+SYNTH_03,DONOR_1036,,,,,1987-12-23,,58.12,,75.53,,,Currently incomplete,50.5,,Not available,79.36,,Not available,27.07,,Not applicable,Positive,Cannot be determined,Negative,HPV52|HPV31|HPV18
+SYNTH_03,DONOR_1037,SPECIMEN_1037,,,,2023-08-10,,56.52,,17.29,,31.02,,66.16,,Not applicable,,,Positive,97.34,,Negative,,Cannot be determined,Negative,HPV68|HPV33|HPV58
+SYNTH_03,DONOR_1038,,DIAG_1038,,,1936-05-29,,10.1,,89.37,,55.58,,19.95,,Cannot be determined,,,Negative,,,Positive,,Negative,Cannot be determined,
+SYNTH_03,DONOR_1039,,,TREATMENT_2077,,2047-04-01,,55.39,,80.13,,30.76,,95.1,,Negative,,,Not applicable,,,,Not applicable,Cannot be determined,Negative,HPV66|HPV51|HPV56
+SYNTH_03,DONOR_1040,,,,FOLLOW_UP_0290,,Not available,49.31,,54.9,,83.88,,77.45,,Not applicable,,,Positive,45.29,,,,Not applicable,Negative,HPV59|HPV66|HPV58
+SYNTH_03,DONOR_1041,,,,,1944-05-03,,65.09,,0.94,,55.55,,60.87,,,78.71,,Cannot be determined,,,Not available,Equivocal,Not applicable,Negative,HPV45|HPV66|HPV51
+SYNTH_03,DONOR_1042,SPECIMEN_1042,,,,1978-06-16,,57.91,,96.05,,68.76,,59.74,,Not applicable,,,Not available,97.26,,Not applicable,Positive,Cannot be determined,Not available,HPV39|HPV35|HPV18
+SYNTH_03,DONOR_1043,,DIAG_1043,,,2049-02-28,,65.21,,32.97,,10.53,,45.44,,Negative,,,Not available,23.5,,Cannot be determined,,Cannot be determined,Not available,HPV16|HPV66|HPV52
+SYNTH_03,DONOR_1044,,,TREATMENT_2087,,1929-05-23,,39.64,,41.6,,60.71,,,Not available,Negative,,,Cannot be determined,,,,Negative,Positive,Negative,HPV56|HPV31|HPV39
+SYNTH_03,DONOR_1045,,,,FOLLOW_UP_0295,1966-02-24,,93.06,,5.76,,15.01,,32.77,,Positive,1.15,,Cannot be determined,,,Positive,Equivocal,Negative,Positive,HPV39|HPV68|HPV45
+SYNTH_03,DONOR_1046,,,,,,Currently incomplete,15.15,,94.98,,67.69,,24.8,,Not applicable,,,,89.06,,Negative,Not applicable,Cannot be determined,Not applicable,
+SYNTH_03,DONOR_1047,SPECIMEN_1047,,,,1966-12-10,,62.52,,90.25,,44.55,,45.62,,,66.4,,Cannot be determined,,,Not available,Equivocal,Not applicable,Not applicable,HPV68|HPV16|HPV59
+SYNTH_03,DONOR_1048,,DIAG_1048,,,2038-05-03,,57.08,,77.03,,76.98,,,Not available,,64.84,,Cannot be determined,,,,,Negative,Not available,
+SYNTH_03,DONOR_1049,,,TREATMENT_2097,,1938-07-06,,32.55,,36.15,,58.92,,,Currently incomplete,Not available,22.46,,Negative,,,Equivocal,,Not applicable,Cannot be determined,HPV59|HPV16|HPV51
+SYNTH_03,DONOR_1050,,,,FOLLOW_UP_0300,1938-10-11,,51.6,,57.17,,,Not available,2.78,,Not applicable,,,Not available,79.91,,Negative,Equivocal,Not available,Not applicable,
+SYNTH_03,DONOR_1051,,,,,1983-04-28,,40.16,,35.64,,70.12,,86.92,,Not applicable,,,,64.68,,,Not available,Positive,Negative,HPV51|HPV31|HPV16
+SYNTH_03,DONOR_1052,SPECIMEN_1052,,,,,Currently incomplete,82.82,,75.81,,,Not available,,Not available,Negative,,,Negative,,,,Not available,Negative,Not available,
+SYNTH_03,DONOR_1053,,DIAG_1053,,,1938-06-22,,,Currently incomplete,63.88,,23.45,,2.99,,Not applicable,,,Positive,83.36,,,Not available,Not available,Positive,HPV52|HPV66|HPV73
+SYNTH_03,DONOR_1054,,,TREATMENT_2107,,2055-10-21,,21.8,,,Not available,47.89,,5.9,,Cannot be determined,,,Not applicable,,,Not available,Cannot be determined,Positive,Negative,HPV73|HPV59|HPV39
+SYNTH_03,DONOR_1055,,,,FOLLOW_UP_0305,1948-05-02,,33.45,,32.31,,99.84,,49.71,,Not applicable,,,Cannot be determined,,,Positive,Equivocal,Negative,Not available,
+SYNTH_03,DONOR_1056,,,,,2040-08-20,,12.86,,38.2,,83.65,,55.46,,Not applicable,,,,83.65,,,Not applicable,Negative,Not applicable,
+SYNTH_03,DONOR_1057,SPECIMEN_1057,,,,2010-09-10,,17.97,,,Not available,58.33,,,Not available,Not applicable,,,Negative,,,,Not available,Negative,Not applicable,HPV58|HPV16|HPV66
+SYNTH_03,DONOR_1058,,DIAG_1058,,,2011-08-05,,45.12,,44.03,,91.53,,7.71,,Not available,30.31,,Positive,12.93,,Equivocal,Negative,Not applicable,Positive,HPV45|HPV51|HPV39
+SYNTH_03,DONOR_1059,,,TREATMENT_2117,,1995-10-02,,74.06,,83.62,,51.35,,50.87,,Positive,29.42,,,89.45,,,Equivocal,Cannot be determined,Not available,HPV45|HPV73|HPV33
+SYNTH_03,DONOR_1060,,,,FOLLOW_UP_0310,2048-06-08,,54.39,,28.29,,24.34,,97.48,,Positive,0.98,,Not applicable,,,Not available,Cannot be determined,Not applicable,Not available,HPV68|HPV59|HPV31
+SYNTH_03,DONOR_1061,,,,,2038-09-05,,95.2,,,Not available,13.36,,70.27,,Positive,25.27,,Not applicable,,,Negative,Cannot be determined,Negative,Positive,
+SYNTH_03,DONOR_1062,SPECIMEN_1062,,,,2040-09-30,,,Not available,,Currently incomplete,,Currently incomplete,25.76,,Not available,36.53,,,91.74,,Cannot be determined,Positive,Not applicable,Cannot be determined,HPV39|HPV45|HPV16
+SYNTH_03,DONOR_1063,,DIAG_1063,,,1960-10-18,,53.28,,84.47,,58.79,,34.09,,Not available,6.71,,Not available,81.83,,Positive,,Not applicable,Not available,HPV66|HPV51|HPV33
+SYNTH_03,DONOR_1064,,,TREATMENT_2127,,2010-06-03,,45.67,,34.19,,36.59,,,Not available,Positive,96.06,,Not available,0.04,,,Not available,Not applicable,Positive,HPV18|HPV68|HPV52
+SYNTH_03,DONOR_1065,,,,FOLLOW_UP_0315,2032-06-18,,,Not available,,Currently incomplete,70.1,,36.05,,Not applicable,,,Not available,58.37,,Positive,Negative,Not available,Cannot be determined,HPV31|HPV58|HPV35
+SYNTH_03,DONOR_1066,,,,,2038-04-06,,45.39,,23.01,,72.66,,23.03,,Not available,77.45,,Cannot be determined,,,,Cannot be determined,Positive,Cannot be determined,HPV39|HPV73|HPV31
+SYNTH_03,DONOR_1067,SPECIMEN_1067,,,,,Not available,,Not available,30.14,,65.66,,8.31,,Cannot be determined,,,Positive,7.8,,,Negative,Negative,Not available,
+SYNTH_03,DONOR_1068,,DIAG_1068,,,2033-01-29,,66.09,,92.95,,,Currently incomplete,,Currently incomplete,Not available,9.86,,Not applicable,,,Positive,Positive,Cannot be determined,Not available,HPV73|HPV35|HPV45
+SYNTH_03,DONOR_1069,,,TREATMENT_2137,,1967-03-31,,60.75,,61.02,,,Not available,19.17,,Cannot be determined,,,Cannot be determined,,,Not applicable,Cannot be determined,Not applicable,Not applicable,
+SYNTH_03,DONOR_1070,,,,FOLLOW_UP_0320,,Currently incomplete,45.34,,67.75,,42.74,,71.41,,Not applicable,,,,53.36,,Negative,Cannot be determined,Positive,Positive,HPV66|HPV18|HPV59
+SYNTH_03,DONOR_1071,,,,,1969-11-09,,3.97,,99.29,,20.52,,26.73,,Negative,,,Cannot be determined,,,Not applicable,Positive,Positive,Not applicable,HPV18|HPV39|HPV58
+SYNTH_03,DONOR_1072,SPECIMEN_1072,,,,2005-11-22,,19.07,,14.38,,45.29,,95.15,,,34.73,,,15.77,,Positive,,Cannot be determined,Not applicable,
+SYNTH_03,DONOR_1073,,DIAG_1073,,,2016-09-28,,88.26,,36.47,,12.0,,96.71,,Not available,94.37,,Not applicable,,,Positive,Not applicable,Not available,Cannot be determined,HPV51|HPV52|HPV16
+SYNTH_03,DONOR_1074,,,TREATMENT_2147,,1992-02-08,,70.24,,12.53,,72.06,,18.96,,Positive,34.33,,,75.33,,Not applicable,,Positive,Negative,HPV18|HPV59|HPV52
+SYNTH_03,DONOR_1075,,,,FOLLOW_UP_0325,2061-04-09,,93.37,,37.15,,49.67,,60.03,,Cannot be determined,,,Positive,27.69,,Equivocal,Negative,Positive,Negative,HPV39|HPV52|HPV35
+SYNTH_03,DONOR_1076,,,,,2056-09-03,,53.86,,57.59,,69.86,,97.93,,,79.38,,,15.27,,Positive,Not applicable,Positive,Positive,HPV52|HPV73|HPV56
+SYNTH_03,DONOR_1077,SPECIMEN_1077,,,,1972-10-28,,81.87,,52.0,,58.4,,64.91,,Not applicable,,,Positive,27.43,,Cannot be determined,,Not applicable,Negative,HPV18|HPV66|HPV45
+SYNTH_03,DONOR_1078,,DIAG_1078,,,2009-09-11,,22.26,,80.43,,49.31,,50.84,,,47.46,,,44.49,,Negative,Not available,Negative,Cannot be determined,
+SYNTH_03,DONOR_1079,,,TREATMENT_2157,,1959-05-14,,94.56,,9.54,,70.03,,99.58,,Negative,,,Not applicable,,,Equivocal,,Negative,Not available,HPV35|HPV58|HPV33
+SYNTH_03,DONOR_1080,,,,FOLLOW_UP_0330,2059-02-09,,41.51,,77.73,,21.95,,46.45,,,51.56,,Not applicable,,,,Not available,Not applicable,Not applicable,HPV56|HPV31|HPV35
+SYNTH_03,DONOR_1081,,,,,,Not available,9.15,,15.0,,44.55,,74.04,,Not applicable,,,Not available,77.45,,Not available,Negative,Not applicable,Cannot be determined,
+SYNTH_03,DONOR_1082,SPECIMEN_1082,,,,1975-09-01,,14.6,,,Not available,97.51,,39.98,,Positive,8.42,,Not applicable,,,,,Not applicable,Positive,
+SYNTH_03,DONOR_1083,,DIAG_1083,,,2034-07-16,,,Currently incomplete,30.29,,38.11,,94.21,,Positive,51.06,,Negative,,,Not available,Negative,Negative,Negative,
+SYNTH_03,DONOR_1084,,,TREATMENT_2167,,2055-01-21,,88.1,,31.57,,47.95,,73.8,,Not available,5.78,,Positive,36.09,,Cannot be determined,,Not available,Positive,HPV66|HPV68|HPV39
+SYNTH_03,DONOR_1085,,,,FOLLOW_UP_0335,1980-07-27,,25.17,,60.44,,,Not available,,Currently incomplete,Not applicable,,,,36.24,,Not applicable,,Not applicable,Not applicable,HPV31|HPV39|HPV16
+SYNTH_03,DONOR_1086,,,,,2041-05-01,,63.76,,34.02,,13.94,,11.15,,Not available,17.41,,Not applicable,,,Positive,Not applicable,Not available,Not applicable,HPV33|HPV68|HPV45
+SYNTH_03,DONOR_1087,SPECIMEN_1087,,,,1984-03-10,,63.23,,98.22,,60.66,,39.92,,Cannot be determined,,,Positive,44.19,,Cannot be determined,Not applicable,Not applicable,Not available,
+SYNTH_03,DONOR_1088,,DIAG_1088,,,1949-04-23,,30.05,,26.98,,83.59,,10.01,,Cannot be determined,,,Cannot be determined,,,Positive,Not applicable,Cannot be determined,Not available,HPV39|HPV33|HPV56
+SYNTH_03,DONOR_1089,,,TREATMENT_2177,,2057-11-16,,,Currently incomplete,29.98,,14.07,,94.61,,Positive,73.29,,Not available,77.33,,Positive,Not available,Not applicable,Not applicable,HPV45|HPV18|HPV68
+SYNTH_03,DONOR_1090,,,,FOLLOW_UP_0340,2052-04-02,,31.37,,10.7,,14.22,,,Not available,Cannot be determined,,,Not applicable,,,Not applicable,Not applicable,Not applicable,Positive,HPV73|HPV56|HPV58
+SYNTH_03,DONOR_1091,,,,,1997-03-16,,78.71,,55.5,,,Not available,0.5,,,13.27,,Positive,57.98,,Not applicable,Cannot be determined,Cannot be determined,Positive,HPV39|HPV56|HPV52
+SYNTH_03,DONOR_1092,SPECIMEN_1092,,,,,Currently incomplete,24.5,,15.9,,36.82,,89.07,,Cannot be determined,,,,11.21,,Equivocal,Positive,Not applicable,Not available,HPV59|HPV73|HPV33
+SYNTH_03,DONOR_1093,,DIAG_1093,,,1949-02-01,,65.25,,76.65,,54.93,,22.71,,Not applicable,,,Not available,34.49,,,Positive,Not applicable,Positive,HPV51|HPV31|HPV68
+SYNTH_03,DONOR_1094,,,TREATMENT_2187,,2011-06-29,,13.98,,1.2,,38.17,,59.12,,Not available,59.16,,Not available,60.32,,Cannot be determined,,Not applicable,Not available,HPV35|HPV59|HPV39
+SYNTH_03,DONOR_1095,,,,FOLLOW_UP_0345,1965-07-06,,94.06,,17.57,,84.71,,,Not available,Negative,,,,20.62,,Not available,Not applicable,Not available,Positive,
+SYNTH_03,DONOR_1096,,,,,2067-03-30,,92.13,,96.04,,93.61,,15.67,,,14.63,,Positive,73.06,,,,Positive,Not applicable,HPV31|HPV35|HPV39
+SYNTH_03,DONOR_1097,SPECIMEN_1097,,,,2067-01-12,,46.74,,18.56,,6.16,,72.94,,Cannot be determined,,,Cannot be determined,,,,Equivocal,Positive,Not applicable,HPV39|HPV52|HPV45
+SYNTH_03,DONOR_1098,,DIAG_1098,,,1976-02-20,,71.07,,26.45,,,Currently incomplete,30.52,,Positive,33.66,,Cannot be determined,,,Negative,Negative,Cannot be determined,Negative,HPV51|HPV59|HPV35
+SYNTH_03,DONOR_1099,,,TREATMENT_2197,,2034-06-20,,72.22,,65.1,,46.02,,61.98,,Not available,63.17,,Not applicable,,,Not available,Cannot be determined,Cannot be determined,Cannot be determined,HPV39|HPV58|HPV66
+SYNTH_03,DONOR_1100,,,,FOLLOW_UP_0350,1995-01-07,,84.73,,91.24,,61.69,,38.74,,,55.76,,Positive,23.42,,Equivocal,Negative,Cannot be determined,Not available,
+SYNTH_03,DONOR_1101,,,,,2032-10-02,,98.56,,,Not available,76.82,,81.34,,Not available,10.89,,Not applicable,,,Cannot be determined,Equivocal,Negative,Positive,HPV16|HPV52|HPV31
+SYNTH_03,DONOR_1102,SPECIMEN_1102,,,,1945-03-30,,79.45,,,Currently incomplete,33.68,,92.44,,Not applicable,,,Positive,77.49,,Negative,Cannot be determined,Positive,Cannot be determined,
+SYNTH_03,DONOR_1103,,DIAG_1103,,,1962-03-14,,88.95,,57.96,,48.22,,14.01,,Not applicable,,,Positive,42.26,,,Equivocal,Not available,Cannot be determined,HPV66|HPV58|HPV68
+SYNTH_03,DONOR_1104,,,TREATMENT_2207,,2010-04-11,,59.04,,87.87,,5.62,,58.4,,Negative,,,Negative,,,Not available,Negative,Not applicable,Cannot be determined,HPV31|HPV16|HPV18
+SYNTH_03,DONOR_1105,,,,FOLLOW_UP_0355,2005-02-12,,34.71,,37.57,,37.06,,41.49,,Positive,38.78,,,37.34,,Positive,Not available,Not available,Negative,HPV39|HPV68|HPV66
+SYNTH_03,DONOR_1106,,,,,1996-03-07,,77.89,,94.13,,,Not available,9.34,,Cannot be determined,,,Not applicable,,,Cannot be determined,Equivocal,Negative,Cannot be determined,HPV56|HPV66|HPV31
+SYNTH_03,DONOR_1107,SPECIMEN_1107,,,,2007-10-08,,91.72,,17.91,,11.09,,11.88,,Negative,,,Negative,,,Not applicable,Equivocal,Positive,Cannot be determined,HPV73|HPV59|HPV16
+SYNTH_03,DONOR_1108,,DIAG_1108,,,1991-07-30,,63.94,,99.3,,55.66,,41.47,,Cannot be determined,,,Cannot be determined,,,Negative,Positive,Not applicable,Cannot be determined,
+SYNTH_03,DONOR_1109,,,TREATMENT_2217,,2065-10-04,,27.31,,63.84,,41.07,,38.26,,Negative,,,,19.16,,Not available,Not available,Negative,Positive,HPV45|HPV39|HPV31
+SYNTH_03,DONOR_1110,,,,FOLLOW_UP_0360,1956-12-25,,58.1,,61.93,,21.78,,6.48,,,66.21,,Positive,14.73,,Cannot be determined,,Cannot be determined,Cannot be determined,HPV45|HPV52|HPV18
+SYNTH_03,DONOR_1111,,,,,1945-04-30,,19.87,,81.09,,99.88,,44.19,,Not available,63.34,,Positive,74.52,,Positive,Not available,Not applicable,Not available,HPV59|HPV16|HPV66
+SYNTH_03,DONOR_1112,SPECIMEN_1112,,,,1994-08-12,,14.59,,88.02,,16.82,,85.66,,Cannot be determined,,,Positive,99.22,,Positive,Positive,Positive,Negative,HPV73|HPV66|HPV56
+SYNTH_03,DONOR_1113,,DIAG_1113,,,2033-01-25,,51.78,,6.26,,36.71,,1.06,,Not applicable,,,Positive,72.01,,,Not available,Not applicable,Negative,
+SYNTH_03,DONOR_1114,,,TREATMENT_2227,,1971-12-13,,39.36,,59.38,,42.31,,4.64,,Not applicable,,,Not available,78.07,,,Positive,Not applicable,Cannot be determined,HPV52|HPV66|HPV45
+SYNTH_03,DONOR_1115,,,,FOLLOW_UP_0365,2062-12-17,,67.8,,88.4,,85.22,,0.24,,,32.41,,Positive,39.81,,,Equivocal,Positive,Not available,HPV73|HPV18|HPV59
+SYNTH_03,DONOR_1116,,,,,,Currently incomplete,47.56,,70.73,,74.43,,97.33,,,22.93,,Cannot be determined,,,Not applicable,Positive,Not applicable,Not available,HPV51|HPV68|HPV56
+SYNTH_03,DONOR_1117,SPECIMEN_1117,,,,1938-09-09,,58.36,,58.6,,90.95,,,Not available,Cannot be determined,,,Not available,52.11,,,Positive,Positive,Not applicable,HPV59|HPV18|HPV51
+SYNTH_03,DONOR_1118,,DIAG_1118,,,2063-03-03,,36.15,,70.76,,70.48,,91.26,,Not applicable,,,Positive,2.0,,Not available,Not applicable,Negative,Positive,HPV52|HPV58|HPV18
+SYNTH_03,DONOR_1119,,,TREATMENT_2237,,2026-02-13,,70.03,,50.89,,85.47,,91.99,,Positive,56.92,,Not applicable,,,Positive,Not available,Negative,Not available,HPV56|HPV39|HPV59
+SYNTH_03,DONOR_1120,,,,FOLLOW_UP_0370,1979-10-05,,12.6,,51.6,,22.22,,22.03,,Negative,,,,49.25,,Positive,Not available,Cannot be determined,Negative,HPV56|HPV51|HPV66
+SYNTH_03,DONOR_1121,,,,,1985-04-01,,,Currently incomplete,82.21,,50.69,,92.95,,Cannot be determined,,,Negative,,,Positive,Positive,Negative,Negative,HPV73|HPV59|HPV35
+SYNTH_03,DONOR_1122,SPECIMEN_1122,,,,1952-11-23,,28.02,,61.04,,71.27,,,Not available,Not available,91.53,,Negative,,,Cannot be determined,,Not applicable,Not available,HPV45|HPV18|HPV35
+SYNTH_03,DONOR_1123,,DIAG_1123,,,1997-12-31,,87.13,,,Not available,,Currently incomplete,45.12,,Negative,,,Not applicable,,,Equivocal,,Negative,Negative,HPV31|HPV16|HPV51
+SYNTH_03,DONOR_1124,,,TREATMENT_2247,,1947-08-02,,17.72,,74.54,,36.15,,68.18,,Not available,30.59,,Positive,3.44,,Cannot be determined,Positive,Cannot be determined,Not available,
+SYNTH_03,DONOR_1125,,,,FOLLOW_UP_0375,2018-12-04,,13.63,,26.56,,22.68,,97.86,,Positive,73.09,,Not applicable,,,Cannot be determined,Not applicable,Not available,Not applicable,HPV18|HPV16|HPV35
+SYNTH_04,DONOR_1501,,,,,2000-09-13,,41.44,,,Not available,36.07,,3.62,,Not available,2.32,,Not available,10.73,,,Not available,Cannot be determined,Positive,HPV45|HPV33|HPV35
+SYNTH_04,DONOR_1502,SPECIMEN_1502,,,,1955-03-13,,4.0,,52.82,,48.42,,66.38,,Not applicable,,,Not available,75.85,,Not applicable,Equivocal,Negative,Cannot be determined,HPV59|HPV39|HPV68
+SYNTH_04,DONOR_1503,,DIAG_1503,,,1967-01-16,,21.75,,66.29,,27.93,,92.47,,Negative,,,,94.05,,Not applicable,Cannot be determined,Cannot be determined,Positive,HPV18|HPV73|HPV16
+SYNTH_04,DONOR_1504,,,TREATMENT_3007,,,Currently incomplete,56.57,,,Currently incomplete,9.77,,,Currently incomplete,Cannot be determined,,,Positive,19.57,,Cannot be determined,Not applicable,Cannot be determined,Cannot be determined,HPV51|HPV59|HPV52
+SYNTH_04,DONOR_1505,,,,FOLLOW_UP_0380,1971-09-08,,39.52,,26.12,,96.45,,92.67,,,93.74,,Not applicable,,,Cannot be determined,Positive,Not applicable,Cannot be determined,HPV73|HPV31|HPV18
+SYNTH_04,DONOR_1506,,,,,2014-08-17,,65.88,,33.11,,,Not available,18.91,,Not applicable,,,Positive,82.97,,,Equivocal,Positive,Cannot be determined,HPV52|HPV45|HPV31
+SYNTH_04,DONOR_1507,SPECIMEN_1507,,,,2006-05-20,,60.46,,4.37,,28.43,,39.26,,Not available,1.63,,Not available,4.22,,Not applicable,Negative,Negative,Not applicable,HPV51|HPV31|HPV18
+SYNTH_04,DONOR_1508,,DIAG_1508,,,2062-10-04,,62.34,,84.15,,33.07,,39.73,,,52.05,,Negative,,,Equivocal,Negative,Cannot be determined,Cannot be determined,
+SYNTH_04,DONOR_1509,,,TREATMENT_3017,,2041-01-07,,20.93,,71.59,,40.21,,29.56,,,56.32,,Not available,59.89,,,Positive,Positive,Cannot be determined,HPV31|HPV45|HPV58
+SYNTH_04,DONOR_1510,,,,FOLLOW_UP_0385,1987-01-03,,46.11,,6.95,,66.12,,90.6,,Cannot be determined,,,Positive,49.54,,Positive,,Cannot be determined,Cannot be determined,HPV39|HPV16|HPV31
+SYNTH_04,DONOR_1511,,,,,2001-09-17,,98.81,,99.12,,11.41,,97.94,,,32.92,,Not available,48.85,,Not applicable,Equivocal,Positive,Positive,
+SYNTH_04,DONOR_1512,SPECIMEN_1512,,,,2043-08-07,,30.42,,15.47,,74.48,,3.11,,Negative,,,,7.78,,Negative,Positive,Positive,Not available,HPV16|HPV33|HPV56
+SYNTH_04,DONOR_1513,,DIAG_1513,,,1948-07-15,,44.67,,0.46,,24.27,,37.66,,Positive,57.96,,Cannot be determined,,,Not available,Positive,Negative,Not available,HPV39|HPV31|HPV73
+SYNTH_04,DONOR_1514,,,TREATMENT_3027,,2054-11-01,,28.59,,8.51,,57.17,,88.25,,,64.57,,Negative,,,Equivocal,Cannot be determined,Positive,Not available,
+SYNTH_04,DONOR_1515,,,,FOLLOW_UP_0390,1965-02-11,,65.23,,66.8,,20.08,,94.58,,Not applicable,,,Not applicable,,,,Not applicable,Cannot be determined,Cannot be determined,HPV73|HPV18|HPV52
+SYNTH_04,DONOR_1516,,,,,,Currently incomplete,56.8,,95.1,,49.37,,,Not available,Cannot be determined,,,Not applicable,,,Cannot be determined,Negative,Not applicable,Negative,
+SYNTH_04,DONOR_1517,SPECIMEN_1517,,,,,Not available,90.78,,,Currently incomplete,93.77,,33.95,,Cannot be determined,,,Not available,40.99,,,Negative,Not applicable,Not available,
+SYNTH_04,DONOR_1518,,DIAG_1518,,,1977-10-18,,,Currently incomplete,98.33,,85.19,,39.83,,Cannot be determined,,,Not available,93.91,,Positive,Positive,Not available,Not applicable,HPV35|HPV45|HPV16
+SYNTH_04,DONOR_1519,,,TREATMENT_3037,,2019-05-10,,37.62,,5.44,,,Currently incomplete,56.13,,Cannot be determined,,,Positive,4.06,,Equivocal,Cannot be determined,Cannot be determined,Cannot be determined,HPV31|HPV33|HPV52
+SYNTH_04,DONOR_1520,,,,FOLLOW_UP_0395,,Currently incomplete,69.99,,59.77,,91.23,,33.09,,Not applicable,,,Not available,12.99,,,Equivocal,Positive,Negative,
+SYNTH_04,DONOR_1521,,,,,1931-11-14,,26.01,,77.61,,62.93,,,Not available,Negative,,,Not available,31.87,,,Not available,Cannot be determined,Not applicable,HPV18|HPV31|HPV39
+SYNTH_04,DONOR_1522,SPECIMEN_1522,,,,2037-01-17,,75.22,,37.29,,94.51,,26.52,,,38.52,,Positive,87.37,,Equivocal,,Negative,Not applicable,HPV18|HPV31|HPV51
+SYNTH_04,DONOR_1523,,DIAG_1523,,,2000-09-15,,71.32,,46.43,,45.19,,53.25,,Not applicable,,,Not applicable,,,Negative,Not available,Negative,Positive,HPV68|HPV52|HPV16
+SYNTH_04,DONOR_1524,,,TREATMENT_3047,,2000-02-10,,4.07,,23.85,,72.41,,12.37,,Not available,30.87,,Not applicable,,,Equivocal,Cannot be determined,Negative,Not available,
+SYNTH_04,DONOR_1525,,,,FOLLOW_UP_0400,2000-09-03,,65.93,,82.64,,19.6,,54.34,,,15.46,,Negative,,,Positive,Positive,Negative,Negative,
+SYNTH_04,DONOR_1526,,,,,,Not available,1.12,,1.66,,17.84,,51.49,,Positive,94.67,,Cannot be determined,,,,,Cannot be determined,Cannot be determined,HPV18|HPV66|HPV68
+SYNTH_04,DONOR_1527,SPECIMEN_1527,,,,2049-11-03,,20.71,,93.29,,22.06,,40.09,,Not available,64.44,,,35.02,,Equivocal,Not available,Cannot be determined,Positive,HPV68|HPV33|HPV18
+SYNTH_04,DONOR_1528,,DIAG_1528,,,2021-08-29,,,Currently incomplete,53.96,,28.31,,26.54,,Positive,88.74,,Negative,,,Not available,Not available,Not applicable,Positive,
+SYNTH_04,DONOR_1529,,,TREATMENT_3057,,1977-06-12,,44.78,,92.97,,5.31,,55.44,,Not applicable,,,Not applicable,,,Not available,,Negative,Negative,HPV18|HPV73|HPV52
+SYNTH_04,DONOR_1530,,,,FOLLOW_UP_0405,1952-10-09,,85.76,,,Not available,61.95,,19.83,,Cannot be determined,,,Cannot be determined,,,Negative,Not applicable,Not applicable,Not applicable,HPV73|HPV39|HPV52
+SYNTH_04,DONOR_1531,,,,,1970-04-01,,58.62,,,Currently incomplete,,Currently incomplete,31.13,,Positive,14.35,,Negative,,,Cannot be determined,Negative,Negative,Not applicable,HPV33|HPV68|HPV16
+SYNTH_04,DONOR_1532,SPECIMEN_1532,,,,2023-09-12,,71.23,,62.97,,59.44,,90.47,,Positive,49.03,,Not available,10.6,,Not available,Positive,Not applicable,Not applicable,HPV52|HPV58|HPV66
+SYNTH_04,DONOR_1533,,DIAG_1533,,,2017-12-18,,17.92,,34.63,,5.16,,50.93,,Positive,23.81,,Not applicable,,,Not applicable,Not applicable,Positive,Not applicable,HPV39|HPV58|HPV52
+SYNTH_04,DONOR_1534,,,TREATMENT_3067,,1974-01-08,,,Not available,33.9,,22.76,,26.75,,,85.36,,Cannot be determined,,,Not applicable,Negative,Not applicable,Not applicable,HPV33|HPV52|HPV56
+SYNTH_04,DONOR_1535,,,,FOLLOW_UP_0410,1983-07-29,,98.52,,50.43,,62.59,,42.91,,Negative,,,,86.74,,Cannot be determined,Not applicable,Negative,Cannot be determined,HPV66|HPV68|HPV39
+SYNTH_04,DONOR_1536,,,,,2036-04-08,,11.29,,87.18,,6.26,,88.73,,Negative,,,Cannot be determined,,,Equivocal,,Not available,Cannot be determined,HPV31|HPV16|HPV68
+SYNTH_04,DONOR_1537,SPECIMEN_1537,,,,2040-07-30,,32.78,,16.97,,34.93,,34.26,,Not available,43.31,,Not applicable,,,Cannot be determined,Not available,Cannot be determined,Negative,
+SYNTH_04,DONOR_1538,,DIAG_1538,,,2029-08-25,,83.46,,50.15,,48.28,,67.51,,,67.84,,Not applicable,,,Cannot be determined,Positive,Positive,Negative,HPV31|HPV73|HPV35
+SYNTH_04,DONOR_1539,,,TREATMENT_3077,,,Not available,95.1,,88.28,,93.81,,5.63,,,99.44,,Cannot be determined,,,,Cannot be determined,Negative,Not applicable,HPV59|HPV52|HPV58
+SYNTH_04,DONOR_1540,,,,FOLLOW_UP_0415,2062-12-07,,17.23,,22.59,,18.72,,37.22,,Positive,65.07,,Cannot be determined,,,Not available,Not available,Positive,Not applicable,HPV16|HPV35|HPV66
+SYNTH_04,DONOR_1541,,,,,1952-06-07,,28.03,,71.92,,,Currently incomplete,18.02,,Not available,94.48,,Not available,59.28,,Negative,Cannot be determined,Not applicable,Not applicable,HPV58|HPV68|HPV45
+SYNTH_04,DONOR_1542,SPECIMEN_1542,,,,2044-08-11,,42.68,,83.58,,10.23,,17.89,,Not available,27.44,,,21.06,,Equivocal,Positive,Negative,Not applicable,
+SYNTH_04,DONOR_1543,,DIAG_1543,,,2062-09-18,,40.91,,,Not available,64.08,,49.09,,,8.37,,Positive,50.53,,Negative,Positive,Cannot be determined,Not available,HPV51|HPV39|HPV52
+SYNTH_04,DONOR_1544,,,TREATMENT_3087,,,Not available,22.59,,74.15,,52.37,,56.18,,Not available,18.9,,Cannot be determined,,,Not available,Not applicable,Not available,Not available,HPV33|HPV66|HPV35
+SYNTH_04,DONOR_1545,,,,FOLLOW_UP_0420,2008-06-30,,2.2,,7.27,,81.59,,91.74,,Not available,62.06,,Cannot be determined,,,Equivocal,Positive,Positive,Positive,HPV16|HPV18|HPV58
+SYNTH_04,DONOR_1546,,,,,2040-12-18,,2.22,,58.42,,89.49,,92.39,,Positive,95.49,,Not applicable,,,Positive,Not applicable,Positive,Negative,HPV58|HPV59|HPV35
+SYNTH_04,DONOR_1547,SPECIMEN_1547,,,,,Currently incomplete,91.49,,,Currently incomplete,36.97,,82.74,,,94.74,,Not available,92.22,,Equivocal,Not applicable,Not applicable,Not applicable,HPV66|HPV18|HPV33
+SYNTH_04,DONOR_1548,,DIAG_1548,,,2003-07-04,,92.32,,34.91,,,Currently incomplete,53.04,,Cannot be determined,,,Not applicable,,,Negative,Cannot be determined,Negative,Not applicable,
+SYNTH_04,DONOR_1549,,,TREATMENT_3097,,2059-10-03,,6.26,,49.05,,72.49,,96.85,,Not available,32.18,,,34.23,,Not available,,Cannot be determined,Not applicable,HPV68|HPV73|HPV39
+SYNTH_04,DONOR_1550,,,,FOLLOW_UP_0425,,Currently incomplete,53.01,,,Currently incomplete,53.27,,,Not available,Cannot be determined,,,Negative,,,Not available,Equivocal,Positive,Negative,HPV39|HPV66|HPV35
+SYNTH_04,DONOR_1551,,,,,1932-10-02,,31.92,,26.05,,69.48,,26.25,,Positive,39.88,,Not applicable,,,,Negative,Positive,Negative,HPV35|HPV59|HPV56
+SYNTH_04,DONOR_1552,SPECIMEN_1552,,,,1971-07-07,,98.51,,21.26,,31.83,,84.54,,Negative,,,Cannot be determined,,,,,Negative,Positive,HPV59|HPV73|HPV68
+SYNTH_04,DONOR_1553,,DIAG_1553,,,2029-01-16,,10.09,,66.75,,96.92,,11.27,,Cannot be determined,,,,10.51,,Positive,Not applicable,Cannot be determined,Negative,HPV68|HPV52|HPV39
+SYNTH_04,DONOR_1554,,,TREATMENT_3107,,2018-08-21,,84.27,,9.68,,,Not available,,Not available,Not available,5.37,,Not available,98.07,,Negative,Cannot be determined,Cannot be determined,Negative,
+SYNTH_04,DONOR_1555,,,,FOLLOW_UP_0430,1941-05-25,,52.66,,60.03,,6.35,,74.23,,Negative,,,Not applicable,,,Negative,Cannot be determined,Positive,Positive,HPV59|HPV16|HPV52
+SYNTH_04,DONOR_1556,,,,,2061-08-11,,63.94,,60.2,,9.33,,8.94,,,22.63,,Not applicable,,,Not available,Cannot be determined,Not available,Not available,HPV35|HPV33|HPV68
+SYNTH_04,DONOR_1557,SPECIMEN_1557,,,,2058-04-09,,58.5,,86.4,,99.57,,83.47,,Cannot be determined,,,Not available,38.74,,Cannot be determined,Not available,Cannot be determined,Not available,
+SYNTH_04,DONOR_1558,,DIAG_1558,,,1981-11-21,,82.92,,15.43,,70.74,,85.0,,Not available,14.7,,Cannot be determined,,,Positive,Not applicable,Not applicable,Cannot be determined,HPV18|HPV56|HPV73
+SYNTH_04,DONOR_1559,,,TREATMENT_3117,,1951-11-18,,39.16,,18.44,,4.05,,70.85,,Cannot be determined,,,Not available,32.65,,Not available,,Negative,Positive,
+SYNTH_04,DONOR_1560,,,,FOLLOW_UP_0435,2003-11-09,,,Not available,62.66,,19.18,,43.97,,,56.78,,Negative,,,Not available,,Positive,Positive,HPV33|HPV59|HPV31
+SYNTH_04,DONOR_1561,,,,,,Not available,89.47,,90.23,,2.89,,53.81,,,40.77,,Positive,88.65,,Cannot be determined,Positive,Not available,Negative,
+SYNTH_04,DONOR_1562,SPECIMEN_1562,,,,1931-12-06,,63.78,,39.11,,13.33,,21.3,,Negative,,,Negative,,,Equivocal,Positive,Not applicable,Not available,HPV35|HPV31|HPV45
+SYNTH_04,DONOR_1563,,DIAG_1563,,,2052-12-28,,43.18,,79.75,,43.47,,,Not available,Not available,8.22,,Positive,96.08,,Positive,,Positive,Not applicable,
+SYNTH_04,DONOR_1564,,,TREATMENT_3127,,2065-11-20,,82.27,,91.05,,22.13,,,Currently incomplete,Not available,58.82,,Not available,41.27,,Positive,,Negative,Positive,HPV51|HPV35|HPV56
+SYNTH_04,DONOR_1565,,,,FOLLOW_UP_0440,2036-07-26,,42.36,,90.94,,65.03,,,Currently incomplete,Cannot be determined,,,Not available,99.31,,Not available,Equivocal,Not available,Negative,HPV45|HPV58|HPV52
+SYNTH_04,DONOR_1566,,,,,1992-06-03,,31.99,,28.39,,90.46,,95.13,,Not applicable,,,Cannot be determined,,,Cannot be determined,Equivocal,Negative,Negative,HPV51|HPV58|HPV18
+SYNTH_04,DONOR_1567,SPECIMEN_1567,,,,2056-06-16,,80.98,,13.53,,60.5,,,Currently incomplete,Cannot be determined,,,Positive,94.54,,Not available,Equivocal,Not applicable,Cannot be determined,HPV31|HPV35|HPV51
+SYNTH_04,DONOR_1568,,DIAG_1568,,,1989-12-24,,,Currently incomplete,81.62,,91.25,,70.04,,Not applicable,,,Not applicable,,,Positive,,Negative,Not available,HPV58|HPV35|HPV66
+SYNTH_04,DONOR_1569,,,TREATMENT_3137,,2010-08-22,,93.12,,96.19,,58.14,,16.67,,Cannot be determined,,,Positive,71.72,,,Not applicable,Negative,Positive,HPV39|HPV66|HPV73
+SYNTH_04,DONOR_1570,,,,FOLLOW_UP_0445,2011-10-22,,10.13,,46.15,,63.28,,12.02,,Negative,,,Positive,78.4,,,Positive,Cannot be determined,Positive,HPV56|HPV16|HPV31
+SYNTH_04,DONOR_1571,,,,,1985-09-06,,19.66,,91.3,,86.12,,15.33,,,98.96,,Positive,48.42,,Equivocal,,Positive,Positive,HPV73|HPV51|HPV16
+SYNTH_04,DONOR_1572,SPECIMEN_1572,,,,1971-09-17,,62.67,,19.77,,40.22,,66.28,,Not available,36.7,,Cannot be determined,,,Positive,,Not available,Cannot be determined,HPV18|HPV66|HPV51
+SYNTH_04,DONOR_1573,,DIAG_1573,,,1996-05-09,,0.2,,4.27,,5.22,,98.56,,Cannot be determined,,,Not available,49.42,,Not available,,Not available,Negative,HPV52|HPV16|HPV59
+SYNTH_04,DONOR_1574,,,TREATMENT_3147,,1951-02-23,,61.1,,68.73,,48.62,,18.64,,Positive,50.75,,Negative,,,Not applicable,Equivocal,Not available,Positive,HPV73|HPV58|HPV51
+SYNTH_04,DONOR_1575,,,,FOLLOW_UP_0450,1986-12-18,,62.99,,29.93,,61.77,,43.26,,Positive,68.75,,Not applicable,,,,,Not applicable,Negative,HPV73|HPV45|HPV56
+SYNTH_04,DONOR_1576,,,,,1967-02-12,,25.13,,,Currently incomplete,89.35,,65.34,,Positive,95.91,,Cannot be determined,,,Positive,Not applicable,Cannot be determined,Positive,HPV45|HPV33|HPV39
+SYNTH_04,DONOR_1577,SPECIMEN_1577,,,,2056-04-03,,81.18,,99.25,,52.14,,98.92,,Negative,,,Positive,68.19,,,Not available,Positive,Not applicable,HPV51|HPV39|HPV31
+SYNTH_04,DONOR_1578,,DIAG_1578,,,2045-11-11,,,Currently incomplete,,Not available,53.41,,11.28,,Not applicable,,,Cannot be determined,,,,Positive,Cannot be determined,Not applicable,HPV16|HPV66|HPV35
+SYNTH_04,DONOR_1579,,,TREATMENT_3157,,1991-04-13,,91.31,,12.32,,68.57,,46.25,,Not available,48.66,,Positive,75.5,,Positive,,Cannot be determined,Not available,HPV66|HPV39|HPV56
+SYNTH_04,DONOR_1580,,,,FOLLOW_UP_0455,1954-04-21,,67.65,,28.09,,37.97,,93.35,,Cannot be determined,,,Positive,44.0,,Not applicable,Not applicable,Positive,Negative,HPV68|HPV66|HPV56
+SYNTH_04,DONOR_1581,,,,,1952-09-14,,62.82,,2.23,,36.84,,44.71,,Not applicable,,,Not available,13.54,,Equivocal,Positive,Positive,Negative,HPV18|HPV51|HPV33
+SYNTH_04,DONOR_1582,SPECIMEN_1582,,,,2034-03-06,,23.91,,93.17,,79.66,,89.26,,Positive,73.69,,,41.9,,Negative,Equivocal,Not available,Not available,
+SYNTH_04,DONOR_1583,,DIAG_1583,,,2037-02-19,,60.99,,57.3,,,Not available,5.97,,Positive,82.33,,,20.59,,,Equivocal,Negative,Not available,HPV16|HPV31|HPV68
+SYNTH_04,DONOR_1584,,,TREATMENT_3167,,,Not available,69.41,,24.05,,2.98,,50.67,,,95.21,,,67.98,,,Not applicable,Not applicable,Positive,HPV35|HPV68|HPV52
+SYNTH_04,DONOR_1585,,,,FOLLOW_UP_0460,1987-02-25,,52.59,,,Currently incomplete,73.98,,58.84,,Negative,,,,55.16,,Negative,,Negative,Not applicable,HPV73|HPV31|HPV39
+SYNTH_04,DONOR_1586,,,,,1932-09-21,,58.02,,10.13,,54.47,,42.38,,Cannot be determined,,,Cannot be determined,,,Not applicable,Negative,Not applicable,Negative,HPV58|HPV45|HPV18
+SYNTH_04,DONOR_1587,SPECIMEN_1587,,,,1985-12-07,,63.99,,31.67,,57.68,,73.45,,,44.09,,Not applicable,,,Negative,,Negative,Cannot be determined,HPV16|HPV52|HPV33
+SYNTH_04,DONOR_1588,,DIAG_1588,,,2067-03-13,,12.95,,28.12,,27.18,,7.01,,Not available,24.23,,,87.87,,,,Positive,Not applicable,HPV39|HPV16|HPV68
+SYNTH_04,DONOR_1589,,,TREATMENT_3177,,2013-06-07,,43.98,,51.7,,17.29,,55.11,,Negative,,,Cannot be determined,,,Cannot be determined,Cannot be determined,Cannot be determined,Cannot be determined,HPV58|HPV16|HPV33
+SYNTH_04,DONOR_1590,,,,FOLLOW_UP_0465,2066-11-06,,80.87,,79.36,,62.63,,18.4,,,34.88,,Positive,78.42,,Not available,,Positive,Negative,HPV59|HPV16|HPV35
+SYNTH_04,DONOR_1591,,,,,2008-08-09,,96.42,,87.32,,96.39,,17.64,,Negative,,,Cannot be determined,,,Cannot be determined,Not available,Not applicable,Negative,HPV16|HPV31|HPV33
+SYNTH_04,DONOR_1592,SPECIMEN_1592,,,,1942-08-09,,55.52,,95.06,,65.45,,71.77,,Not applicable,,,Positive,51.68,,Not applicable,Cannot be determined,Cannot be determined,Positive,HPV35|HPV73|HPV51
+SYNTH_04,DONOR_1593,,DIAG_1593,,,2001-01-20,,97.04,,,Not available,69.44,,21.11,,Negative,,,Positive,91.3,,,,Not applicable,Negative,HPV51|HPV31|HPV59
+SYNTH_04,DONOR_1594,,,TREATMENT_3187,,2050-03-11,,76.14,,49.42,,65.25,,49.33,,Negative,,,Not available,48.06,,Negative,Equivocal,Negative,Negative,HPV31|HPV58|HPV45
+SYNTH_04,DONOR_1595,,,,FOLLOW_UP_0470,2031-01-05,,50.25,,22.99,,26.34,,31.45,,,92.59,,Cannot be determined,,,,Negative,Positive,Cannot be determined,HPV33|HPV73|HPV56
+SYNTH_04,DONOR_1596,,,,,1941-12-27,,96.29,,,Currently incomplete,,Currently incomplete,90.38,,,50.13,,Positive,19.71,,Equivocal,Cannot be determined,Cannot be determined,Cannot be determined,
+SYNTH_04,DONOR_1597,SPECIMEN_1597,,,,1999-12-19,,,Not available,33.69,,96.39,,29.18,,Positive,12.56,,Not available,98.03,,Not applicable,Not available,Negative,Not applicable,HPV51|HPV16|HPV31
+SYNTH_04,DONOR_1598,,DIAG_1598,,,2040-04-18,,74.58,,12.6,,78.12,,99.7,,,26.23,,Cannot be determined,,,Negative,Not applicable,Not applicable,Cannot be determined,HPV16|HPV59|HPV68
+SYNTH_04,DONOR_1599,,,TREATMENT_3197,,1997-04-09,,41.3,,93.27,,3.27,,86.89,,Not applicable,,,Not available,37.09,,,Not applicable,Positive,Not applicable,HPV45|HPV59|HPV16
+SYNTH_04,DONOR_1600,,,,FOLLOW_UP_0475,1967-06-17,,,Currently incomplete,26.4,,90.78,,15.29,,Not available,35.84,,Not applicable,,,,,Not applicable,Not available,HPV66|HPV31|HPV73
+SYNTH_04,DONOR_1601,,,,,1994-11-20,,32.24,,69.86,,62.28,,23.77,,Not applicable,,,Cannot be determined,,,Negative,Not available,Positive,Negative,
+SYNTH_04,DONOR_1602,SPECIMEN_1602,,,,1963-10-06,,32.52,,99.82,,21.55,,,Not available,,35.91,,,87.07,,Negative,Not available,Not available,Not available,HPV45|HPV58|HPV73
+SYNTH_04,DONOR_1603,,DIAG_1603,,,1951-01-17,,3.18,,55.17,,68.66,,,Currently incomplete,Negative,,,Cannot be determined,,,,Positive,Not applicable,Cannot be determined,HPV39|HPV58|HPV59
+SYNTH_04,DONOR_1604,,,TREATMENT_3207,,2043-11-03,,87.75,,23.64,,59.5,,89.22,,Negative,,,Negative,,,Not applicable,Positive,Not applicable,Not applicable,HPV51|HPV16|HPV33
+SYNTH_04,DONOR_1605,,,,FOLLOW_UP_0480,1976-10-28,,25.15,,87.24,,27.42,,53.22,,Positive,59.39,,Not applicable,,,,Positive,Cannot be determined,Not applicable,HPV68|HPV51|HPV45
+SYNTH_04,DONOR_1606,,,,,1978-10-26,,19.95,,92.91,,84.39,,56.97,,Positive,36.84,,Not applicable,,,Negative,Positive,Positive,Cannot be determined,HPV58|HPV39|HPV45
+SYNTH_04,DONOR_1607,SPECIMEN_1607,,,,2067-09-02,,29.89,,59.9,,13.47,,55.48,,Positive,77.06,,Not available,41.18,,,,Negative,Negative,
+SYNTH_04,DONOR_1608,,DIAG_1608,,,2039-08-01,,89.78,,99.48,,22.47,,9.11,,,35.71,,Not applicable,,,Not available,Positive,Not available,Not applicable,HPV45|HPV52|HPV73
+SYNTH_04,DONOR_1609,,,TREATMENT_3217,,1949-01-14,,55.85,,15.11,,34.03,,76.37,,,57.67,,Not available,62.63,,Not applicable,Not applicable,Positive,Cannot be determined,HPV31|HPV73|HPV45
+SYNTH_04,DONOR_1610,,,,FOLLOW_UP_0485,2050-02-12,,69.27,,98.0,,,Currently incomplete,93.78,,Negative,,,Negative,,,Not applicable,,Positive,Positive,HPV58|HPV31|HPV56
+SYNTH_04,DONOR_1611,,,,,1961-11-25,,,Not available,57.66,,57.81,,75.59,,Not available,60.59,,Positive,96.05,,Positive,Positive,Negative,Positive,HPV16|HPV31|HPV73
+SYNTH_04,DONOR_1612,SPECIMEN_1612,,,,1951-07-15,,75.38,,94.84,,52.98,,55.18,,Negative,,,Not applicable,,,Not available,,Negative,Negative,HPV45|HPV16|HPV59
+SYNTH_04,DONOR_1613,,DIAG_1613,,,1945-11-20,,97.45,,55.27,,46.38,,81.29,,,93.03,,Not applicable,,,,Positive,Negative,Positive,HPV35|HPV52|HPV56
+SYNTH_04,DONOR_1614,,,TREATMENT_3227,,2001-12-15,,43.79,,99.28,,,Not available,64.06,,Cannot be determined,,,Negative,,,Not applicable,Not available,Positive,Not applicable,HPV56|HPV35|HPV73
+SYNTH_04,DONOR_1615,,,,FOLLOW_UP_0490,1983-01-17,,,Currently incomplete,53.44,,45.34,,,Not available,Negative,,,Positive,67.83,,Not available,Equivocal,Not available,Not applicable,HPV59|HPV35|HPV39
+SYNTH_04,DONOR_1616,,,,,2035-03-28,,37.75,,88.95,,0.5,,9.73,,Not applicable,,,,13.56,,,Negative,Negative,Positive,HPV45|HPV39|HPV59
+SYNTH_04,DONOR_1617,SPECIMEN_1617,,,,2052-04-06,,97.53,,31.8,,52.36,,79.93,,Positive,60.43,,,70.93,,,Equivocal,Not available,Positive,HPV68|HPV31|HPV73
+SYNTH_04,DONOR_1618,,DIAG_1618,,,1989-10-18,,34.32,,41.7,,10.24,,,Currently incomplete,Cannot be determined,,,Negative,,,,Not applicable,Positive,Negative,HPV31|HPV68|HPV51
+SYNTH_04,DONOR_1619,,,TREATMENT_3237,,1928-04-10,,75.07,,37.13,,87.43,,,Currently incomplete,,47.93,,Not available,77.49,,,Not applicable,Cannot be determined,Cannot be determined,HPV52|HPV16|HPV18
+SYNTH_04,DONOR_1620,,,,FOLLOW_UP_0495,1994-02-27,,61.21,,94.5,,18.1,,23.12,,Not applicable,,,,11.72,,Cannot be determined,Cannot be determined,Cannot be determined,Negative,HPV58|HPV68|HPV51
+SYNTH_04,DONOR_1621,,,,,1973-10-30,,58.17,,12.54,,37.28,,62.09,,,29.1,,Not available,94.57,,,Equivocal,Positive,Not available,HPV35|HPV52|HPV51
+SYNTH_04,DONOR_1622,SPECIMEN_1622,,,,1999-12-13,,8.96,,54.58,,19.73,,66.84,,Positive,78.74,,Negative,,,Positive,Negative,Not available,Not applicable,HPV73|HPV33|HPV45
+SYNTH_04,DONOR_1623,,DIAG_1623,,,1928-06-07,,70.42,,8.16,,68.63,,71.44,,Not available,11.64,,,17.02,,Positive,Not applicable,Cannot be determined,Negative,HPV16|HPV52|HPV39
+SYNTH_04,DONOR_1624,,,TREATMENT_3247,,2009-03-22,,72.2,,,Not available,35.36,,,Not available,Not available,95.03,,Cannot be determined,,,Cannot be determined,Cannot be determined,Not available,Positive,HPV66|HPV56|HPV39
+SYNTH_04,DONOR_1625,,,,FOLLOW_UP_0500,2053-05-30,,8.23,,84.83,,52.35,,40.55,,,40.8,,,75.61,,Not available,Negative,Not available,Positive,
 SYNTH_01,DONOR_NULL_0001,,,,,,,,,,,,,,,,,,,,,,,,,
 SYNTH_01,DONOR_NULL_0002,SPECIMEN_NULL_0002,,,,,,,,,,,,,,,,,,,,,,,,
-SYNTH_01,DONOR_ALL_0001,,DIAG_ALL_0001,,,"{'day_interval': 8337, 'month_interval': 273}",,13.29,,61.76,,10.4,,2.34,,Cannot be determined,,,Cannot be determined,,,Positive,Cannot be determined,Cannot be determined,Not available,HPV59|HPV51|HPV39|HPV68
-SYNTH_01,DONOR_ALL_0002,,,TREATMENT_ALL_0003,,"{'day_interval': -7912, 'month_interval': -260}",,8.65,,23.88,,48.34,,3.1,,Negative,,,Positive,3.13,,Not applicable,Not applicable,Cannot be determined,Not applicable,HPV35|HPV31|HPV58|HPV16
+SYNTH_01,DONOR_ALL_0001,,DIAG_ALL_0001,,,2005-06-21,,23.84,,61.84,,25.42,,34.24,,Cannot be determined,,,Positive,67.34,,Negative,Positive,Negative,Negative,HPV39|HPV52|HPV35
+SYNTH_01,DONOR_ALL_0002,,,TREATMENT_ALL_0003,,1976-12-07,,50.44,,69.27,,80.61,,89.52,,Negative,,,Negative,,,Not applicable,Not applicable,Cannot be determined,Negative,HPV58|HPV39|HPV66

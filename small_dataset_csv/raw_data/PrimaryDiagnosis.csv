@@ -1,85 +1,85 @@
 program_id,submitter_primary_diagnosis_id,submitter_donor_id,date_of_diagnosis,date_of_diagnosis_missing_reason,cancer_type_code,primary_site,basis_of_diagnosis,laterality,clinical_tumour_staging_system,clinical_t_category,clinical_n_category,clinical_m_category,clinical_stage_group,pathological_tumour_staging_system,pathological_t_category,pathological_n_category,pathological_m_category,pathological_stage_group
-SYNTH_01,DIAG_0001,DONOR_0001,"{'month_interval': 0, 'day_interval': 0}",,,Breast,Histology,"Unilateral, side not specified",Rai staging system,,,,Stage 0,International Neuroblastoma Staging System,,,,Stage IV
-SYNTH_01,DIAG_0002,DONOR_0002,"{'month_interval': 0, 'day_interval': 0}",,C18,Bronchus and lung,Clinical,,,,,,Stage IB2,AJCC cancer staging system,Tis pu,Not applicable,M1d(0),Stage IIIC
-SYNTH_01,DIAG_0003,DONOR_0003,"{'month_interval': 0, 'day_interval': 0}",,C26,Colon,Cytogenetic and/or molecular testing,Left,Durie-Salmon staging system,,,,Stage III,International Neuroblastoma Staging System,,,,Stage IS
-SYNTH_01,DIAG_0004,DONOR_0004,"{'month_interval': 0, 'day_interval': 0}",,,Skin,Death certificate only (DCO),Bilateral,International Neuroblastoma Risk Group Staging System,,,,Stage IA2,Currently incomplete,,,,
-SYNTH_01,DIAG_0005,DONOR_0005,,Currently incomplete,C73,,Cytology,Not a paired site,Currently incomplete,,,,Stage IVAE,Revised International staging system (R-ISS),,,,Stage 1A
-SYNTH_01,DIAG_0006,DONOR_0006,,Not available,C85,Breast,Histology of a metastasis,Not a paired site,St Jude staging system,,,,Stage IV,,,,,Stage IVES
-SYNTH_01,DIAG_0007,DONOR_0007,"{'month_interval': 0, 'day_interval': 0}",,,Bronchus and lung,Histology,,,,,,Stage IC3,Durie-Salmon staging system,,,,Stage I
-SYNTH_01,DIAG_0008,DONOR_0008,"{'month_interval': 0, 'day_interval': 0}",,C63,Colon,Clinical,Bilateral,Ann Arbor staging system,,,,Stage IIB,Rai staging system,,,,Stage III
-SYNTH_01,DIAG_0009,DONOR_0009,,Currently incomplete,,Skin,Histology of a metastasis,Right,,,,,Stage IV,Durie-Salmon staging system,,,,Stage II
-SYNTH_01,DIAG_0010,DONOR_0010,"{'month_interval': 0, 'day_interval': 0}",,D04,,Cytology,,Currently incomplete,,,,Stage A,FIGO staging system,,,,Stage IIIB
-SYNTH_01,DIAG_0011,DONOR_0011,"{'month_interval': 0, 'day_interval': 0}",,D45,Breast,,Not available,AJCC cancer staging system,Tis pd,Currently incomplete,M1a(1),Stage IIIA2,,,,,Stage L2
-SYNTH_01,DIAG_0012,DONOR_0012,"{'month_interval': 0, 'day_interval': 0}",,C03,Bronchus and lung,Not available,Midline,AJCC cancer staging system,T4a(m),N0a,Not applicable,,International Neuroblastoma Staging System,,,,
-SYNTH_01,DIAG_0013,DONOR_0013,"{'month_interval': 0, 'day_interval': 0}",,,Colon,,Bilateral,Rai staging system,,,,Stage IV,International Neuroblastoma Risk Group Staging System,,,,Stage IVAES
-SYNTH_01,DIAG_0014,DONOR_0014,"{'month_interval': 0, 'day_interval': 0}",,C15,Skin,Clinical investigation,"Unilateral, side not specified",Not available,,,,Stage IC2,Durie-Salmon staging system,,,,Stage I
-SYNTH_01,DIAG_0015,DONOR_0015,,Not available,D47,,Cytogenetic and/or molecular testing,Right,AJCC cancer staging system,Tis pu,N0(mol-),M0,Stage IIIA2,Binet staging system,,,,Stage B
-SYNTH_01,DIAG_0016,DONOR_0016,"{'month_interval': 0, 'day_interval': 0}",,C77,Breast,Not available,Midline,Currently incomplete,,,,Stage IIB,Ann Arbor staging system,,,,Stage IIIS
-SYNTH_01,DIAG_0017,DONOR_0017,,Not available,C04,Bronchus and lung,Specific tumor markers,"Unilateral, side not specified",FIGO staging system,,,,Stage IAB,Currently incomplete,,,,Stage IBS
-SYNTH_01,DIAG_0018,DONOR_0018,"{'month_interval': 0, 'day_interval': 0}",,D00,Colon,Currently incomplete,"Unilateral, side not specified",Currently incomplete,,,,Stage IVC,International Neuroblastoma Staging System,,,,Stage IEB
-SYNTH_01,DIAG_0019,DONOR_0019,"{'month_interval': 0, 'day_interval': 0}",,D38,Skin,Cytology,,International Neuroblastoma Risk Group Staging System,,,,Stage IIIB,Rai staging system,,,,Stage 0
-SYNTH_01,DIAG_0020,DONOR_0020,"{'month_interval': 0, 'day_interval': 0}",,C63,,,,SEER staging system,,,,Stage IVB,International Neuroblastoma Staging System,,,,Not available
-SYNTH_02,DIAG_0021,DONOR_0021,"{'month_interval': 0, 'day_interval': 0}",,C36,Breast,Cytogenetic and/or molecular testing,Right,,,,,Stage IIID,Durie-Salmon staging system,,,,Stage II
-SYNTH_02,DIAG_0022,DONOR_0022,"{'month_interval': 0, 'day_interval': 0}",,C39,Bronchus and lung,Clinical,Bilateral,Rai staging system,,,,Stage IV,Durie-Salmon staging system,,,,Stage II
-SYNTH_02,DIAG_0023,DONOR_0023,,Currently incomplete,C06,Colon,Specific tumor markers,"Unilateral, side not specified",International Neuroblastoma Risk Group Staging System,,,,Stage IBS,St Jude staging system,,,,Stage III
-SYNTH_02,DIAG_0024,DONOR_0024,"{'month_interval': 0, 'day_interval': 0}",,,Skin,Histology of a metastasis,Not available,International Neuroblastoma Risk Group Staging System,,,,Stage IS,,,,,Stage IIIAES
-SYNTH_02,DIAG_0025,DONOR_0025,"{'month_interval': 0, 'day_interval': 0}",,C31,,Currently incomplete,Not available,Revised International staging system (R-ISS),,,,Stage IIIAE,International Neuroblastoma Risk Group Staging System,,,,Stage IAB
-SYNTH_02,DIAG_0026,DONOR_0026,"{'month_interval': 0, 'day_interval': 0}",,,Breast,,Left,Currently incomplete,,,,Stage IIA2,Not available,,,,Stage IAS
-SYNTH_02,DIAG_0027,DONOR_0027,,Currently incomplete,C79,Bronchus and lung,Histology of a metastasis,Not available,FIGO staging system,,,,Stage IVB,International Neuroblastoma Risk Group Staging System,,,,
-SYNTH_02,DIAG_0028,DONOR_0028,"{'month_interval': 0, 'day_interval': 0}",,C74,Colon,,Midline,Durie-Salmon staging system,,,,Stage II,Ann Arbor staging system,,,,Stage IIB
-SYNTH_02,DIAG_0029,DONOR_0029,"{'month_interval': 0, 'day_interval': 0}",,,Skin,Cytogenetic and/or molecular testing,Not available,,,,,Stage IIAS,FIGO staging system,,,,Stage IA
-SYNTH_02,DIAG_0030,DONOR_0030,"{'month_interval': 0, 'day_interval': 0}",,,,Histology of a metastasis,"Unilateral, side not specified",Rai staging system,,,,Stage III,Rai staging system,,,,Stage III
-SYNTH_02,DIAG_0031,DONOR_0031,"{'month_interval': 0, 'day_interval': 0}",,C30,Breast,,Not available,,,,,Localized,FIGO staging system,,,,Stage IA2
-SYNTH_02,DIAG_0032,DONOR_0032,"{'month_interval': 0, 'day_interval': 0}",,,Bronchus and lung,Specific tumor markers,Bilateral,St Jude staging system,,,,Stage I,Rai staging system,,,,Stage IV
-SYNTH_02,DIAG_0033,DONOR_0033,"{'month_interval': 0, 'day_interval': 0}",,,Colon,Histology of a metastasis,Midline,,,,,,Binet staging system,,,,Stage A
-SYNTH_02,DIAG_0034,DONOR_0034,"{'month_interval': 0, 'day_interval': 0}",,,Skin,,"Unilateral, side not specified",International Neuroblastoma Risk Group Staging System,,,,Stage I,Not available,,,,Stage IIAS
-SYNTH_02,DIAG_0035,DONOR_0035,"{'month_interval': 0, 'day_interval': 0}",,C37,,Specific tumor markers,Right,SEER staging system,,,,,Durie-Salmon staging system,,,,Stage III
-SYNTH_02,DIAG_0036,DONOR_0036,"{'month_interval': 0, 'day_interval': 0}",,C04,Breast,Histology,Left,Rai staging system,,,,Stage II,SEER staging system,,,,Stage IAB
-SYNTH_02,DIAG_0037,DONOR_0037,"{'month_interval': 0, 'day_interval': 0}",,D38,Bronchus and lung,Clinical investigation,Right,FIGO staging system,,,,Stage IIA,International Neuroblastoma Risk Group Staging System,,,,Stage IIIE
-SYNTH_02,DIAG_0038,DONOR_0038,"{'month_interval': 0, 'day_interval': 0}",,D00,Colon,Specific tumor markers,Bilateral,International Neuroblastoma Staging System,,,,Stage IIIS,SEER staging system,,,,Stage IC3
-SYNTH_02,DIAG_0039,DONOR_0039,"{'month_interval': 0, 'day_interval': 0}",,,Skin,Cytogenetic and/or molecular testing,Left,Binet staging system,,,,Stage C,Lugano staging system,,,,Stage IIA
-SYNTH_02,DIAG_0040,DONOR_0040,"{'month_interval': 0, 'day_interval': 0}",,D46,,,Not a paired site,AJCC cancer staging system,Tis(Paget),N3c,M1a(1),Stage IC3,Revised International staging system (R-ISS),,,,Stage IIIC1
-SYNTH_03,DIAG_0041,DONOR_0041,,Not available,C10,Breast,Clinical,"Unilateral, side not specified",,,,,Stage IC2,International Neuroblastoma Risk Group Staging System,,,,Stage IA2
-SYNTH_03,DIAG_0042,DONOR_0042,"{'month_interval': 0, 'day_interval': 0}",,C14,Bronchus and lung,Cytology,Right,Ann Arbor staging system,,,,Stage IIIE,St Jude staging system,,,,Stage I
-SYNTH_03,DIAG_0043,DONOR_0043,"{'month_interval': 0, 'day_interval': 0}",,C12,Colon,Histology of the primary tumor,Bilateral,Ann Arbor staging system,,,,Stage IIB,St Jude staging system,,,,Stage III
-SYNTH_03,DIAG_0044,DONOR_0044,"{'month_interval': 0, 'day_interval': 0}",,C47,Skin,,Not a paired site,FIGO staging system,,,,Stage IIIB,Rai staging system,,,,Stage IV
-SYNTH_03,DIAG_0045,DONOR_0045,,Not available,D37,,Currently incomplete,Bilateral,Revised International staging system (R-ISS),,,,,,,,,Stage IV
-SYNTH_03,DIAG_0046,DONOR_0046,"{'month_interval': 0, 'day_interval': 0}",,C13,Breast,Death certificate only (DCO),Not available,International Neuroblastoma Risk Group Staging System,,,,,,,,,Stage IAE
-SYNTH_03,DIAG_0047,DONOR_0047,"{'month_interval': 0, 'day_interval': 0}",,C50,Bronchus and lung,,,Currently incomplete,,,,Stage IIIA2,Durie-Salmon staging system,,,,Stage I
-SYNTH_03,DIAG_0048,DONOR_0048,"{'month_interval': 0, 'day_interval': 0}",,D00,Colon,Histology at autopsy,,Binet staging system,,,,Stage A,SEER staging system,,,,Localized
-SYNTH_03,DIAG_0049,DONOR_0049,"{'month_interval': 0, 'day_interval': 0}",,C77,Skin,Histology at autopsy,Not a paired site,,,,,In situ,Rai staging system,,,,Stage IV
-SYNTH_03,DIAG_0050,DONOR_0050,"{'month_interval': 0, 'day_interval': 0}",,C15,,Clinical investigation,,Binet staging system,,,,Stage A,,,,,Stage IIA
-SYNTH_03,DIAG_0051,DONOR_0051,"{'month_interval': 0, 'day_interval': 0}",,C90,Breast,,Right,Not available,,,,Stage IIID,Rai staging system,,,,Stage I
-SYNTH_03,DIAG_0052,DONOR_0052,,Currently incomplete,C92,Bronchus and lung,,Not a paired site,,,,,Stage IIA1,Not available,,,,Stage IVAE
-SYNTH_03,DIAG_0053,DONOR_0053,"{'month_interval': 0, 'day_interval': 0}",,C15,Colon,Cytogenetic and/or molecular testing,Not a paired site,Binet staging system,,,,Stage C,Lugano staging system,,,,Stage I
-SYNTH_03,DIAG_0054,DONOR_0054,"{'month_interval': 0, 'day_interval': 0}",,C58,Skin,Clinical investigation,Left,Durie-Salmon staging system,,,,Stage III,Lugano staging system,,,,Stage IA
-SYNTH_03,DIAG_0055,DONOR_0055,"{'month_interval': 0, 'day_interval': 0}",,C15,,Histology of a metastasis,Right,International Neuroblastoma Risk Group Staging System,,,,Stage IC,Not available,,,,Stage C
-SYNTH_03,DIAG_0056,DONOR_0056,"{'month_interval': 0, 'day_interval': 0}",,C66,Breast,Histology at autopsy,Left,,,,,Stage 4S,St Jude staging system,,,,Stage II
-SYNTH_03,DIAG_0057,DONOR_0057,"{'month_interval': 0, 'day_interval': 0}",,C78,Bronchus and lung,Histology,Not available,Currently incomplete,,,,Stage IC,,,,,
-SYNTH_03,DIAG_0058,DONOR_0058,"{'month_interval': 0, 'day_interval': 0}",,,Colon,,Not a paired site,Lugano staging system,,,,Stage IA,International Neuroblastoma Staging System,,,,Stage II bulky
-SYNTH_03,DIAG_0059,DONOR_0059,"{'month_interval': 0, 'day_interval': 0}",,,Skin,Clinical investigation,Not a paired site,Lugano staging system,,,,Stage IV,Currently incomplete,,,,Stage II bulky
-SYNTH_03,DIAG_0060,DONOR_0060,"{'month_interval': 0, 'day_interval': 0}",,,,Death certificate only (DCO),Left,Not available,,,,Stage L1,Durie-Salmon staging system,,,,Stage II
-SYNTH_04,DIAG_0061,DONOR_0061,"{'month_interval': 0, 'day_interval': 0}",,C54,Breast,Clinical,Not a paired site,,,,,Stage II,St Jude staging system,,,,Stage I
-SYNTH_04,DIAG_0062,DONOR_0062,"{'month_interval': 0, 'day_interval': 0}",,C49,Bronchus and lung,,Right,Revised International staging system (R-ISS),,,,Stage IIIES,Not available,,,,Stage IIBES
-SYNTH_04,DIAG_0063,DONOR_0063,,Not available,C27,Colon,Histology of the primary tumor,Not a paired site,Lugano staging system,,,,Stage II bulky,Binet staging system,,,,Stage B
-SYNTH_04,DIAG_0064,DONOR_0064,"{'month_interval': 0, 'day_interval': 0}",,C70,Skin,Clinical,Left,,,,,Stage 1A,FIGO staging system,,,,Stage IA
-SYNTH_04,DIAG_0065,DONOR_0065,"{'month_interval': 0, 'day_interval': 0}",,C92,,Currently incomplete,Left,International Neuroblastoma Staging System,,,,Stage IAES,Not available,,,,Stage IBES
-SYNTH_04,DIAG_0066,DONOR_0066,"{'month_interval': 0, 'day_interval': 0}",,C28,Breast,,,St Jude staging system,,,,Stage I,FIGO staging system,,,,Stage IAB
-SYNTH_04,DIAG_0067,DONOR_0067,"{'month_interval': 0, 'day_interval': 0}",,,Bronchus and lung,Histology of a metastasis,,Lugano staging system,,,,Stage II,FIGO staging system,,,,Stage IA1
-SYNTH_04,DIAG_0068,DONOR_0068,"{'month_interval': 0, 'day_interval': 0}",,D06,Colon,Death certificate only (DCO),,International Neuroblastoma Staging System,,,,Stage 2A,,,,,
-SYNTH_04,DIAG_0069,DONOR_0069,"{'month_interval': 0, 'day_interval': 0}",,C85,Skin,Clinical,,International Neuroblastoma Risk Group Staging System,,,,Stage IVES,AJCC cancer staging system,T4a(m),N1,Not applicable,Stage IIIA2
-SYNTH_04,DIAG_0070,DONOR_0070,"{'month_interval': 0, 'day_interval': 0}",,C57,,Histology of a metastasis,,Revised International staging system (R-ISS),,,,,Durie-Salmon staging system,,,,Stage III
-SYNTH_04,DIAG_0071,DONOR_0071,"{'month_interval': 0, 'day_interval': 0}",,C67,Breast,Clinical,Not available,,,,,Stage C,St Jude staging system,,,,Stage II
-SYNTH_04,DIAG_0072,DONOR_0072,"{'month_interval': 0, 'day_interval': 0}",,,Bronchus and lung,Clinical investigation,,,,,,,Not available,,,,Stage IIBES
-SYNTH_04,DIAG_0073,DONOR_0073,"{'month_interval': 0, 'day_interval': 0}",,,Colon,Currently incomplete,Not available,Currently incomplete,,,,Stage IC1,Rai staging system,,,,Stage I
-SYNTH_04,DIAG_0074,DONOR_0074,"{'month_interval': 0, 'day_interval': 0}",,C00,Skin,Clinical,Not a paired site,,,,,Stage IIIBES,SEER staging system,,,,Stage IS
-SYNTH_04,DIAG_0075,DONOR_0075,"{'month_interval': 0, 'day_interval': 0}",,C29,,Cytogenetic and/or molecular testing,Bilateral,Not available,,,,Stage IA,International Neuroblastoma Risk Group Staging System,,,,Stage IE
-SYNTH_04,DIAG_0076,DONOR_0076,"{'month_interval': 0, 'day_interval': 0}",,,Breast,,,Not available,,,,Stage IIIC2,SEER staging system,,,,Stage IBE
-SYNTH_04,DIAG_0077,DONOR_0077,,Not available,,Bronchus and lung,Histology of a metastasis,,SEER staging system,,,,Stage IIBS,St Jude staging system,,,,Stage IV
-SYNTH_04,DIAG_0078,DONOR_0078,"{'month_interval': 0, 'day_interval': 0}",,C49,Colon,Death certificate only (DCO),Bilateral,AJCC cancer staging system,T1b2,N4,Currently incomplete,Stage IIIAES,International Neuroblastoma Staging System,,,,Stage IIIES
-SYNTH_04,DIAG_0079,DONOR_0079,"{'month_interval': 0, 'day_interval': 0}",,C90,Skin,Histology at autopsy,Midline,Not available,,,,Stage M,SEER staging system,,,,Stage III
-SYNTH_04,DIAG_0080,DONOR_0080,,Not available,C67,,Death certificate only (DCO),Left,Revised International staging system (R-ISS),,,,Regionalized,,,,,
+SYNTH_01,DIAG_0001,DONOR_0001,1979-03-01,,C69,Breast,Specific tumor markers,,Durie-Salmon staging system,,,,Stage I,Not available,,,,Stage 4
+SYNTH_01,DIAG_0002,DONOR_0002,1979-03-01,,D08,Bronchus and lung,Histology of a metastasis,Not a paired site,,,,,,Lugano staging system,,,,Stage III
+SYNTH_01,DIAG_0003,DONOR_0003,1979-03-01,,,Colon,Specific tumor markers,Bilateral,,,,,Stage IVE,Durie-Salmon staging system,,,,Stage III
+SYNTH_01,DIAG_0004,DONOR_0004,,Currently incomplete,,Skin,Death certificate only (DCO),,International Neuroblastoma Staging System,,,,Stage IS,,,,,Stage IVAS
+SYNTH_01,DIAG_0005,DONOR_0005,1979-03-01,,C70,,Specific tumor markers,Left,Currently incomplete,,,,,Currently incomplete,,,,Stage IIAS
+SYNTH_01,DIAG_0006,DONOR_0006,1979-03-01,,Not available,Breast,,,Revised International staging system (R-ISS),,,,Stage 1A,International Neuroblastoma Staging System,,,,
+SYNTH_01,DIAG_0007,DONOR_0007,1979-03-01,,C58,Bronchus and lung,Currently incomplete,"Unilateral, side not specified",SEER staging system,,,,Stage IIIBS,International Neuroblastoma Staging System,,,,Stage IIIS
+SYNTH_01,DIAG_0008,DONOR_0008,1979-03-01,,D42,Colon,Death certificate only (DCO),Bilateral,International Neuroblastoma Staging System,,,,Stage IIA,Ann Arbor staging system,,,,Stage I
+SYNTH_01,DIAG_0009,DONOR_0009,,Not available,,Skin,Histology of a metastasis,,SEER staging system,,,,Stage IVAE,FIGO staging system,,,,Stage IB1
+SYNTH_01,DIAG_0010,DONOR_0010,1979-03-01,,,,,Right,Not available,,,,Stage IA,,,,,Stage IVC
+SYNTH_01,DIAG_0011,DONOR_0011,,Currently incomplete,,Breast,Histology of a metastasis,"Unilateral, side not specified",Rai staging system,,,,Stage III,,,,,Stage IIIE
+SYNTH_01,DIAG_0012,DONOR_0012,1979-03-01,,Not available,Bronchus and lung,Histology,,Ann Arbor staging system,,,,Stage IVA,,,,,Currently incomplete
+SYNTH_01,DIAG_0013,DONOR_0013,1979-03-01,,,Colon,Clinical investigation,Not a paired site,International Neuroblastoma Risk Group Staging System,,,,Stage IS,Currently incomplete,,,,Stage 1
+SYNTH_01,DIAG_0014,DONOR_0014,1979-03-01,,C87,Skin,Histology of a metastasis,Bilateral,,,,,,AJCC cancer staging system,T2(s),N1a(sn),M1b(0),Stage IVS
+SYNTH_01,DIAG_0015,DONOR_0015,1979-03-01,,,,Death certificate only (DCO),Midline,,,,,Stage IIAES,Revised International staging system (R-ISS),,,,
+SYNTH_01,DIAG_0016,DONOR_0016,1979-03-01,,C65,Breast,Cytology,Midline,Binet staging system,,,,Stage B,International Neuroblastoma Staging System,,,,Stage IVBES
+SYNTH_01,DIAG_0017,DONOR_0017,1979-03-01,,Currently incomplete,Bronchus and lung,Histology at autopsy,Bilateral,AJCC cancer staging system,T1b(s),N2c,M0,Stage IVAES,Ann Arbor staging system,,,,Stage IVB
+SYNTH_01,DIAG_0018,DONOR_0018,1979-03-01,,C37,Colon,Histology of a metastasis,Not available,International Neuroblastoma Risk Group Staging System,,,,Stage IIIBES,Not available,,,,Stage II
+SYNTH_01,DIAG_0019,DONOR_0019,1979-03-01,,Currently incomplete,Skin,Not available,Not a paired site,,,,,Stage IIIB,Binet staging system,,,,Stage A
+SYNTH_01,DIAG_0020,DONOR_0020,,Not available,,,Cytogenetic and/or molecular testing,,International Neuroblastoma Staging System,,,,Stage IIA,Currently incomplete,,,,Stage IIIC
+SYNTH_02,DIAG_0021,DONOR_0021,1979-03-01,,C43,Breast,,Bilateral,SEER staging system,,,,Stage 1B,,,,,Stage IB
+SYNTH_02,DIAG_0022,DONOR_0022,1979-03-01,,C48,Bronchus and lung,Histology at autopsy,Midline,AJCC cancer staging system,T2c,N1b,M1a(1),Stage III,Durie-Salmon staging system,,,,Stage III
+SYNTH_02,DIAG_0023,DONOR_0023,1979-03-01,,Not available,Colon,Not available,Midline,Ann Arbor staging system,,,,Stage IIB,Rai staging system,,,,Stage I
+SYNTH_02,DIAG_0024,DONOR_0024,1979-03-01,,C24,Skin,Histology at autopsy,Not a paired site,SEER staging system,,,,,Rai staging system,,,,Stage IV
+SYNTH_02,DIAG_0025,DONOR_0025,1979-03-01,,D06,,,Bilateral,Lugano staging system,,,,Stage II,Lugano staging system,,,,Stage IIB
+SYNTH_02,DIAG_0026,DONOR_0026,1979-03-01,,C82,Breast,Histology,Bilateral,Binet staging system,,,,Stage C,Rai staging system,,,,Stage III
+SYNTH_02,DIAG_0027,DONOR_0027,1979-03-01,,C18,Bronchus and lung,,Left,Currently incomplete,,,,Stage IB1,Ann Arbor staging system,,,,Stage I
+SYNTH_02,DIAG_0028,DONOR_0028,1979-03-01,,C21,Colon,Clinical investigation,Left,Revised International staging system (R-ISS),,,,,Currently incomplete,,,,Stage 1
+SYNTH_02,DIAG_0029,DONOR_0029,1979-03-01,,,Skin,Specific tumor markers,Midline,St Jude staging system,,,,Stage III,FIGO staging system,,,,Stage IB
+SYNTH_02,DIAG_0030,DONOR_0030,1979-03-01,,D37,,Specific tumor markers,,,,,,Stage IIIAES,Currently incomplete,,,,Stage IAE
+SYNTH_02,DIAG_0031,DONOR_0031,1979-03-01,,D05,Breast,Histology at autopsy,Not available,International Neuroblastoma Risk Group Staging System,,,,Stage IAB,Binet staging system,,,,Stage C
+SYNTH_02,DIAG_0032,DONOR_0032,1979-03-01,,D37,Bronchus and lung,,Right,Not available,,,,Stage IAS,SEER staging system,,,,Stage IIBES
+SYNTH_02,DIAG_0033,DONOR_0033,1979-03-01,,,Colon,Histology of a metastasis,Midline,International Neuroblastoma Risk Group Staging System,,,,Stage IIB,Currently incomplete,,,,Stage IB
+SYNTH_02,DIAG_0034,DONOR_0034,1979-03-01,,C37,Skin,Currently incomplete,,Rai staging system,,,,Stage I,Not available,,,,Stage IIIE
+SYNTH_02,DIAG_0035,DONOR_0035,1979-03-01,,C02,,Cytogenetic and/or molecular testing,Not a paired site,,,,,Stage IIEA,SEER staging system,,,,Stage IIA2
+SYNTH_02,DIAG_0036,DONOR_0036,1979-03-01,,C57,Breast,Specific tumor markers,Left,St Jude staging system,,,,Stage I,,,,,Localized
+SYNTH_02,DIAG_0037,DONOR_0037,1979-03-01,,D07,Bronchus and lung,Histology at autopsy,,International Neuroblastoma Risk Group Staging System,,,,Stage 3,AJCC cancer staging system,Not applicable,N0(i-),M1c,Stage IIES
+SYNTH_02,DIAG_0038,DONOR_0038,1979-03-01,,Currently incomplete,Colon,Currently incomplete,,FIGO staging system,,,,Stage IB,,,,,
+SYNTH_02,DIAG_0039,DONOR_0039,1979-03-01,,C21,Skin,,"Unilateral, side not specified",International Neuroblastoma Risk Group Staging System,,,,Stage I,Not available,,,,Stage IIAS
+SYNTH_02,DIAG_0040,DONOR_0040,,Not available,C73,,Specific tumor markers,Right,SEER staging system,,,,,Durie-Salmon staging system,,,,Stage II
+SYNTH_03,DIAG_0041,DONOR_0041,1979-03-01,,C20,Breast,Cytogenetic and/or molecular testing,Not available,Durie-Salmon staging system,,,,Stage I,,,,,Stage 2A
+SYNTH_03,DIAG_0042,DONOR_0042,1979-03-01,,,Bronchus and lung,Clinical investigation,Right,FIGO staging system,,,,Stage IVA,,,,,Not available
+SYNTH_03,DIAG_0043,DONOR_0043,1979-03-01,,D06,Colon,Cytology,Bilateral,Ann Arbor staging system,,,,Stage IIA,SEER staging system,,,,Stage IIIS
+SYNTH_03,DIAG_0044,DONOR_0044,,Not available,C15,Skin,Cytogenetic and/or molecular testing,Bilateral,Binet staging system,,,,Stage C,Rai staging system,,,,Stage III
+SYNTH_03,DIAG_0045,DONOR_0045,1979-03-01,,C90,,Cytogenetic and/or molecular testing,Midline,Ann Arbor staging system,,,,Stage III,Ann Arbor staging system,,,,Stage IIIE
+SYNTH_03,DIAG_0046,DONOR_0046,1979-03-01,,C10,Breast,Histology of the primary tumor,Midline,,,,,Stage IVB,International Neuroblastoma Staging System,,,,
+SYNTH_03,DIAG_0047,DONOR_0047,1979-03-01,,C54,Bronchus and lung,Not available,Not available,,,,,Stage II,AJCC cancer staging system,T1mi,N0(i-),M1a,Stage IIAS
+SYNTH_03,DIAG_0048,DONOR_0048,1979-03-01,,Not available,Colon,Death certificate only (DCO),Not available,Ann Arbor staging system,,,,Stage IIIE,,,,,Stage IAE
+SYNTH_03,DIAG_0049,DONOR_0049,1979-03-01,,C62,Skin,,,Currently incomplete,,,,Stage IIIA2,Durie-Salmon staging system,,,,Stage I
+SYNTH_03,DIAG_0050,DONOR_0050,1979-03-01,,C32,,Histology at autopsy,,Binet staging system,,,,Stage B,SEER staging system,,,,Localized
+SYNTH_03,DIAG_0051,DONOR_0051,1979-03-01,,,Breast,Histology at autopsy,Not a paired site,,,,,In situ,Rai staging system,,,,Stage 0
+SYNTH_03,DIAG_0052,DONOR_0052,1979-03-01,,Not available,Bronchus and lung,Clinical investigation,,Binet staging system,,,,Stage B,,,,,Stage IIA
+SYNTH_03,DIAG_0053,DONOR_0053,1979-03-01,,D00,Colon,,Right,Not available,,,,Stage IIID,Rai staging system,,,,Stage III
+SYNTH_03,DIAG_0054,DONOR_0054,,Currently incomplete,C31,Skin,,Not a paired site,,,,,Stage IIA1,Not available,,,,Stage IVAE
+SYNTH_03,DIAG_0055,DONOR_0055,1979-03-01,,D05,,Cytogenetic and/or molecular testing,Not a paired site,Binet staging system,,,,Stage B,Lugano staging system,,,,Stage II
+SYNTH_03,DIAG_0056,DONOR_0056,1979-03-01,,C70,Breast,Clinical investigation,Left,Durie-Salmon staging system,,,,Stage III,Lugano staging system,,,,Stage IIB
+SYNTH_03,DIAG_0057,DONOR_0057,1979-03-01,,C78,Bronchus and lung,Histology of a metastasis,Right,International Neuroblastoma Risk Group Staging System,,,,Stage IC,Not available,,,,Stage C
+SYNTH_03,DIAG_0058,DONOR_0058,1979-03-01,,C70,Colon,Histology at autopsy,Left,,,,,Stage 4S,St Jude staging system,,,,Stage IV
+SYNTH_03,DIAG_0059,DONOR_0059,1979-03-01,,Currently incomplete,Skin,Histology,Not available,Currently incomplete,,,,Stage IC,,,,,
+SYNTH_03,DIAG_0060,DONOR_0060,1979-03-01,,C78,,Currently incomplete,Not a paired site,Binet staging system,,,,Stage B,Lugano staging system,,,,Stage I
+SYNTH_04,DIAG_0061,DONOR_0061,1979-03-01,,Currently incomplete,Breast,Histology at autopsy,Midline,Not available,,,,Stage M,SEER staging system,,,,Stage III
+SYNTH_04,DIAG_0062,DONOR_0062,1979-03-01,,C94,Bronchus and lung,Death certificate only (DCO),Left,Revised International staging system (R-ISS),,,,Regionalized,,,,,
+SYNTH_04,DIAG_0063,DONOR_0063,1979-03-01,,,Colon,Death certificate only (DCO),,Durie-Salmon staging system,,,,Stage III,,,,,Stage IIIA2
+SYNTH_04,DIAG_0064,DONOR_0064,1979-03-01,,D42,Skin,Histology at autopsy,Bilateral,FIGO staging system,,,,Stage IA2,Ann Arbor staging system,,,,Stage IA
+SYNTH_04,DIAG_0065,DONOR_0065,1979-03-01,,C78,,Specific tumor markers,Bilateral,Revised International staging system (R-ISS),,,,Stage 1A,Ann Arbor staging system,,,,Stage IIB
+SYNTH_04,DIAG_0066,DONOR_0066,,Currently incomplete,C58,Breast,Cytogenetic and/or molecular testing,,Revised International staging system (R-ISS),,,,Stage IVA2,AJCC cancer staging system,T1b2,N0(i-),M1d,Stage IIIS
+SYNTH_04,DIAG_0067,DONOR_0067,1979-03-01,,,Bronchus and lung,Clinical,Left,Revised International staging system (R-ISS),,,,Stage IC2,Lugano staging system,,,,Stage IV
+SYNTH_04,DIAG_0068,DONOR_0068,1979-03-01,,D04,Colon,Histology,Right,,,,,,St Jude staging system,,,,Stage II
+SYNTH_04,DIAG_0069,DONOR_0069,,Currently incomplete,Not available,Skin,,,Durie-Salmon staging system,,,,Stage III,AJCC cancer staging system,Tis pd,Not applicable,M1b(0),
+SYNTH_04,DIAG_0070,DONOR_0070,1979-03-01,,C14,,Specific tumor markers,Not a paired site,Ann Arbor staging system,,,,Stage IIIA,,,,,Stage IIIAS
+SYNTH_04,DIAG_0071,DONOR_0071,,Not available,D47,Breast,Cytology,Midline,Rai staging system,,,,Stage IV,Durie-Salmon staging system,,,,Stage I
+SYNTH_04,DIAG_0072,DONOR_0072,1979-03-01,,Not available,Bronchus and lung,Histology at autopsy,Left,FIGO staging system,,,,Stage IB2,Revised International staging system (R-ISS),,,,Stage IB2
+SYNTH_04,DIAG_0073,DONOR_0073,1979-03-01,,C60,Colon,,,International Neuroblastoma Risk Group Staging System,,,,,Not available,,,,Stage 0
+SYNTH_04,DIAG_0074,DONOR_0074,1979-03-01,,C80,Skin,Cytology,,Not available,,,,Stage IV,Lugano staging system,,,,Stage II
+SYNTH_04,DIAG_0075,DONOR_0075,1979-03-01,,C14,,Specific tumor markers,"Unilateral, side not specified",Binet staging system,,,,Stage C,,,,,Currently incomplete
+SYNTH_04,DIAG_0076,DONOR_0076,1979-03-01,,C75,Breast,,Bilateral,International Neuroblastoma Risk Group Staging System,,,,Stage IVAES,International Neuroblastoma Risk Group Staging System,,,,Stage IVC
+SYNTH_04,DIAG_0077,DONOR_0077,1979-03-01,,,Bronchus and lung,Clinical,Midline,,,,,Stage IA2,Not available,,,,
+SYNTH_04,DIAG_0078,DONOR_0078,,Currently incomplete,C36,Colon,Histology of the primary tumor,Not available,SEER staging system,,,,Stage IVBE,Binet staging system,,,,Stage C
+SYNTH_04,DIAG_0079,DONOR_0079,1979-03-01,,C59,Skin,Clinical investigation,Right,Binet staging system,,,,Stage B,St Jude staging system,,,,Stage III
+SYNTH_04,DIAG_0080,DONOR_0080,,Not available,,,Not available,Right,Ann Arbor staging system,,,,Stage IVB,Durie-Salmon staging system,,,,Stage III
 SYNTH_01,DIAG_NULL_0001,DONOR_NULL_0001,,Currently incomplete,,,,,,,,,,,,,,
-SYNTH_01,DIAG_NULL_0002,DONOR_NULL_0002,,Not available,,,,,,,,,,,,,,
-SYNTH_01,DIAG_ALL_0001,DONOR_ALL_0001,"{'month_interval': 0, 'day_interval': 0}",,C06.9,Floor of mouth,Clinical investigation,Right,SEER staging system,T4e,Not applicable,M1b,Stage IIIA2,SEER staging system,T2(s),N0(i+),MX,Stage IB1
-SYNTH_01,DIAG_ALL_0002,DONOR_ALL_0002,,Not available,C06.9,Floor of mouth,Cytogenetic and/or molecular testing,Left,FIGO staging system,Tis(LCIS),NX,M1d,Stage IVA,Durie-Salmon staging system,T2c,N0,Currently incomplete,Occult Carcinoma
+SYNTH_01,DIAG_NULL_0002,DONOR_NULL_0002,,Currently incomplete,,,,,,,,,,,,,,
+SYNTH_01,DIAG_ALL_0001,DONOR_ALL_0001,1979-03-01,,C06.9,Floor of mouth,Histology,Midline,Revised International staging system (R-ISS),Ta,NX,MX,Stage IIBS,FIGO staging system,T3d,N1a,M1a(1),Stage IBES
+SYNTH_01,DIAG_ALL_0002,DONOR_ALL_0002,,Currently incomplete,C06.9,Floor of mouth,Cytogenetic and/or molecular testing,"Unilateral, side not specified",Revised International staging system (R-ISS),T1b,N2b,M1d(0),Distant,Lugano staging system,Currently incomplete,N0a,M0,Stage 2A
