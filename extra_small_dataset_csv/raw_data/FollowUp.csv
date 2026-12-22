@@ -1,9 +1,9 @@
-submitter_follow_up_id,program_id,submitter_donor_id,submitter_primary_diagnosis_id,submitter_treatment_id,date_of_followup,disease_status_at_followup,relapse_type,date_of_relapse,method_of_progression_status,anatomic_site_progression_or_recurrence
-FOLLOW_UP_0001,SYNTH_01,DONOR_0001,DIAG_0001,,"{'day_interval': 1965, 'month_interval': 64}",Not available,Biochemical progression,,Tumor marker measurement (procedure)|Imaging (procedure)|Laboratory data interpretation (procedure),
-FOLLOW_UP_0002,SYNTH_01,DONOR_0002,,TREATMENT_0003,"{'day_interval': 593, 'month_interval': 19}",Not available,Biochemical progression,,Laboratory data interpretation (procedure)|Imaging (procedure)|Physical examination procedure (procedure),
-FOLLOW_UP_0003,SYNTH_01,DONOR_0003,,,,Distant progression,Biochemical progression,"{'day_interval': 266, 'month_interval': 8}",Physical examination procedure (procedure)|Tumor marker measurement (procedure)|Histopathology test (procedure),
-FOLLOW_UP_0004,SYNTH_02,DONOR_0006,DIAG_0006,,"{'day_interval': 7503, 'month_interval': 246}",No evidence of disease,Local recurrence and distant metastasis,,Laboratory data interpretation (procedure)|Tumor marker measurement (procedure)|Histopathology test (procedure),
-FOLLOW_UP_0005,SYNTH_02,DONOR_0007,,TREATMENT_0013,"{'day_interval': 688, 'month_interval': 22}",Complete remission,Distant recurrence/metastasis,,Laboratory data interpretation (procedure)|Histopathology test (procedure)|Physical examination procedure (procedure),
-FOLLOW_UP_0006,SYNTH_02,DONOR_0008,,,"{'day_interval': 10851, 'month_interval': 356}",Not available,Not available,,Histopathology test (procedure)|Imaging (procedure)|Tumor marker measurement (procedure),
-FOLLOW_UP_NULL_0001,SYNTH_01,DONOR_NULL_0001,DIAG_NULL_0001,,"{'day_interval': 574, 'month_interval': 18}",,,,,
-FOLLOW_UP_ALL_0001,SYNTH_01,DONOR_ALL_0001,,TREATMENT_ALL_0001,"{'day_interval': 851, 'month_interval': 27}",No evidence of disease,Local recurrence and distant metastasis,,Laboratory data interpretation (procedure)|Imaging (procedure)|Assessment of symptom control (procedure)|Tumor marker measurement (procedure),
+submitter_follow_up_id,program_id,submitter_donor_id,submitter_primary_diagnosis_id,submitter_treatment_id,date_of_followup,date_of_followup_missing_reason,disease_status_at_followup,relapse_type,date_of_relapse,date_of_relapse_missing_reason,method_of_progression_status,anatomic_site_progression_or_recurrence
+FOLLOW_UP_0001,SYNTH_01,DONOR_0001,DIAG_0001,,1979-03-01,,Progression not otherwise specified,Progression,1979-03-01,,Histopathology test (procedure),
+FOLLOW_UP_0002,SYNTH_01,DONOR_0002,,TREATMENT_0003,1980-09-10,Currently incomplete,Distant progression,Biochemical progression,1979-07-05,,Physical examination procedure (procedure),
+FOLLOW_UP_0003,SYNTH_01,DONOR_0003,,,1982-03-08,,Complete remission,Not applicable,1979-03-01,,Laboratory data interpretation (procedure),
+FOLLOW_UP_0004,SYNTH_02,DONOR_0006,DIAG_0006,,1984-07-02,,Relapse or recurrence,Distant recurrence/metastasis,,Not available,Assessment of symptom control (procedure),
+FOLLOW_UP_0005,SYNTH_02,DONOR_0007,,TREATMENT_0013,1981-06-29,,Distant progression,Progression,1980-09-30,,Histopathology test (procedure),
+FOLLOW_UP_0006,SYNTH_02,DONOR_0008,,,1984-05-05,,Stable,Not available,,Currently incomplete,Tumor marker measurement (procedure),
+FOLLOW_UP_NULL_0001,SYNTH_01,DONOR_NULL_0001,DIAG_NULL_0001,,,Not available,,,,Currently incomplete,,
+FOLLOW_UP_ALL_0001,SYNTH_01,DONOR_ALL_0001,,TREATMENT_ALL_0001,1982-02-02,,No evidence of disease,Progression,1979-03-01,,Not applicable|Histopathology test (procedure)|Currently incomplete|Imaging (procedure),

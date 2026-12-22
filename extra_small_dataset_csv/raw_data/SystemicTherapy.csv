@@ -1,49 +1,49 @@
-program_id,submitter_donor_id,submitter_treatment_id,systemic_therapy_type,days_per_cycle,days_per_cycle_not_available,number_of_cycles,number_of_cycles_not_available,start_date,end_date,drug_reference_database,drug_name,drug_reference_identifier,drug_dose_units,prescribed_cumulative_drug_dose,prescribed_cumulative_drug_dose_not_available,actual_cumulative_drug_dose,actual_cumulative_drug_dose_not_available
-SYNTH_01,DONOR_0001,TREATMENT_0001,Immunotherapy,8.0,False,3.0,False,{'day_interval': 231},"{'day_interval': 319, 'month_interval': 10}",,,,,26.3,False,78.4,False
-SYNTH_01,DONOR_0001,TREATMENT_0001,Chemotherapy,5.0,False,1.0,False,,,PubChem,Paclitaxel,36314,mg/m2,28.8,False,73.2,False
-SYNTH_01,DONOR_0001,TREATMENT_0002,Chemotherapy,24.0,False,3.0,False,"{'day_interval': 380, 'month_interval': 12}","{'day_interval': 397, 'month_interval': 13}",NCI Thesaurus,Carboplatin,C1282,IU/m2,41.6,False,65.7,False
-SYNTH_01,DONOR_0001,TREATMENT_0002,Immunotherapy,16.0,False,7.0,False,,,RxNorm,Durvalumab,1919503,IU/kg,28.3,False,70.5,False
-SYNTH_01,DONOR_0002,TREATMENT_0003,Immunotherapy,,True,5.0,False,"{'day_interval': 179, 'month_interval': 5}","{'day_interval': 243, 'month_interval': 7}",PubChem,Atezolizumab,469690927,Not available,,True,95.5,False
-SYNTH_01,DONOR_0002,TREATMENT_0003,Immunotherapy,29.0,False,1.0,False,"{'day_interval': 273, 'month_interval': 8}","{'day_interval': 273, 'month_interval': 8}",,,,,30.1,False,92.9,False
-SYNTH_01,DONOR_0002,TREATMENT_0004,Immunotherapy,2.0,False,,True,{'day_interval': 224},"{'day_interval': 250, 'month_interval': 8}",NCI Thesaurus,Nivolumab,C68814,mg/m2,39.7,False,,True
-SYNTH_01,DONOR_0002,TREATMENT_0004,Hormone therapy,23.0,False,5.0,False,{'day_interval': 196},"{'day_interval': 250, 'month_interval': 8}",PubChem,Degarelix,16136245,IU/kg,36.9,False,70.9,False
-SYNTH_01,DONOR_0003,TREATMENT_0005,Chemotherapy,,True,1.0,False,,,,,,mg,25.1,False,64.2,False
-SYNTH_01,DONOR_0003,TREATMENT_0005,Immunotherapy,24.0,False,2.0,False,,,PubChem,Atezolizumab,469690927,IU/kg,43.2,False,92.8,False
-SYNTH_01,DONOR_0003,TREATMENT_0006,Chemotherapy,,True,8.0,False,,,,,,,,True,75.5,False
-SYNTH_01,DONOR_0003,TREATMENT_0006,Immunotherapy,23.0,False,,True,,,RxNorm,Atezolizumab,1792776,g/m2,24.3,False,84.3,False
-SYNTH_01,DONOR_0004,TREATMENT_0007,Chemotherapy,10.0,False,,True,"{'day_interval': 171, 'month_interval': 5}","{'day_interval': 199, 'month_interval': 6}",RxNorm,Fludarabine,24698,ug/m2,38.2,False,77.4,False
-SYNTH_01,DONOR_0004,TREATMENT_0007,Chemotherapy,1.0,False,9.0,False,"{'day_interval': 145, 'month_interval': 4}","{'day_interval': 207, 'month_interval': 6}",PubChem,Carboplatin,426756,mg/m2,20.8,False,62.5,False
-SYNTH_01,DONOR_0004,TREATMENT_0008,Immunotherapy,29.0,False,,True,,,,,,IU/kg,46.6,False,62.6,False
-SYNTH_01,DONOR_0004,TREATMENT_0008,Hormone therapy,8.0,False,6.0,False,"{'day_interval': 151, 'month_interval': 4}","{'day_interval': 151, 'month_interval': 4}",,,,,33.9,False,64.3,False
-SYNTH_01,DONOR_0005,TREATMENT_0009,Hormone therapy,1.0,False,,True,"{'day_interval': 250, 'month_interval': 8}","{'day_interval': 359, 'month_interval': 11}",PubChem,Diethylstilbestrol,448537,mg/kg,48.1,False,86.8,False
-SYNTH_01,DONOR_0005,TREATMENT_0009,Hormone therapy,16.0,False,1.0,False,"{'day_interval': 137, 'month_interval': 4}","{'day_interval': 208, 'month_interval': 6}",NCI Thesaurus,Fluoxymesterone,C507,mg/m2,46.7,False,67.6,False
-SYNTH_01,DONOR_0005,TREATMENT_0010,Hormone therapy,21.0,False,,True,,,PubChem,Fluoxymesterone,6446,mg,29.5,False,93.2,False
-SYNTH_01,DONOR_0005,TREATMENT_0010,Chemotherapy,5.0,False,6.0,False,"{'day_interval': 303, 'month_interval': 9}","{'day_interval': 410, 'month_interval': 13}",NCI Thesaurus,Paclitaxel,C1411,ug/m2,34.4,False,,True
-SYNTH_02,DONOR_0006,TREATMENT_0011,Immunotherapy,27.0,False,3.0,False,"{'day_interval': 172, 'month_interval': 5}","{'day_interval': 172, 'month_interval': 5}",NCI Thesaurus,Durvalumab,C103194,mg,38.0,False,81.5,False
-SYNTH_02,DONOR_0006,TREATMENT_0011,Immunotherapy,7.0,False,10.0,False,"{'day_interval': 120, 'month_interval': 3}","{'day_interval': 190, 'month_interval': 6}",NCI Thesaurus,Nivolumab,C68814,IU/m2,29.1,False,70.4,False
-SYNTH_02,DONOR_0006,TREATMENT_0012,Chemotherapy,30.0,False,10.0,False,"{'day_interval': 159, 'month_interval': 5}","{'day_interval': 159, 'month_interval': 5}",NCI Thesaurus,Paclitaxel,C1411,,,True,61.7,False
-SYNTH_02,DONOR_0006,TREATMENT_0012,Hormone therapy,14.0,False,8.0,False,"{'day_interval': 94, 'month_interval': 3}","{'day_interval': 147, 'month_interval': 4}",PubChem,Fluoxymesterone,6446,mg/m2,27.8,False,66.8,False
-SYNTH_02,DONOR_0007,TREATMENT_0013,Hormone therapy,19.0,False,7.0,False,"{'day_interval': 266, 'month_interval': 8}","{'day_interval': 429, 'month_interval': 14}",RxNorm,Diethylstilbestrol,3390,ug/m2,31.4,False,61.9,False
-SYNTH_02,DONOR_0007,TREATMENT_0013,Chemotherapy,10.0,False,6.0,False,"{'day_interval': 376, 'month_interval': 12}","{'day_interval': 456, 'month_interval': 14}",PubChem,Methotrexate,126941,mg/m2,43.0,False,,True
-SYNTH_02,DONOR_0007,TREATMENT_0014,Immunotherapy,10.0,False,5.0,False,,,NCI Thesaurus,Ipilimumab,C2654,,28.0,False,69.2,False
-SYNTH_02,DONOR_0007,TREATMENT_0014,Hormone therapy,24.0,False,9.0,False,,,RxNorm,Buserelin,1825,mg,42.7,False,81.6,False
-SYNTH_02,DONOR_0008,TREATMENT_0015,Immunotherapy,,True,,True,"{'day_interval': 362, 'month_interval': 11}","{'day_interval': 408, 'month_interval': 13}",NCI Thesaurus,Pembrolizumab,C106432,,38.8,False,65.2,False
-SYNTH_02,DONOR_0008,TREATMENT_0015,Chemotherapy,7.0,False,8.0,False,"{'day_interval': 349, 'month_interval': 11}","{'day_interval': 370, 'month_interval': 12}",NCI Thesaurus,Fludarabine,C1094,ug/m2,27.1,False,77.9,False
-SYNTH_02,DONOR_0008,TREATMENT_0016,Immunotherapy,9.0,False,8.0,False,"{'day_interval': 305, 'month_interval': 10}","{'day_interval': 341, 'month_interval': 11}",PubChem,Atezolizumab,469690927,mg/m2,22.5,False,53.2,False
-SYNTH_02,DONOR_0008,TREATMENT_0016,Immunotherapy,4.0,False,,True,"{'day_interval': 345, 'month_interval': 11}","{'day_interval': 346, 'month_interval': 11}",PubChem,Pembrolizumab,469691028,mg/kg,49.0,False,72.4,False
-SYNTH_02,DONOR_0009,TREATMENT_0017,Chemotherapy,10.0,False,6.0,False,"{'day_interval': 122, 'month_interval': 4}","{'day_interval': 184, 'month_interval': 6}",NCI Thesaurus,Fludarabine,C1094,,30.7,False,,True
-SYNTH_02,DONOR_0009,TREATMENT_0017,Hormone therapy,4.0,False,9.0,False,"{'day_interval': 141, 'month_interval': 4}","{'day_interval': 233, 'month_interval': 7}",RxNorm,Degarelix,475230,,47.0,False,68.1,False
-SYNTH_02,DONOR_0009,TREATMENT_0018,Immunotherapy,9.0,False,7.0,False,{'day_interval': 241},"{'day_interval': 296, 'month_interval': 9}",PubChem,Atezolizumab,469690927,,33.5,False,64.2,False
-SYNTH_02,DONOR_0009,TREATMENT_0018,Immunotherapy,16.0,False,2.0,False,{'day_interval': 203},"{'day_interval': 239, 'month_interval': 7}",PubChem,Pembrolizumab,469691028,ug/m2,36.6,False,73.5,False
-SYNTH_02,DONOR_0010,TREATMENT_0019,Hormone therapy,9.0,False,,True,{'day_interval': 178},"{'day_interval': 260, 'month_interval': 8}",PubChem,Fluoxymesterone,6446,g/m2,35.5,False,58.2,False
-SYNTH_02,DONOR_0010,TREATMENT_0019,Hormone therapy,12.0,False,1.0,False,{'day_interval': 195},"{'day_interval': 293, 'month_interval': 9}",PubChem,Buserelin,50225,ug/m2,43.9,False,57.7,False
-SYNTH_02,DONOR_0010,TREATMENT_0020,Hormone therapy,14.0,False,3.0,False,"{'day_interval': 169, 'month_interval': 5}","{'day_interval': 198, 'month_interval': 6}",PubChem,Tamoxifen,2733526,mg,35.8,False,,True
-SYNTH_02,DONOR_0010,TREATMENT_0020,Immunotherapy,9.0,False,4.0,False,"{'day_interval': 167, 'month_interval': 5}","{'day_interval': 198, 'month_interval': 6}",PubChem,Pembrolizumab,469691028,Not available,21.6,False,,True
-SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0001,Chemotherapy,7.0,False,5.0,False,,,,,,,,False,,False
-SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0001,Hormone therapy,5.0,False,9.0,False,,,,,,,,False,,False
-SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0002,Hormone therapy,26.0,False,5.0,False,,,,,,,,False,,False
-SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0002,Chemotherapy,29.0,False,5.0,False,,,,,,,,False,,False
-SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0001,Immunotherapy,,True,2.0,False,"{'day_interval': 355, 'month_interval': 11}","{'day_interval': 376, 'month_interval': 12}",RxNorm,Ipilimumab,1094833,Not available,27.8,False,72.5,False
-SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0001,Hormone therapy,21.0,False,2.0,False,"{'day_interval': 243, 'month_interval': 7}","{'day_interval': 264, 'month_interval': 8}",RxNorm,Buserelin,1825,mg/m2,,True,,True
-SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0002,Immunotherapy,,True,5.0,False,"{'day_interval': 32, 'month_interval': 1}","{'day_interval': 301, 'month_interval': 9}",PubChem,Atezolizumab,469690927,mg/kg,,True,60.5,False
-SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0002,Hormone therapy,30.0,False,4.0,False,"{'day_interval': 38, 'month_interval': 1}","{'day_interval': 90, 'month_interval': 2}",RxNorm,Diethylstilbestrol,3390,IU/m2,33.6,False,,True
+program_id,submitter_donor_id,submitter_treatment_id,systemic_therapy_type,start_date,start_date_missing_reason,end_date,end_date_missing_reason,drug_reference_database,drug_reference_identifier,drug_name,drug_dose_units,days_per_cycle,days_per_cycle_missing_reason,number_of_cycles,number_of_cycles_missing_reason,prescribed_cumulative_drug_dose,prescribed_cumulative_drug_dose_missing_reason,actual_cumulative_drug_dose,actual_cumulative_drug_dose_missing_reason
+SYNTH_01,DONOR_0001,TREATMENT_0001,Not available,1979-06-29,,1979-07-15,,,,,,15.0,,9.0,,37.4,,86.05,
+SYNTH_01,DONOR_0001,TREATMENT_0001,Not available,1979-08-08,,1979-08-09,,RxNorm,,,g/m2,8.0,,10.0,,,Not available,80.71,
+SYNTH_01,DONOR_0001,TREATMENT_0002,Currently incomplete,1979-06-13,,1979-06-15,,Currently incomplete,,,IU/m2,10.0,,7.0,,,Currently incomplete,51.7,
+SYNTH_01,DONOR_0001,TREATMENT_0002,Chemotherapy,1979-09-01,,1979-11-29,,,,,Not available,16.0,,1.0,,34.65,,55.87,
+SYNTH_01,DONOR_0002,TREATMENT_0003,Hormone therapy,,Currently incomplete,,Currently incomplete,Currently incomplete,,,mg/m2,3.0,,6.0,,26.3,,51.62,
+SYNTH_01,DONOR_0002,TREATMENT_0003,Not available,1979-05-29,,1979-08-13,,,,,Currently incomplete,19.0,,4.0,,20.88,,54.68,
+SYNTH_01,DONOR_0002,TREATMENT_0004,Not available,1979-11-15,,1979-12-18,,RxNorm,,,Currently incomplete,25.0,,,Not available,,Currently incomplete,97.21,
+SYNTH_01,DONOR_0002,TREATMENT_0004,Currently incomplete,1979-12-19,,1979-12-29,,PubChem,,,Currently incomplete,,Not available,6.0,,26.53,,66.12,
+SYNTH_01,DONOR_0003,TREATMENT_0005,Immunotherapy,,Currently incomplete,,Currently incomplete,,,,IU/m2,23.0,,,Currently incomplete,25.76,,94.61,
+SYNTH_01,DONOR_0003,TREATMENT_0005,Chemotherapy,1979-05-21,,1979-06-03,,,,,mg/kg,5.0,,8.0,,43.45,,88.04,
+SYNTH_01,DONOR_0003,TREATMENT_0006,Chemotherapy,,Not available,,Not available,NCI Thesaurus,C1282,Carboplatin,IU/m2,15.0,,3.0,,24.23,,69.29,
+SYNTH_01,DONOR_0003,TREATMENT_0006,Chemotherapy,1979-07-31,,1979-11-18,,PubChem,42890,Idarubicin,IU/m2,22.0,,3.0,,25.21,,,Currently incomplete
+SYNTH_01,DONOR_0004,TREATMENT_0007,Immunotherapy,1979-05-23,,1979-06-30,,PubChem,481101604,Durvalumab,,16.0,,6.0,,30.18,,66.46,
+SYNTH_01,DONOR_0004,TREATMENT_0007,Not available,1979-05-30,,1979-07-06,,RxNorm,,,ug/m2,18.0,,3.0,,38.26,,83.22,
+SYNTH_01,DONOR_0004,TREATMENT_0008,Currently incomplete,,Not available,,Currently incomplete,PubChem,,,mg/kg,25.0,,,Not available,39.61,,59.21,
+SYNTH_01,DONOR_0004,TREATMENT_0008,Currently incomplete,,Currently incomplete,,Currently incomplete,,,,g/m2,3.0,,7.0,,33.55,,79.96,
+SYNTH_01,DONOR_0005,TREATMENT_0009,Chemotherapy,1979-05-18,,1979-07-11,,RxNorm,56946,Paclitaxel,IU/m2,12.0,,3.0,,37.25,,72.36,
+SYNTH_01,DONOR_0005,TREATMENT_0009,Not available,1979-04-26,,1979-07-15,,RxNorm,,,IU/m2,29.0,,3.0,,47.65,,87.77,
+SYNTH_01,DONOR_0005,TREATMENT_0010,Immunotherapy,1979-12-15,,1980-01-05,,PubChem,469691028,Pembrolizumab,mg,30.0,,8.0,,26.09,,,Currently incomplete
+SYNTH_01,DONOR_0005,TREATMENT_0010,Immunotherapy,1979-12-19,,1980-02-29,,NCI Thesaurus,C103194,Durvalumab,mg/m2,29.0,,6.0,,,Currently incomplete,95.64,
+SYNTH_02,DONOR_0006,TREATMENT_0011,Currently incomplete,1979-06-16,,1979-09-22,,RxNorm,,,Not applicable,,Not available,3.0,,38.84,,57.18,
+SYNTH_02,DONOR_0006,TREATMENT_0011,Currently incomplete,1979-05-04,,1979-06-14,,PubChem,,,Not applicable,13.0,,5.0,,26.01,,83.75,
+SYNTH_02,DONOR_0006,TREATMENT_0012,Chemotherapy,,Not available,,Not available,Currently incomplete,,,mg,5.0,,,Not available,22.35,,86.12,
+SYNTH_02,DONOR_0006,TREATMENT_0012,Currently incomplete,,Currently incomplete,,Currently incomplete,NCI Thesaurus,,,IU/kg,21.0,,1.0,,48.11,,97.06,
+SYNTH_02,DONOR_0007,TREATMENT_0013,Not available,,Not available,,Currently incomplete,Currently incomplete,,,IU/kg,29.0,,9.0,,33.09,,51.22,
+SYNTH_02,DONOR_0007,TREATMENT_0013,Not available,1979-11-16,,1979-11-28,,NCI Thesaurus,,,Not applicable,28.0,,4.0,,48.01,,77.21,
+SYNTH_02,DONOR_0007,TREATMENT_0014,Currently incomplete,1979-12-16,,1979-12-24,,Currently incomplete,,,Currently incomplete,10.0,,,Currently incomplete,48.34,,97.79,
+SYNTH_02,DONOR_0007,TREATMENT_0014,Hormone therapy,1979-12-02,,1979-12-03,,PubChem,16136245,Degarelix,g/m2,23.0,,5.0,,37.55,,67.09,
+SYNTH_02,DONOR_0008,TREATMENT_0015,Chemotherapy,1979-12-06,,1979-12-13,,,,,Currently incomplete,7.0,,9.0,,48.03,,77.79,
+SYNTH_02,DONOR_0008,TREATMENT_0015,Currently incomplete,1979-11-19,,1979-11-21,,NCI Thesaurus,,,ug/m2,1.0,,,Currently incomplete,36.73,,53.01,
+SYNTH_02,DONOR_0008,TREATMENT_0016,Not available,1979-11-07,,1979-12-04,,PubChem,,,g/m2,23.0,,8.0,,49.94,,67.63,
+SYNTH_02,DONOR_0008,TREATMENT_0016,Immunotherapy,1979-12-15,,1979-12-21,,,,,ug/m2,8.0,,4.0,,41.83,,95.91,
+SYNTH_02,DONOR_0009,TREATMENT_0017,Not available,1979-06-28,,1979-10-05,,Currently incomplete,,,Currently incomplete,26.0,,1.0,,24.93,,87.13,
+SYNTH_02,DONOR_0009,TREATMENT_0017,Hormone therapy,1979-07-10,,1979-08-22,,RxNorm,1825,Buserelin,mg/kg,20.0,,7.0,,39.83,,93.0,
+SYNTH_02,DONOR_0009,TREATMENT_0018,Immunotherapy,1979-11-16,,1979-12-30,,RxNorm,1094833,Ipilimumab,IU/m2,15.0,,3.0,,28.35,,,Currently incomplete
+SYNTH_02,DONOR_0009,TREATMENT_0018,Chemotherapy,,Currently incomplete,,Currently incomplete,PubChem,42890,Idarubicin,Currently incomplete,27.0,,10.0,,21.05,,86.54,
+SYNTH_02,DONOR_0010,TREATMENT_0019,Hormone therapy,1980-02-20,,1980-04-01,,RxNorm,1825,Buserelin,,30.0,,2.0,,23.54,,98.57,
+SYNTH_02,DONOR_0010,TREATMENT_0019,Currently incomplete,,Not available,,Not available,Currently incomplete,,,IU/m2,2.0,,6.0,,20.76,,53.0,
+SYNTH_02,DONOR_0010,TREATMENT_0020,Immunotherapy,1979-08-07,,1979-08-24,,NCI Thesaurus,C68814,Nivolumab,,22.0,,8.0,,49.35,,68.99,
+SYNTH_02,DONOR_0010,TREATMENT_0020,Chemotherapy,1979-08-09,,1979-08-15,,,,,Currently incomplete,22.0,,9.0,,33.11,,61.42,
+SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0001,Hormone therapy,,Currently incomplete,,Not available,,,,,,,,,,,,
+SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0001,Not available,,Currently incomplete,,Currently incomplete,,,,,,,,,,,,
+SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0002,Hormone therapy,,Currently incomplete,,Not available,,,,,,,,,,,,
+SYNTH_01,DONOR_NULL_0001,TREATMENT_NULL_0002,Chemotherapy,,Currently incomplete,,Not available,,,,,,,,,,,,
+SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0001,Chemotherapy,1979-09-07,,1979-11-03,,RxNorm,24698,Fludarabine,Not available,11.0,,8.0,,49.42,,52.15,
+SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0001,Currently incomplete,1979-09-11,,1979-11-20,,RxNorm,1597876,Nivolumab,Currently incomplete,12.0,,5.0,,21.19,,59.2,
+SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0002,Currently incomplete,1979-12-31,,1980-01-12,,RxNorm,1597876,Nivolumab,IU/kg,24.0,,5.0,,41.51,,89.73,
+SYNTH_01,DONOR_ALL_0001,TREATMENT_ALL_0002,Chemotherapy,1980-01-10,,1980-01-12,,RxNorm,56946,Paclitaxel,g/m2,28.0,,5.0,,38.65,,68.31,

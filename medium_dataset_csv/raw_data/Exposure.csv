@@ -1,401 +1,401 @@
-program_id,submitter_donor_id,tobacco_smoking_status,tobacco_type,pack_years_smoked,pack_years_smoked_not_available
-SYNTH_01,DONOR_0052,Current reformed smoker for <= 15 years,Electronic cigarettes|Pipe|Not available,16.0,False
-SYNTH_01,DONOR_0053,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0054,Not available,,,False
-SYNTH_01,DONOR_0055,Current smoker,Roll-ups,33.0,False
-SYNTH_01,DONOR_0056,"Current reformed smoker, duration not specified",Chewing Tobacco|Cigar|Snuff,,False
-SYNTH_01,DONOR_0057,,,,False
-SYNTH_01,DONOR_0058,Not available,,,False
-SYNTH_01,DONOR_0059,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0060,Current reformed smoker for > 15 years,Not available|Chewing Tobacco,,True
-SYNTH_01,DONOR_0061,,,,False
-SYNTH_01,DONOR_0062,Not applicable,,,False
-SYNTH_01,DONOR_0063,Current smoker,Cigar|Chewing Tobacco,35.0,False
-SYNTH_01,DONOR_0064,"Current reformed smoker, duration not specified",Waterpipe|Pipe|Roll-ups,,False
-SYNTH_01,DONOR_0065,Current smoker,Not available|Waterpipe,56.0,False
-SYNTH_01,DONOR_0066,"Current reformed smoker, duration not specified",Cigarettes|Cigar|Waterpipe,,False
-SYNTH_01,DONOR_0067,Current reformed smoker for <= 15 years,Cigarettes,,True
-SYNTH_01,DONOR_0068,Current reformed smoker for > 15 years,Roll-ups|Pipe,,True
-SYNTH_01,DONOR_0069,Not applicable,,,False
-SYNTH_01,DONOR_0070,Current reformed smoker for > 15 years,Electronic cigarettes|Chewing Tobacco,47.0,False
-SYNTH_01,DONOR_0071,,,,False
-SYNTH_01,DONOR_0072,Not applicable,,,False
-SYNTH_01,DONOR_0073,Not available,,,False
-SYNTH_01,DONOR_0074,Not available,,,False
-SYNTH_01,DONOR_0075,,,,False
-SYNTH_01,DONOR_0076,,,,False
-SYNTH_01,DONOR_0077,Not applicable,,,False
-SYNTH_01,DONOR_0078,Not available,,,False
-SYNTH_01,DONOR_0079,Current smoker,Chewing Tobacco|Snuff,,True
-SYNTH_01,DONOR_0080,Not applicable,,,False
-SYNTH_01,DONOR_0081,Current reformed smoker for > 15 years,Waterpipe|Roll-ups,42.0,False
-SYNTH_01,DONOR_0082,"Current reformed smoker, duration not specified",Snuff|Waterpipe,,False
-SYNTH_01,DONOR_0083,"Current reformed smoker, duration not specified",Not available|Snuff|Cigarettes,,False
-SYNTH_01,DONOR_0084,,,,False
-SYNTH_01,DONOR_0085,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0086,Not applicable,,,False
-SYNTH_01,DONOR_0087,Current reformed smoker for > 15 years,Cigarettes|Roll-ups|Not available,,True
-SYNTH_01,DONOR_0088,Current reformed smoker for <= 15 years,Pipe,57.0,False
-SYNTH_01,DONOR_0089,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0090,Not applicable,,,False
-SYNTH_01,DONOR_0091,"Current reformed smoker, duration not specified",Snuff,,False
-SYNTH_01,DONOR_0092,,,,False
-SYNTH_01,DONOR_0093,,,,False
-SYNTH_01,DONOR_0094,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0095,Current reformed smoker for <= 15 years,Cigar|Cigarettes,10.0,False
-SYNTH_01,DONOR_0096,,,,False
-SYNTH_01,DONOR_0097,"Current reformed smoker, duration not specified",Roll-ups|Waterpipe,,False
-SYNTH_01,DONOR_0098,Not available,,,False
-SYNTH_01,DONOR_0099,,,,False
-SYNTH_01,DONOR_0100,,,,False
-SYNTH_01,DONOR_0101,Current reformed smoker for <= 15 years,Cigarettes|Not available|Snuff,,True
-SYNTH_01,DONOR_0102,"Current reformed smoker, duration not specified",Not available|Snuff|Electronic cigarettes,,False
-SYNTH_01,DONOR_0103,Current smoker,Pipe|Snuff,53.0,False
-SYNTH_01,DONOR_0104,Not available,,,False
-SYNTH_01,DONOR_0105,Current reformed smoker for <= 15 years,Not available|Roll-ups,,True
-SYNTH_01,DONOR_0106,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0107,"Current reformed smoker, duration not specified",Snuff|Cigarettes,,False
-SYNTH_01,DONOR_0108,"Current reformed smoker, duration not specified",Roll-ups,,False
-SYNTH_01,DONOR_0109,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0110,"Current reformed smoker, duration not specified",Cigarettes|Electronic cigarettes|Snuff,,False
-SYNTH_01,DONOR_0111,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0112,Not applicable,,,False
-SYNTH_01,DONOR_0113,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0114,Current smoker,Cigar|Electronic cigarettes|Not available,,True
-SYNTH_01,DONOR_0115,Not applicable,,,False
-SYNTH_01,DONOR_0116,Current smoker,Snuff|Waterpipe,56.0,False
-SYNTH_01,DONOR_0117,,,,False
-SYNTH_01,DONOR_0118,Not applicable,,,False
-SYNTH_01,DONOR_0119,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0120,,,,False
-SYNTH_01,DONOR_0121,Not applicable,,,False
-SYNTH_01,DONOR_0122,"Current reformed smoker, duration not specified",Chewing Tobacco|Cigarettes|Electronic cigarettes,,False
-SYNTH_01,DONOR_0123,Not applicable,,,False
-SYNTH_01,DONOR_0124,"Current reformed smoker, duration not specified",Pipe|Not available,,False
-SYNTH_01,DONOR_0125,Current reformed smoker for > 15 years,Pipe|Waterpipe,,True
-SYNTH_01,DONOR_0126,Current reformed smoker for <= 15 years,Snuff,,True
-SYNTH_01,DONOR_0127,,,,False
-SYNTH_01,DONOR_0128,Not available,,,False
-SYNTH_01,DONOR_0129,Current reformed smoker for <= 15 years,Snuff|Roll-ups,69.0,False
-SYNTH_01,DONOR_0130,Current reformed smoker for <= 15 years,Waterpipe,43.0,False
-SYNTH_01,DONOR_0131,Not applicable,,,False
-SYNTH_01,DONOR_0132,Not applicable,,,False
-SYNTH_01,DONOR_0133,,,,False
-SYNTH_01,DONOR_0134,"Current reformed smoker, duration not specified",Pipe|Not available,,False
-SYNTH_01,DONOR_0135,Not applicable,,,False
-SYNTH_01,DONOR_0136,Not available,,,False
-SYNTH_01,DONOR_0137,Not applicable,,,False
-SYNTH_01,DONOR_0138,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0139,Not applicable,,,False
-SYNTH_01,DONOR_0140,Not applicable,,,False
-SYNTH_01,DONOR_0141,,,,False
-SYNTH_01,DONOR_0142,"Current reformed smoker, duration not specified",Electronic cigarettes|Waterpipe|Not available,,False
-SYNTH_01,DONOR_0143,Current reformed smoker for <= 15 years,Chewing Tobacco|Cigar|Pipe,,True
-SYNTH_01,DONOR_0144,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_01,DONOR_0145,Current reformed smoker for > 15 years,Not available|Cigar|Snuff,,True
-SYNTH_01,DONOR_0146,Not available,,,False
-SYNTH_01,DONOR_0147,Current reformed smoker for <= 15 years,Snuff|Pipe|Electronic cigarettes,,True
-SYNTH_01,DONOR_0148,"Current reformed smoker, duration not specified",Chewing Tobacco,,False
-SYNTH_01,DONOR_0149,Not available,,,False
-SYNTH_01,DONOR_0150,Current reformed smoker for > 15 years,Electronic cigarettes|Pipe|Chewing Tobacco,,True
-SYNTH_01,DONOR_0151,Not available,,,False
-SYNTH_02,DONOR_0252,Current smoker,Waterpipe|Not available,45.0,False
-SYNTH_02,DONOR_0253,,,,False
-SYNTH_02,DONOR_0254,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0255,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0256,Current smoker,Chewing Tobacco|Pipe|Electronic cigarettes,,True
-SYNTH_02,DONOR_0257,Not applicable,,,False
-SYNTH_02,DONOR_0258,,,,False
-SYNTH_02,DONOR_0259,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0260,,,,False
-SYNTH_02,DONOR_0261,,,,False
-SYNTH_02,DONOR_0262,Not available,,,False
-SYNTH_02,DONOR_0263,Not applicable,,,False
-SYNTH_02,DONOR_0264,Current reformed smoker for <= 15 years,Waterpipe|Pipe|Cigarettes,,True
-SYNTH_02,DONOR_0265,Current reformed smoker for <= 15 years,Not available|Roll-ups,,True
-SYNTH_02,DONOR_0266,Current reformed smoker for <= 15 years,Snuff|Not available,,True
-SYNTH_02,DONOR_0267,Not available,,,False
-SYNTH_02,DONOR_0268,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0269,,,,False
-SYNTH_02,DONOR_0270,Current reformed smoker for > 15 years,Roll-ups|Electronic cigarettes|Chewing Tobacco,38.0,False
-SYNTH_02,DONOR_0271,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0272,Current reformed smoker for <= 15 years,Not available,45.0,False
-SYNTH_02,DONOR_0273,,,,False
-SYNTH_02,DONOR_0274,"Current reformed smoker, duration not specified",Snuff|Not available|Waterpipe,,False
-SYNTH_02,DONOR_0275,,,,False
-SYNTH_02,DONOR_0276,"Current reformed smoker, duration not specified",Pipe|Waterpipe,,False
-SYNTH_02,DONOR_0277,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0278,Not available,,,False
-SYNTH_02,DONOR_0279,Current smoker,Not available,,True
-SYNTH_02,DONOR_0280,Not available,,,False
-SYNTH_02,DONOR_0281,Current smoker,Waterpipe|Pipe,,True
-SYNTH_02,DONOR_0282,"Current reformed smoker, duration not specified",Chewing Tobacco|Cigarettes,,False
-SYNTH_02,DONOR_0283,Current reformed smoker for <= 15 years,Roll-ups,16.0,False
-SYNTH_02,DONOR_0284,Not available,,,False
-SYNTH_02,DONOR_0285,"Current reformed smoker, duration not specified",Electronic cigarettes,,False
-SYNTH_02,DONOR_0286,Current reformed smoker for <= 15 years,Pipe|Not available,,True
-SYNTH_02,DONOR_0287,,,,False
-SYNTH_02,DONOR_0288,Not applicable,,,False
-SYNTH_02,DONOR_0289,Current smoker,Pipe,,True
-SYNTH_02,DONOR_0290,Current reformed smoker for <= 15 years,Cigarettes,,True
-SYNTH_02,DONOR_0291,Not available,,,False
-SYNTH_02,DONOR_0292,Current reformed smoker for > 15 years,Waterpipe|Not available|Cigarettes,66.0,False
-SYNTH_02,DONOR_0293,Not applicable,,,False
-SYNTH_02,DONOR_0294,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0295,,,,False
-SYNTH_02,DONOR_0296,,,,False
-SYNTH_02,DONOR_0297,Not applicable,,,False
-SYNTH_02,DONOR_0298,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0299,Current reformed smoker for <= 15 years,Cigarettes,39.0,False
-SYNTH_02,DONOR_0300,,,,False
-SYNTH_02,DONOR_0301,Not available,,,False
-SYNTH_02,DONOR_0302,"Current reformed smoker, duration not specified",Electronic cigarettes|Cigarettes,,False
-SYNTH_02,DONOR_0303,Not applicable,,,False
-SYNTH_02,DONOR_0304,Current smoker,Pipe|Waterpipe,42.0,False
-SYNTH_02,DONOR_0305,Current reformed smoker for <= 15 years,Cigarettes|Not available,47.0,False
-SYNTH_02,DONOR_0306,"Current reformed smoker, duration not specified",Snuff,,False
-SYNTH_02,DONOR_0307,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0308,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0309,Current reformed smoker for > 15 years,Electronic cigarettes,,True
-SYNTH_02,DONOR_0310,Current reformed smoker for > 15 years,Electronic cigarettes|Roll-ups|Snuff,18.0,False
-SYNTH_02,DONOR_0311,Not available,,,False
-SYNTH_02,DONOR_0312,Current reformed smoker for > 15 years,Roll-ups|Pipe,,True
-SYNTH_02,DONOR_0313,Not available,,,False
-SYNTH_02,DONOR_0314,Not applicable,,,False
-SYNTH_02,DONOR_0315,Current smoker,Cigar,,True
-SYNTH_02,DONOR_0316,Current smoker,Waterpipe|Pipe|Not available,39.0,False
-SYNTH_02,DONOR_0317,Current smoker,Not available|Roll-ups|Cigar,57.0,False
-SYNTH_02,DONOR_0318,Current reformed smoker for <= 15 years,Waterpipe|Cigarettes,,True
-SYNTH_02,DONOR_0319,"Current reformed smoker, duration not specified",Pipe,,False
-SYNTH_02,DONOR_0320,Current smoker,Cigar|Not available|Roll-ups,63.0,False
-SYNTH_02,DONOR_0321,,,,False
-SYNTH_02,DONOR_0322,"Current reformed smoker, duration not specified",Cigarettes|Waterpipe,,False
-SYNTH_02,DONOR_0323,"Current reformed smoker, duration not specified",Electronic cigarettes|Cigar,,False
-SYNTH_02,DONOR_0324,Current smoker,Electronic cigarettes|Cigar,63.0,False
-SYNTH_02,DONOR_0325,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0326,Not applicable,,,False
-SYNTH_02,DONOR_0327,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0328,Current smoker,Electronic cigarettes|Pipe|Not available,,True
-SYNTH_02,DONOR_0329,Current reformed smoker for > 15 years,Not available,54.0,False
-SYNTH_02,DONOR_0330,Current reformed smoker for <= 15 years,Pipe|Chewing Tobacco|Roll-ups,,True
-SYNTH_02,DONOR_0331,Not available,,,False
-SYNTH_02,DONOR_0332,"Current reformed smoker, duration not specified",Cigarettes|Cigar|Chewing Tobacco,,False
-SYNTH_02,DONOR_0333,Current smoker,Electronic cigarettes,,True
-SYNTH_02,DONOR_0334,,,,False
-SYNTH_02,DONOR_0335,Current reformed smoker for <= 15 years,Pipe|Chewing Tobacco|Roll-ups,,True
-SYNTH_02,DONOR_0336,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0337,"Current reformed smoker, duration not specified",Waterpipe|Roll-ups|Pipe,,False
-SYNTH_02,DONOR_0338,,,,False
-SYNTH_02,DONOR_0339,"Current reformed smoker, duration not specified",Cigar,,False
-SYNTH_02,DONOR_0340,Current reformed smoker for <= 15 years,Pipe|Snuff,10.0,False
-SYNTH_02,DONOR_0341,Not applicable,,,False
-SYNTH_02,DONOR_0342,Not applicable,,,False
-SYNTH_02,DONOR_0343,,,,False
-SYNTH_02,DONOR_0344,,,,False
-SYNTH_02,DONOR_0345,,,,False
-SYNTH_02,DONOR_0346,Not available,,,False
-SYNTH_02,DONOR_0347,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_02,DONOR_0348,,,,False
-SYNTH_02,DONOR_0349,Current reformed smoker for <= 15 years,Cigarettes,46.0,False
-SYNTH_02,DONOR_0350,Current reformed smoker for <= 15 years,Cigar|Snuff|Not available,,True
-SYNTH_02,DONOR_0351,,,,False
-SYNTH_03,DONOR_0452,,,,False
-SYNTH_03,DONOR_0453,Current smoker,Roll-ups|Not available|Snuff,15.0,False
-SYNTH_03,DONOR_0454,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0455,Current reformed smoker for > 15 years,Snuff,6.0,False
-SYNTH_03,DONOR_0456,"Current reformed smoker, duration not specified",Roll-ups|Snuff,,False
-SYNTH_03,DONOR_0457,Current smoker,Pipe|Cigarettes|Cigar,11.0,False
-SYNTH_03,DONOR_0458,Current reformed smoker for <= 15 years,Cigar|Not available,31.0,False
-SYNTH_03,DONOR_0459,"Current reformed smoker, duration not specified",Not available,,False
-SYNTH_03,DONOR_0460,Current smoker,Chewing Tobacco|Cigar|Cigarettes,,True
-SYNTH_03,DONOR_0461,Current reformed smoker for <= 15 years,Not available,53.0,False
-SYNTH_03,DONOR_0462,Current reformed smoker for <= 15 years,Roll-ups,63.0,False
-SYNTH_03,DONOR_0463,Current reformed smoker for > 15 years,Electronic cigarettes,43.0,False
-SYNTH_03,DONOR_0464,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0465,"Current reformed smoker, duration not specified",Not available|Waterpipe|Snuff,,False
-SYNTH_03,DONOR_0466,Current smoker,Chewing Tobacco|Electronic cigarettes|Waterpipe,,True
-SYNTH_03,DONOR_0467,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0468,Current smoker,Waterpipe,62.0,False
-SYNTH_03,DONOR_0469,"Current reformed smoker, duration not specified",Snuff,,False
-SYNTH_03,DONOR_0470,Current smoker,Pipe|Roll-ups|Chewing Tobacco,51.0,False
-SYNTH_03,DONOR_0471,"Current reformed smoker, duration not specified",Roll-ups,,False
-SYNTH_03,DONOR_0472,Not applicable,,,False
-SYNTH_03,DONOR_0473,Not applicable,,,False
-SYNTH_03,DONOR_0474,Current reformed smoker for <= 15 years,Cigarettes|Not available|Cigar,,True
-SYNTH_03,DONOR_0475,Not available,,,False
-SYNTH_03,DONOR_0476,,,,False
-SYNTH_03,DONOR_0477,,,,False
-SYNTH_03,DONOR_0478,,,,False
-SYNTH_03,DONOR_0479,,,,False
-SYNTH_03,DONOR_0480,Current reformed smoker for <= 15 years,Pipe|Chewing Tobacco,,True
-SYNTH_03,DONOR_0481,Current reformed smoker for <= 15 years,Not available,11.0,False
-SYNTH_03,DONOR_0482,Current reformed smoker for > 15 years,Snuff|Electronic cigarettes,70.0,False
-SYNTH_03,DONOR_0483,Not applicable,,,False
-SYNTH_03,DONOR_0484,,,,False
-SYNTH_03,DONOR_0485,Not available,,,False
-SYNTH_03,DONOR_0486,Current reformed smoker for > 15 years,Waterpipe|Chewing Tobacco,,True
-SYNTH_03,DONOR_0487,"Current reformed smoker, duration not specified",Waterpipe|Electronic cigarettes|Roll-ups,,False
-SYNTH_03,DONOR_0488,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0489,Current smoker,Snuff|Pipe|Waterpipe,60.0,False
-SYNTH_03,DONOR_0490,"Current reformed smoker, duration not specified",Cigar,,False
-SYNTH_03,DONOR_0491,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0492,Not available,,,False
-SYNTH_03,DONOR_0493,Current smoker,Snuff|Not available,,True
-SYNTH_03,DONOR_0494,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0495,,,,False
-SYNTH_03,DONOR_0496,,,,False
-SYNTH_03,DONOR_0497,"Current reformed smoker, duration not specified",Electronic cigarettes|Snuff|Waterpipe,,False
-SYNTH_03,DONOR_0498,Not applicable,,,False
-SYNTH_03,DONOR_0499,,,,False
-SYNTH_03,DONOR_0500,Current reformed smoker for <= 15 years,Not available|Chewing Tobacco|Waterpipe,,True
-SYNTH_03,DONOR_0501,Current smoker,Pipe,,True
-SYNTH_03,DONOR_0502,,,,False
-SYNTH_03,DONOR_0503,Not applicable,,,False
-SYNTH_03,DONOR_0504,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0505,Current smoker,Chewing Tobacco|Snuff|Cigar,18.0,False
-SYNTH_03,DONOR_0506,"Current reformed smoker, duration not specified",Waterpipe|Not available,,False
-SYNTH_03,DONOR_0507,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0508,Current reformed smoker for > 15 years,Cigar|Waterpipe,25.0,False
-SYNTH_03,DONOR_0509,Not applicable,,,False
-SYNTH_03,DONOR_0510,Current reformed smoker for <= 15 years,Roll-ups|Not available,31.0,False
-SYNTH_03,DONOR_0511,Not applicable,,,False
-SYNTH_03,DONOR_0512,Current reformed smoker for <= 15 years,Cigarettes|Electronic cigarettes|Roll-ups,25.0,False
-SYNTH_03,DONOR_0513,,,,False
-SYNTH_03,DONOR_0514,Not applicable,,,False
-SYNTH_03,DONOR_0515,"Current reformed smoker, duration not specified",Not available|Cigar,,False
-SYNTH_03,DONOR_0516,Current reformed smoker for > 15 years,Roll-ups|Cigar,32.0,False
-SYNTH_03,DONOR_0517,Current reformed smoker for <= 15 years,Snuff|Not available,62.0,False
-SYNTH_03,DONOR_0518,Not available,,,False
-SYNTH_03,DONOR_0519,,,,False
-SYNTH_03,DONOR_0520,Current reformed smoker for > 15 years,Cigarettes,,True
-SYNTH_03,DONOR_0521,Current reformed smoker for <= 15 years,Cigarettes|Chewing Tobacco,,True
-SYNTH_03,DONOR_0522,"Current reformed smoker, duration not specified",Not available,,False
-SYNTH_03,DONOR_0523,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0524,,,,False
-SYNTH_03,DONOR_0525,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0526,,,,False
-SYNTH_03,DONOR_0527,Not applicable,,,False
-SYNTH_03,DONOR_0528,,,,False
-SYNTH_03,DONOR_0529,"Current reformed smoker, duration not specified",Waterpipe,,False
-SYNTH_03,DONOR_0530,Current smoker,Waterpipe|Snuff|Roll-ups,50.0,False
-SYNTH_03,DONOR_0531,Current smoker,Chewing Tobacco|Not available,36.0,False
-SYNTH_03,DONOR_0532,,,,False
-SYNTH_03,DONOR_0533,Current smoker,Electronic cigarettes,9.0,False
-SYNTH_03,DONOR_0534,"Current reformed smoker, duration not specified",Cigarettes|Snuff,,False
-SYNTH_03,DONOR_0535,,,,False
-SYNTH_03,DONOR_0536,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0537,"Current reformed smoker, duration not specified",Chewing Tobacco|Waterpipe|Cigar,,False
-SYNTH_03,DONOR_0538,Current reformed smoker for > 15 years,Not available,36.0,False
-SYNTH_03,DONOR_0539,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0540,"Current reformed smoker, duration not specified",Chewing Tobacco|Cigarettes|Roll-ups,,False
-SYNTH_03,DONOR_0541,Current reformed smoker for > 15 years,Chewing Tobacco|Electronic cigarettes,58.0,False
-SYNTH_03,DONOR_0542,,,,False
-SYNTH_03,DONOR_0543,Current smoker,Not available|Snuff|Waterpipe,8.0,False
-SYNTH_03,DONOR_0544,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_03,DONOR_0545,Not available,,,False
-SYNTH_03,DONOR_0546,,,,False
-SYNTH_03,DONOR_0547,"Current reformed smoker, duration not specified",Pipe|Chewing Tobacco|Waterpipe,,False
-SYNTH_03,DONOR_0548,Not applicable,,,False
-SYNTH_03,DONOR_0549,Current reformed smoker for <= 15 years,Roll-ups|Pipe|Snuff,,True
-SYNTH_03,DONOR_0550,Current smoker,Cigar|Chewing Tobacco|Roll-ups,,True
-SYNTH_03,DONOR_0551,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0652,,,,False
-SYNTH_04,DONOR_0653,"Current reformed smoker, duration not specified",Waterpipe|Roll-ups,,False
-SYNTH_04,DONOR_0654,Not applicable,,,False
-SYNTH_04,DONOR_0655,Current reformed smoker for > 15 years,Waterpipe|Pipe|Chewing Tobacco,,True
-SYNTH_04,DONOR_0656,"Current reformed smoker, duration not specified",Cigar|Waterpipe|Not available,,False
-SYNTH_04,DONOR_0657,Current smoker,Chewing Tobacco,,True
-SYNTH_04,DONOR_0658,Current reformed smoker for > 15 years,Cigar,60.0,False
-SYNTH_04,DONOR_0659,Not available,,,False
-SYNTH_04,DONOR_0660,Current reformed smoker for > 15 years,Snuff|Cigar|Pipe,9.0,False
-SYNTH_04,DONOR_0661,,,,False
-SYNTH_04,DONOR_0662,Not applicable,,,False
-SYNTH_04,DONOR_0663,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0664,Current reformed smoker for <= 15 years,Snuff|Waterpipe,,True
-SYNTH_04,DONOR_0665,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0666,Current reformed smoker for > 15 years,Cigarettes|Pipe,24.0,False
-SYNTH_04,DONOR_0667,Current smoker,Pipe|Waterpipe,55.0,False
-SYNTH_04,DONOR_0668,Current reformed smoker for <= 15 years,Waterpipe,,True
-SYNTH_04,DONOR_0669,,,,False
-SYNTH_04,DONOR_0670,Current reformed smoker for <= 15 years,Cigarettes|Chewing Tobacco|Pipe,,True
-SYNTH_04,DONOR_0671,"Current reformed smoker, duration not specified",Electronic cigarettes,,False
-SYNTH_04,DONOR_0672,Current smoker,Roll-ups|Cigar|Waterpipe,,True
-SYNTH_04,DONOR_0673,,,,False
-SYNTH_04,DONOR_0674,,,,False
-SYNTH_04,DONOR_0675,Current reformed smoker for > 15 years,Roll-ups|Cigarettes|Chewing Tobacco,16.0,False
-SYNTH_04,DONOR_0676,Current reformed smoker for <= 15 years,Pipe|Cigar,,True
-SYNTH_04,DONOR_0677,"Current reformed smoker, duration not specified",Waterpipe,,False
-SYNTH_04,DONOR_0678,Not applicable,,,False
-SYNTH_04,DONOR_0679,"Current reformed smoker, duration not specified",Not available,,False
-SYNTH_04,DONOR_0680,Not applicable,,,False
-SYNTH_04,DONOR_0681,Not applicable,,,False
-SYNTH_04,DONOR_0682,,,,False
-SYNTH_04,DONOR_0683,"Current reformed smoker, duration not specified",Waterpipe|Pipe|Cigarettes,,False
-SYNTH_04,DONOR_0684,Not available,,,False
-SYNTH_04,DONOR_0685,Not available,,,False
-SYNTH_04,DONOR_0686,Current reformed smoker for > 15 years,Chewing Tobacco|Waterpipe,65.0,False
-SYNTH_04,DONOR_0687,Not applicable,,,False
-SYNTH_04,DONOR_0688,Not available,,,False
-SYNTH_04,DONOR_0689,Current reformed smoker for > 15 years,Cigarettes,12.0,False
-SYNTH_04,DONOR_0690,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0691,Not available,,,False
-SYNTH_04,DONOR_0692,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0693,Current reformed smoker for <= 15 years,Snuff|Electronic cigarettes,,True
-SYNTH_04,DONOR_0694,Current reformed smoker for <= 15 years,Cigar|Electronic cigarettes|Cigarettes,40.0,False
-SYNTH_04,DONOR_0695,Not applicable,,,False
-SYNTH_04,DONOR_0696,Current reformed smoker for <= 15 years,Roll-ups|Not available,,True
-SYNTH_04,DONOR_0697,Current reformed smoker for > 15 years,Pipe,,True
-SYNTH_04,DONOR_0698,Not applicable,,,False
-SYNTH_04,DONOR_0699,Not applicable,,,False
-SYNTH_04,DONOR_0700,,,,False
-SYNTH_04,DONOR_0701,Current reformed smoker for > 15 years,Snuff|Roll-ups,,True
-SYNTH_04,DONOR_0702,"Current reformed smoker, duration not specified",Not available,,False
-SYNTH_04,DONOR_0703,Current reformed smoker for <= 15 years,Not available|Snuff|Cigarettes,9.0,False
-SYNTH_04,DONOR_0704,Current reformed smoker for > 15 years,Waterpipe,,True
-SYNTH_04,DONOR_0705,Current reformed smoker for > 15 years,Pipe,24.0,False
-SYNTH_04,DONOR_0706,"Current reformed smoker, duration not specified",Cigarettes|Cigar|Roll-ups,,False
-SYNTH_04,DONOR_0707,Current reformed smoker for > 15 years,Cigarettes|Snuff|Electronic cigarettes,,True
-SYNTH_04,DONOR_0708,Current reformed smoker for > 15 years,Cigar,65.0,False
-SYNTH_04,DONOR_0709,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0710,Current reformed smoker for <= 15 years,Snuff|Waterpipe|Cigar,,True
-SYNTH_04,DONOR_0711,Current reformed smoker for > 15 years,Cigarettes|Pipe,54.0,False
-SYNTH_04,DONOR_0712,Current smoker,Snuff,,True
-SYNTH_04,DONOR_0713,Current reformed smoker for <= 15 years,Cigarettes|Electronic cigarettes|Chewing Tobacco,,True
-SYNTH_04,DONOR_0714,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0715,Not applicable,,,False
-SYNTH_04,DONOR_0716,,,,False
-SYNTH_04,DONOR_0717,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0718,"Current reformed smoker, duration not specified",Electronic cigarettes|Pipe,,False
-SYNTH_04,DONOR_0719,"Current reformed smoker, duration not specified",Cigarettes|Electronic cigarettes,,False
-SYNTH_04,DONOR_0720,Current smoker,Roll-ups|Cigar|Snuff,23.0,False
-SYNTH_04,DONOR_0721,Not available,,,False
-SYNTH_04,DONOR_0722,Current reformed smoker for <= 15 years,Not available|Roll-ups|Waterpipe,,True
-SYNTH_04,DONOR_0723,Current reformed smoker for <= 15 years,Snuff|Chewing Tobacco|Pipe,,True
-SYNTH_04,DONOR_0724,Current reformed smoker for > 15 years,Not available|Cigarettes,31.0,False
-SYNTH_04,DONOR_0725,,,,False
-SYNTH_04,DONOR_0726,Current reformed smoker for > 15 years,Cigarettes|Pipe,62.0,False
-SYNTH_04,DONOR_0727,Current smoker,Cigar,,True
-SYNTH_04,DONOR_0728,,,,False
-SYNTH_04,DONOR_0729,Not available,,,False
-SYNTH_04,DONOR_0730,Current reformed smoker for > 15 years,Chewing Tobacco,,True
-SYNTH_04,DONOR_0731,"Current reformed smoker, duration not specified",Electronic cigarettes|Cigar,,False
-SYNTH_04,DONOR_0732,Current reformed smoker for > 15 years,Snuff|Cigar,,True
-SYNTH_04,DONOR_0733,Not available,,,False
-SYNTH_04,DONOR_0734,,,,False
-SYNTH_04,DONOR_0735,,,,False
-SYNTH_04,DONOR_0736,Current smoker,Snuff,,True
-SYNTH_04,DONOR_0737,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0738,Not available,,,False
-SYNTH_04,DONOR_0739,Not applicable,,,False
-SYNTH_04,DONOR_0740,Current reformed smoker for > 15 years,Snuff|Cigarettes|Waterpipe,38.0,False
-SYNTH_04,DONOR_0741,,,,False
-SYNTH_04,DONOR_0742,Current smoker,Not available|Cigar|Cigarettes,23.0,False
-SYNTH_04,DONOR_0743,Not available,,,False
-SYNTH_04,DONOR_0744,,,,False
-SYNTH_04,DONOR_0745,,,,False
-SYNTH_04,DONOR_0746,Current reformed smoker for > 15 years,Electronic cigarettes|Waterpipe|Snuff,,True
-SYNTH_04,DONOR_0747,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
-SYNTH_04,DONOR_0748,Current reformed smoker for <= 15 years,Waterpipe|Not available,65.0,False
-SYNTH_04,DONOR_0749,"Current reformed smoker, duration not specified",Pipe|Chewing Tobacco,,False
-SYNTH_04,DONOR_0750,Current reformed smoker for > 15 years,Cigar|Chewing Tobacco,,True
-SYNTH_04,DONOR_0751,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,False
+program_id,submitter_donor_id,tobacco_smoking_status,tobacco_type,pack_years_smoked,pack_years_smoked_missing_reason
+SYNTH_01,DONOR_0052,Not applicable,,,
+SYNTH_01,DONOR_0053,Current reformed smoker for > 15 years,Cigar|Roll-ups,21.18566506983889,
+SYNTH_01,DONOR_0054,Current smoker,Snuff,40.2422223905087,
+SYNTH_01,DONOR_0055,Not applicable,,,
+SYNTH_01,DONOR_0056,Current smoker,Not available|Electronic cigarettes|Pipe,57.2739031622017,
+SYNTH_01,DONOR_0057,,,,
+SYNTH_01,DONOR_0058,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0059,Current smoker,Chewing Tobacco|Pipe,28.12241051906686,
+SYNTH_01,DONOR_0060,"Current reformed smoker, duration not specified",Pipe|Roll-ups,,Currently incomplete
+SYNTH_01,DONOR_0061,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0062,"Current reformed smoker, duration not specified",Pipe|Cigar|Cigarettes,,Not available
+SYNTH_01,DONOR_0063,Current reformed smoker for <= 15 years,Cigar,54.23959340450991,
+SYNTH_01,DONOR_0064,Not available,,,
+SYNTH_01,DONOR_0065,Current smoker,Snuff|Roll-ups,7.936864971752987,
+SYNTH_01,DONOR_0066,Current reformed smoker for <= 15 years,Waterpipe|Not available|Roll-ups,15.362749518252473,
+SYNTH_01,DONOR_0067,Current smoker,Cigarettes|Pipe,60.78373943480728,
+SYNTH_01,DONOR_0068,Current reformed smoker for <= 15 years,Snuff|Waterpipe|Cigarettes,65.98347658235357,
+SYNTH_01,DONOR_0069,Current smoker,Cigar|Chewing Tobacco,39.631861126533074,
+SYNTH_01,DONOR_0070,Not available,,,
+SYNTH_01,DONOR_0071,Current reformed smoker for > 15 years,Cigar|Snuff|Chewing Tobacco,20.611256316933584,
+SYNTH_01,DONOR_0072,,,,
+SYNTH_01,DONOR_0073,,,,
+SYNTH_01,DONOR_0074,"Current reformed smoker, duration not specified",Roll-ups|Electronic cigarettes,,Currently incomplete
+SYNTH_01,DONOR_0075,Not available,,,
+SYNTH_01,DONOR_0076,Current smoker,Roll-ups|Not available|Cigar,35.42301002049574,
+SYNTH_01,DONOR_0077,Not applicable,,,
+SYNTH_01,DONOR_0078,Not applicable,,,
+SYNTH_01,DONOR_0079,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0080,Current reformed smoker for <= 15 years,Cigar|Cigarettes|Waterpipe,58.99884337772419,
+SYNTH_01,DONOR_0081,,,,
+SYNTH_01,DONOR_0082,Current reformed smoker for <= 15 years,Electronic cigarettes|Not available|Chewing Tobacco,27.111353369525094,
+SYNTH_01,DONOR_0083,,,,
+SYNTH_01,DONOR_0084,Not available,,,
+SYNTH_01,DONOR_0085,Current reformed smoker for <= 15 years,Cigarettes|Electronic cigarettes,56.50886916644557,
+SYNTH_01,DONOR_0086,,,,
+SYNTH_01,DONOR_0087,"Current reformed smoker, duration not specified",Chewing Tobacco|Not available,,Not available
+SYNTH_01,DONOR_0088,Current reformed smoker for <= 15 years,Not available|Cigarettes|Waterpipe,,Not available
+SYNTH_01,DONOR_0089,,,,
+SYNTH_01,DONOR_0090,Not available,,,
+SYNTH_01,DONOR_0091,Not applicable,,,
+SYNTH_01,DONOR_0092,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0093,,,,
+SYNTH_01,DONOR_0094,,,,
+SYNTH_01,DONOR_0095,Current reformed smoker for <= 15 years,Electronic cigarettes|Not available,38.51011568763171,
+SYNTH_01,DONOR_0096,,,,
+SYNTH_01,DONOR_0097,Current smoker,Snuff|Cigar|Roll-ups,25.475915541700793,
+SYNTH_01,DONOR_0098,Current reformed smoker for <= 15 years,Cigarettes|Chewing Tobacco|Snuff,11.865812399980046,
+SYNTH_01,DONOR_0099,Not applicable,,,
+SYNTH_01,DONOR_0100,Not applicable,,,
+SYNTH_01,DONOR_0101,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0102,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0103,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0104,Not applicable,,,
+SYNTH_01,DONOR_0105,,,,
+SYNTH_01,DONOR_0106,Current reformed smoker for > 15 years,Electronic cigarettes,33.13795925462693,
+SYNTH_01,DONOR_0107,Not available,,,
+SYNTH_01,DONOR_0108,Not applicable,,,
+SYNTH_01,DONOR_0109,"Current reformed smoker, duration not specified",Roll-ups,,Currently incomplete
+SYNTH_01,DONOR_0110,Not available,,,
+SYNTH_01,DONOR_0111,Current reformed smoker for <= 15 years,Pipe|Cigar|Not available,66.83231608957631,
+SYNTH_01,DONOR_0112,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0113,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0114,"Current reformed smoker, duration not specified",Electronic cigarettes|Pipe,,Currently incomplete
+SYNTH_01,DONOR_0115,Not available,,,
+SYNTH_01,DONOR_0116,"Current reformed smoker, duration not specified",Chewing Tobacco|Pipe,,Not available
+SYNTH_01,DONOR_0117,Current reformed smoker for > 15 years,Not available|Chewing Tobacco|Cigarettes,41.19980122984736,
+SYNTH_01,DONOR_0118,Current smoker,Chewing Tobacco,,Currently incomplete
+SYNTH_01,DONOR_0119,Current reformed smoker for <= 15 years,Roll-ups|Not available,10.106758525362894,
+SYNTH_01,DONOR_0120,Not available,,,
+SYNTH_01,DONOR_0121,Current reformed smoker for <= 15 years,Cigarettes|Snuff,35.773693437869184,
+SYNTH_01,DONOR_0122,Current reformed smoker for <= 15 years,Cigar,23.94092454168248,
+SYNTH_01,DONOR_0123,Not applicable,,,
+SYNTH_01,DONOR_0124,Current reformed smoker for > 15 years,Not available|Waterpipe|Pipe,7.0855826173770495,
+SYNTH_01,DONOR_0125,Current reformed smoker for <= 15 years,Cigar|Chewing Tobacco,,Currently incomplete
+SYNTH_01,DONOR_0126,,,,
+SYNTH_01,DONOR_0127,Current smoker,Not available|Waterpipe|Snuff,49.22684968927139,
+SYNTH_01,DONOR_0128,Current reformed smoker for <= 15 years,Not available|Snuff|Pipe,6.094779477781129,
+SYNTH_01,DONOR_0129,Current reformed smoker for > 15 years,Cigar,,Currently incomplete
+SYNTH_01,DONOR_0130,,,,
+SYNTH_01,DONOR_0131,Current smoker,Snuff|Electronic cigarettes,66.41523448726863,
+SYNTH_01,DONOR_0132,Not applicable,,,
+SYNTH_01,DONOR_0133,Current reformed smoker for <= 15 years,Chewing Tobacco|Snuff,27.2307462839966,
+SYNTH_01,DONOR_0134,Current reformed smoker for <= 15 years,Electronic cigarettes,30.049350093711546,
+SYNTH_01,DONOR_0135,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0136,Current reformed smoker for <= 15 years,Pipe,30.124551633944964,
+SYNTH_01,DONOR_0137,Not applicable,,,
+SYNTH_01,DONOR_0138,"Current reformed smoker, duration not specified",Chewing Tobacco|Not available,,Not available
+SYNTH_01,DONOR_0139,,,,
+SYNTH_01,DONOR_0140,"Current reformed smoker, duration not specified",Snuff,,Currently incomplete
+SYNTH_01,DONOR_0141,"Current reformed smoker, duration not specified",Cigarettes,,Not available
+SYNTH_01,DONOR_0142,"Current reformed smoker, duration not specified",Waterpipe|Snuff,,Currently incomplete
+SYNTH_01,DONOR_0143,Current reformed smoker for <= 15 years,Waterpipe,62.91886700559576,
+SYNTH_01,DONOR_0144,Current reformed smoker for <= 15 years,Not available|Chewing Tobacco|Electronic cigarettes,28.96231026690162,
+SYNTH_01,DONOR_0145,Current reformed smoker for <= 15 years,Cigar|Pipe|Electronic cigarettes,13.38653592323355,
+SYNTH_01,DONOR_0146,Not applicable,,,
+SYNTH_01,DONOR_0147,Not applicable,,,
+SYNTH_01,DONOR_0148,Not available,,,
+SYNTH_01,DONOR_0149,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_01,DONOR_0150,Not applicable,,,
+SYNTH_01,DONOR_0151,,,,
+SYNTH_02,DONOR_0252,Current reformed smoker for <= 15 years,Roll-ups|Cigarettes,40.56140348465337,
+SYNTH_02,DONOR_0253,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0254,"Current reformed smoker, duration not specified",Roll-ups|Snuff|Not available,,Currently incomplete
+SYNTH_02,DONOR_0255,Current reformed smoker for <= 15 years,Snuff,34.89209135587262,
+SYNTH_02,DONOR_0256,Not applicable,,,
+SYNTH_02,DONOR_0257,"Current reformed smoker, duration not specified",Electronic cigarettes|Cigarettes|Not available,,Currently incomplete
+SYNTH_02,DONOR_0258,Not applicable,,,
+SYNTH_02,DONOR_0259,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0260,Not applicable,,,
+SYNTH_02,DONOR_0261,Current reformed smoker for <= 15 years,Cigar,67.12395535153874,
+SYNTH_02,DONOR_0262,Current smoker,Chewing Tobacco|Cigarettes,65.86469162499748,
+SYNTH_02,DONOR_0263,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0264,Not applicable,,,
+SYNTH_02,DONOR_0265,,,,
+SYNTH_02,DONOR_0266,Not applicable,,,
+SYNTH_02,DONOR_0267,Current smoker,Roll-ups|Cigarettes,39.0369489885595,
+SYNTH_02,DONOR_0268,Not applicable,,,
+SYNTH_02,DONOR_0269,Current smoker,Chewing Tobacco|Cigarettes,7.839478679880987,
+SYNTH_02,DONOR_0270,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0271,Current reformed smoker for <= 15 years,Chewing Tobacco|Roll-ups|Cigarettes,53.93252956802541,
+SYNTH_02,DONOR_0272,Not applicable,,,
+SYNTH_02,DONOR_0273,"Current reformed smoker, duration not specified",Chewing Tobacco|Not available|Cigarettes,,Not available
+SYNTH_02,DONOR_0274,,,,
+SYNTH_02,DONOR_0275,Current reformed smoker for <= 15 years,Roll-ups|Waterpipe,11.967068077253703,
+SYNTH_02,DONOR_0276,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0277,Current reformed smoker for > 15 years,Roll-ups|Electronic cigarettes|Pipe,60.98781035235384,
+SYNTH_02,DONOR_0278,Current smoker,Snuff|Electronic cigarettes|Chewing Tobacco,56.60193519300165,
+SYNTH_02,DONOR_0279,Not applicable,,,
+SYNTH_02,DONOR_0280,Current reformed smoker for > 15 years,Electronic cigarettes|Cigar|Roll-ups,17.164250686515388,
+SYNTH_02,DONOR_0281,,,,
+SYNTH_02,DONOR_0282,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0283,Not applicable,,,
+SYNTH_02,DONOR_0284,"Current reformed smoker, duration not specified",Electronic cigarettes|Snuff,,Currently incomplete
+SYNTH_02,DONOR_0285,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0286,"Current reformed smoker, duration not specified",Not available,,Not available
+SYNTH_02,DONOR_0287,"Current reformed smoker, duration not specified",Pipe|Roll-ups|Cigar,,Not available
+SYNTH_02,DONOR_0288,Current smoker,Pipe|Chewing Tobacco,19.06371343804883,
+SYNTH_02,DONOR_0289,Current reformed smoker for > 15 years,Roll-ups,61.10546091753231,
+SYNTH_02,DONOR_0290,Current smoker,Waterpipe|Cigarettes|Electronic cigarettes,32.82363021477049,
+SYNTH_02,DONOR_0291,Current reformed smoker for > 15 years,Roll-ups|Waterpipe|Snuff,40.95306976722851,
+SYNTH_02,DONOR_0292,Current smoker,Pipe,59.77815320194488,
+SYNTH_02,DONOR_0293,Current reformed smoker for > 15 years,Electronic cigarettes|Pipe,,Currently incomplete
+SYNTH_02,DONOR_0294,Current smoker,Electronic cigarettes,,Not available
+SYNTH_02,DONOR_0295,Not applicable,,,
+SYNTH_02,DONOR_0296,Current smoker,Pipe|Waterpipe,60.62513684750259,
+SYNTH_02,DONOR_0297,"Current reformed smoker, duration not specified",Cigar,,Currently incomplete
+SYNTH_02,DONOR_0298,"Current reformed smoker, duration not specified",Cigarettes|Electronic cigarettes|Not available,,Not available
+SYNTH_02,DONOR_0299,Not available,,,
+SYNTH_02,DONOR_0300,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0301,"Current reformed smoker, duration not specified",Roll-ups|Cigar,,Not available
+SYNTH_02,DONOR_0302,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0303,Current reformed smoker for > 15 years,Pipe|Waterpipe,45.93153976773833,
+SYNTH_02,DONOR_0304,Not applicable,,,
+SYNTH_02,DONOR_0305,Not available,,,
+SYNTH_02,DONOR_0306,,,,
+SYNTH_02,DONOR_0307,"Current reformed smoker, duration not specified",Cigarettes,,Currently incomplete
+SYNTH_02,DONOR_0308,Current smoker,Pipe|Cigarettes,19.813764789925493,
+SYNTH_02,DONOR_0309,Current smoker,Pipe|Cigarettes,67.10679323491014,
+SYNTH_02,DONOR_0310,Current reformed smoker for <= 15 years,Chewing Tobacco|Electronic cigarettes,68.64000627027707,
+SYNTH_02,DONOR_0311,Current reformed smoker for > 15 years,Waterpipe,12.000693614977997,
+SYNTH_02,DONOR_0312,Not applicable,,,
+SYNTH_02,DONOR_0313,Current reformed smoker for > 15 years,Chewing Tobacco,,Currently incomplete
+SYNTH_02,DONOR_0314,Current smoker,Chewing Tobacco|Waterpipe,54.29620506398168,
+SYNTH_02,DONOR_0315,Not applicable,,,
+SYNTH_02,DONOR_0316,Current smoker,Cigar|Roll-ups|Cigarettes,25.26577377626727,
+SYNTH_02,DONOR_0317,Current reformed smoker for > 15 years,Electronic cigarettes,21.905422279764775,
+SYNTH_02,DONOR_0318,"Current reformed smoker, duration not specified",Waterpipe,,Currently incomplete
+SYNTH_02,DONOR_0319,Current smoker,Roll-ups|Snuff,54.428726118760814,
+SYNTH_02,DONOR_0320,,,,
+SYNTH_02,DONOR_0321,Not available,,,
+SYNTH_02,DONOR_0322,,,,
+SYNTH_02,DONOR_0323,Current smoker,Roll-ups|Chewing Tobacco,29.374905910239328,
+SYNTH_02,DONOR_0324,Not available,,,
+SYNTH_02,DONOR_0325,,,,
+SYNTH_02,DONOR_0326,Not applicable,,,
+SYNTH_02,DONOR_0327,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0328,Current reformed smoker for > 15 years,Chewing Tobacco|Cigar,26.45012623355583,
+SYNTH_02,DONOR_0329,"Current reformed smoker, duration not specified",Cigarettes|Electronic cigarettes|Waterpipe,,Currently incomplete
+SYNTH_02,DONOR_0330,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0331,Current reformed smoker for <= 15 years,Snuff|Waterpipe,8.816495256038422,
+SYNTH_02,DONOR_0332,Not applicable,,,
+SYNTH_02,DONOR_0333,Current smoker,Not available|Snuff|Cigarettes,42.26067004456066,
+SYNTH_02,DONOR_0334,"Current reformed smoker, duration not specified",Waterpipe|Roll-ups,,Not available
+SYNTH_02,DONOR_0335,Current reformed smoker for > 15 years,Pipe|Electronic cigarettes|Cigarettes,15.313729374863156,
+SYNTH_02,DONOR_0336,Current reformed smoker for <= 15 years,Electronic cigarettes,,Not available
+SYNTH_02,DONOR_0337,Current reformed smoker for > 15 years,Snuff,66.76469384151144,
+SYNTH_02,DONOR_0338,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0339,Current smoker,Pipe|Roll-ups|Cigarettes,65.7443685161951,
+SYNTH_02,DONOR_0340,Not available,,,
+SYNTH_02,DONOR_0341,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0342,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0343,Current reformed smoker for > 15 years,Chewing Tobacco|Snuff,22.373839407261258,
+SYNTH_02,DONOR_0344,Current smoker,Cigarettes|Pipe,19.034564196563238,
+SYNTH_02,DONOR_0345,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_02,DONOR_0346,,,,
+SYNTH_02,DONOR_0347,Current reformed smoker for <= 15 years,Chewing Tobacco,23.57949702712224,
+SYNTH_02,DONOR_0348,"Current reformed smoker, duration not specified",Cigar|Waterpipe,,Currently incomplete
+SYNTH_02,DONOR_0349,Not applicable,,,
+SYNTH_02,DONOR_0350,Not available,,,
+SYNTH_02,DONOR_0351,,,,
+SYNTH_03,DONOR_0452,Current smoker,Cigar|Pipe|Chewing Tobacco,10.306843710952405,
+SYNTH_03,DONOR_0453,Not available,,,
+SYNTH_03,DONOR_0454,Current smoker,Snuff|Waterpipe|Electronic cigarettes,38.89366852483404,
+SYNTH_03,DONOR_0455,Not available,,,
+SYNTH_03,DONOR_0456,Current smoker,Snuff,,Currently incomplete
+SYNTH_03,DONOR_0457,Current reformed smoker for > 15 years,Snuff|Chewing Tobacco,60.34136505437113,
+SYNTH_03,DONOR_0458,Current reformed smoker for > 15 years,Cigar,24.42821366449299,
+SYNTH_03,DONOR_0459,Current reformed smoker for <= 15 years,Pipe|Electronic cigarettes,40.580922375161116,
+SYNTH_03,DONOR_0460,"Current reformed smoker, duration not specified",Waterpipe|Cigarettes|Snuff,,Not available
+SYNTH_03,DONOR_0461,Not applicable,,,
+SYNTH_03,DONOR_0462,,,,
+SYNTH_03,DONOR_0463,Not applicable,,,
+SYNTH_03,DONOR_0464,,,,
+SYNTH_03,DONOR_0465,"Current reformed smoker, duration not specified",Snuff,,Not available
+SYNTH_03,DONOR_0466,Current reformed smoker for > 15 years,Cigarettes|Snuff,68.33355496744161,
+SYNTH_03,DONOR_0467,Current reformed smoker for <= 15 years,Chewing Tobacco,,Currently incomplete
+SYNTH_03,DONOR_0468,Not applicable,,,
+SYNTH_03,DONOR_0469,Current smoker,Chewing Tobacco|Snuff,64.13454334191167,
+SYNTH_03,DONOR_0470,Current reformed smoker for > 15 years,Chewing Tobacco|Not available|Waterpipe,67.45122850550239,
+SYNTH_03,DONOR_0471,Not applicable,,,
+SYNTH_03,DONOR_0472,Current reformed smoker for <= 15 years,Snuff,61.446820565406874,
+SYNTH_03,DONOR_0473,,,,
+SYNTH_03,DONOR_0474,Not available,,,
+SYNTH_03,DONOR_0475,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0476,"Current reformed smoker, duration not specified",Cigarettes|Waterpipe,,Not available
+SYNTH_03,DONOR_0477,Current reformed smoker for > 15 years,Pipe,42.83006727580576,
+SYNTH_03,DONOR_0478,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0479,"Current reformed smoker, duration not specified",Snuff,,Currently incomplete
+SYNTH_03,DONOR_0480,Current reformed smoker for <= 15 years,Not available,19.361781316832122,
+SYNTH_03,DONOR_0481,"Current reformed smoker, duration not specified",Not available|Electronic cigarettes|Chewing Tobacco,,Currently incomplete
+SYNTH_03,DONOR_0482,Not applicable,,,
+SYNTH_03,DONOR_0483,"Current reformed smoker, duration not specified",Cigar|Cigarettes,,Not available
+SYNTH_03,DONOR_0484,Not applicable,,,
+SYNTH_03,DONOR_0485,"Current reformed smoker, duration not specified",Chewing Tobacco,,Not available
+SYNTH_03,DONOR_0486,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0487,,,,
+SYNTH_03,DONOR_0488,Current reformed smoker for <= 15 years,Snuff|Chewing Tobacco|Electronic cigarettes,29.33276735705784,
+SYNTH_03,DONOR_0489,"Current reformed smoker, duration not specified",Waterpipe|Snuff|Pipe,,Not available
+SYNTH_03,DONOR_0490,Not applicable,,,
+SYNTH_03,DONOR_0491,Current reformed smoker for > 15 years,Snuff|Cigarettes,42.782025152290196,
+SYNTH_03,DONOR_0492,Current reformed smoker for > 15 years,Cigar|Cigarettes,,Not available
+SYNTH_03,DONOR_0493,Not available,,,
+SYNTH_03,DONOR_0494,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0495,Current reformed smoker for > 15 years,Electronic cigarettes|Pipe,66.54958961523772,
+SYNTH_03,DONOR_0496,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0497,Not applicable,,,
+SYNTH_03,DONOR_0498,Current reformed smoker for > 15 years,Not available,,Not available
+SYNTH_03,DONOR_0499,Current reformed smoker for > 15 years,Cigarettes|Pipe,66.00853878955357,
+SYNTH_03,DONOR_0500,,,,
+SYNTH_03,DONOR_0501,Current reformed smoker for > 15 years,Snuff|Cigarettes|Electronic cigarettes,64.61542169398456,
+SYNTH_03,DONOR_0502,Current smoker,Roll-ups|Snuff,7.837270918156468,
+SYNTH_03,DONOR_0503,,,,
+SYNTH_03,DONOR_0504,Not applicable,,,
+SYNTH_03,DONOR_0505,,,,
+SYNTH_03,DONOR_0506,"Current reformed smoker, duration not specified",Cigarettes|Pipe,,Currently incomplete
+SYNTH_03,DONOR_0507,Not available,,,
+SYNTH_03,DONOR_0508,,,,
+SYNTH_03,DONOR_0509,Current reformed smoker for > 15 years,Electronic cigarettes|Cigarettes,44.09384294351989,
+SYNTH_03,DONOR_0510,"Current reformed smoker, duration not specified",Snuff,,Currently incomplete
+SYNTH_03,DONOR_0511,,,,
+SYNTH_03,DONOR_0512,Not applicable,,,
+SYNTH_03,DONOR_0513,Current smoker,Waterpipe|Chewing Tobacco,8.164921670144832,
+SYNTH_03,DONOR_0514,"Current reformed smoker, duration not specified",Waterpipe,,Not available
+SYNTH_03,DONOR_0515,Current smoker,Cigar|Electronic cigarettes|Chewing Tobacco,38.32358781098683,
+SYNTH_03,DONOR_0516,Current smoker,Pipe,11.879403119877223,
+SYNTH_03,DONOR_0517,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0518,,,,
+SYNTH_03,DONOR_0519,Not applicable,,,
+SYNTH_03,DONOR_0520,"Current reformed smoker, duration not specified",Snuff|Chewing Tobacco,,Currently incomplete
+SYNTH_03,DONOR_0521,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0522,,,,
+SYNTH_03,DONOR_0523,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0524,Not applicable,,,
+SYNTH_03,DONOR_0525,Current reformed smoker for <= 15 years,Roll-ups|Cigarettes,62.79247254161585,
+SYNTH_03,DONOR_0526,,,,
+SYNTH_03,DONOR_0527,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0528,Current reformed smoker for <= 15 years,Snuff|Waterpipe,48.046990157990244,
+SYNTH_03,DONOR_0529,,,,
+SYNTH_03,DONOR_0530,Current reformed smoker for <= 15 years,Not available|Chewing Tobacco,33.59710209292645,
+SYNTH_03,DONOR_0531,Not available,,,
+SYNTH_03,DONOR_0532,,,,
+SYNTH_03,DONOR_0533,"Current reformed smoker, duration not specified",Cigar,,Currently incomplete
+SYNTH_03,DONOR_0534,Not applicable,,,
+SYNTH_03,DONOR_0535,Current reformed smoker for > 15 years,Electronic cigarettes,57.98101431830137,
+SYNTH_03,DONOR_0536,Current smoker,Not available|Roll-ups,37.54324256418762,
+SYNTH_03,DONOR_0537,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_03,DONOR_0538,,,,
+SYNTH_03,DONOR_0539,,,,
+SYNTH_03,DONOR_0540,,,,
+SYNTH_03,DONOR_0541,Not available,,,
+SYNTH_03,DONOR_0542,"Current reformed smoker, duration not specified",Pipe|Chewing Tobacco|Roll-ups,,Not available
+SYNTH_03,DONOR_0543,,,,
+SYNTH_03,DONOR_0544,Current reformed smoker for > 15 years,Waterpipe|Pipe,48.220551814685145,
+SYNTH_03,DONOR_0545,Current smoker,Pipe,17.163104211691213,
+SYNTH_03,DONOR_0546,Current smoker,Chewing Tobacco|Roll-ups,27.710915239440123,
+SYNTH_03,DONOR_0547,Current smoker,Electronic cigarettes|Waterpipe|Chewing Tobacco,15.233479820412281,
+SYNTH_03,DONOR_0548,"Current reformed smoker, duration not specified",Roll-ups|Waterpipe|Snuff,,Currently incomplete
+SYNTH_03,DONOR_0549,Not available,,,
+SYNTH_03,DONOR_0550,Not applicable,,,
+SYNTH_03,DONOR_0551,Current smoker,Cigar|Electronic cigarettes|Cigarettes,28.246544447704462,
+SYNTH_04,DONOR_0652,"Current reformed smoker, duration not specified",Roll-ups|Snuff,,Not available
+SYNTH_04,DONOR_0653,Current smoker,Cigar|Not available|Waterpipe,7.281168312604219,
+SYNTH_04,DONOR_0654,Not applicable,,,
+SYNTH_04,DONOR_0655,Not applicable,,,
+SYNTH_04,DONOR_0656,"Current reformed smoker, duration not specified",Roll-ups|Cigar,,Currently incomplete
+SYNTH_04,DONOR_0657,Not applicable,,,
+SYNTH_04,DONOR_0658,Current reformed smoker for <= 15 years,Cigar,55.870136940170106,
+SYNTH_04,DONOR_0659,,,,
+SYNTH_04,DONOR_0660,Current smoker,Roll-ups|Electronic cigarettes,46.228543148640966,
+SYNTH_04,DONOR_0661,Not applicable,,,
+SYNTH_04,DONOR_0662,,,,
+SYNTH_04,DONOR_0663,Not applicable,,,
+SYNTH_04,DONOR_0664,"Current reformed smoker, duration not specified",Not available|Chewing Tobacco,,Currently incomplete
+SYNTH_04,DONOR_0665,Not available,,,
+SYNTH_04,DONOR_0666,Current reformed smoker for > 15 years,Cigarettes|Electronic cigarettes,54.071514839037874,
+SYNTH_04,DONOR_0667,,,,
+SYNTH_04,DONOR_0668,Current reformed smoker for <= 15 years,Pipe|Cigarettes|Roll-ups,29.087628729608337,
+SYNTH_04,DONOR_0669,Not applicable,,,
+SYNTH_04,DONOR_0670,Current reformed smoker for > 15 years,Electronic cigarettes,37.29893101186114,
+SYNTH_04,DONOR_0671,Current reformed smoker for <= 15 years,Cigar,69.22603229878398,
+SYNTH_04,DONOR_0672,Current smoker,Cigar|Pipe|Electronic cigarettes,14.771768382028291,
+SYNTH_04,DONOR_0673,Not applicable,,,
+SYNTH_04,DONOR_0674,Current reformed smoker for <= 15 years,Cigarettes,56.08079218402835,
+SYNTH_04,DONOR_0675,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0676,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0677,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0678,Current reformed smoker for <= 15 years,Electronic cigarettes|Cigar|Cigarettes,49.02551659134208,
+SYNTH_04,DONOR_0679,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0680,Current reformed smoker for <= 15 years,Chewing Tobacco|Roll-ups|Cigarettes,20.25329137644438,
+SYNTH_04,DONOR_0681,Not available,,,
+SYNTH_04,DONOR_0682,Current smoker,Pipe|Cigarettes|Roll-ups,19.436202121859473,
+SYNTH_04,DONOR_0683,Not available,,,
+SYNTH_04,DONOR_0684,Current smoker,Cigarettes|Snuff|Chewing Tobacco,34.28503071060972,
+SYNTH_04,DONOR_0685,Not available,,,
+SYNTH_04,DONOR_0686,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0687,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0688,Not applicable,,,
+SYNTH_04,DONOR_0689,Current smoker,Pipe,,Not available
+SYNTH_04,DONOR_0690,Not applicable,,,
+SYNTH_04,DONOR_0691,Current reformed smoker for <= 15 years,Snuff,29.947031998082142,
+SYNTH_04,DONOR_0692,Not available,,,
+SYNTH_04,DONOR_0693,Current reformed smoker for > 15 years,Not available|Waterpipe|Chewing Tobacco,12.059327887141258,
+SYNTH_04,DONOR_0694,Current reformed smoker for <= 15 years,Snuff,27.67013340634374,
+SYNTH_04,DONOR_0695,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0696,Not available,,,
+SYNTH_04,DONOR_0697,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0698,Current reformed smoker for > 15 years,Cigarettes,14.03550623285856,
+SYNTH_04,DONOR_0699,"Current reformed smoker, duration not specified",Not available,,Currently incomplete
+SYNTH_04,DONOR_0700,Not available,,,
+SYNTH_04,DONOR_0701,Current reformed smoker for > 15 years,Cigarettes,47.85520808351814,
+SYNTH_04,DONOR_0702,,,,
+SYNTH_04,DONOR_0703,Not applicable,,,
+SYNTH_04,DONOR_0704,"Current reformed smoker, duration not specified",Snuff|Electronic cigarettes|Waterpipe,,Currently incomplete
+SYNTH_04,DONOR_0705,"Current reformed smoker, duration not specified",Cigar|Pipe|Chewing Tobacco,,Not available
+SYNTH_04,DONOR_0706,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0707,Not available,,,
+SYNTH_04,DONOR_0708,"Current reformed smoker, duration not specified",Chewing Tobacco,,Not available
+SYNTH_04,DONOR_0709,Not applicable,,,
+SYNTH_04,DONOR_0710,,,,
+SYNTH_04,DONOR_0711,"Current reformed smoker, duration not specified",Chewing Tobacco|Roll-ups|Snuff,,Currently incomplete
+SYNTH_04,DONOR_0712,,,,
+SYNTH_04,DONOR_0713,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0714,Current reformed smoker for > 15 years,Chewing Tobacco,,Currently incomplete
+SYNTH_04,DONOR_0715,,,,
+SYNTH_04,DONOR_0716,Not available,,,
+SYNTH_04,DONOR_0717,Current smoker,Cigar,26.373185893266573,
+SYNTH_04,DONOR_0718,Current smoker,Waterpipe|Snuff|Cigar,40.14984798994953,
+SYNTH_04,DONOR_0719,Current reformed smoker for <= 15 years,Cigar|Electronic cigarettes,39.0226354046117,
+SYNTH_04,DONOR_0720,Not available,,,
+SYNTH_04,DONOR_0721,Not applicable,,,
+SYNTH_04,DONOR_0722,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0723,"Current reformed smoker, duration not specified",Cigar|Not available|Pipe,,Not available
+SYNTH_04,DONOR_0724,Current reformed smoker for > 15 years,Chewing Tobacco,11.093530467076217,
+SYNTH_04,DONOR_0725,,,,
+SYNTH_04,DONOR_0726,,,,
+SYNTH_04,DONOR_0727,,,,
+SYNTH_04,DONOR_0728,Current smoker,Electronic cigarettes,,Currently incomplete
+SYNTH_04,DONOR_0729,Current reformed smoker for > 15 years,Cigarettes|Electronic cigarettes|Roll-ups,46.14023131125008,
+SYNTH_04,DONOR_0730,"Current reformed smoker, duration not specified",Cigarettes,,Not available
+SYNTH_04,DONOR_0731,Current smoker,Roll-ups|Electronic cigarettes|Snuff,62.24166478012734,
+SYNTH_04,DONOR_0732,"Current reformed smoker, duration not specified",Cigarettes|Pipe|Not available,,Not available
+SYNTH_04,DONOR_0733,"Current reformed smoker, duration not specified",Cigarettes,,Not available
+SYNTH_04,DONOR_0734,Not applicable,,,
+SYNTH_04,DONOR_0735,Current reformed smoker for <= 15 years,Cigarettes|Pipe|Not available,35.357402685296336,
+SYNTH_04,DONOR_0736,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0737,Current reformed smoker for > 15 years,Electronic cigarettes|Cigarettes,,Not available
+SYNTH_04,DONOR_0738,Current smoker,Chewing Tobacco|Pipe|Not available,,Not available
+SYNTH_04,DONOR_0739,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0740,Not applicable,,,
+SYNTH_04,DONOR_0741,Current reformed smoker for > 15 years,Cigar|Pipe|Cigarettes,41.32980394462361,
+SYNTH_04,DONOR_0742,"Current reformed smoker, duration not specified",Not available,,Currently incomplete
+SYNTH_04,DONOR_0743,Current reformed smoker for > 15 years,Not available,53.78571016271894,
+SYNTH_04,DONOR_0744,Lifelong non-smoker (<100 cigarettes smoked in lifetime),,,
+SYNTH_04,DONOR_0745,Not available,,,
+SYNTH_04,DONOR_0746,Current reformed smoker for <= 15 years,Snuff|Cigarettes|Not available,9.394180869924707,
+SYNTH_04,DONOR_0747,"Current reformed smoker, duration not specified",Chewing Tobacco,,Not available
+SYNTH_04,DONOR_0748,Current reformed smoker for > 15 years,Not available,12.268470684237508,
+SYNTH_04,DONOR_0749,Current reformed smoker for <= 15 years,Snuff|Pipe|Waterpipe,38.0488830528935,
+SYNTH_04,DONOR_0750,Current reformed smoker for <= 15 years,Waterpipe,14.493358902230844,
+SYNTH_04,DONOR_0751,Not applicable,,,
